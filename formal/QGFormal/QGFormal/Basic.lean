@@ -4,8 +4,7 @@ import Mathlib
 # Logical cores of the finiteness analysis
 
 Machine-checked statements used in the manuscript
-"On the finiteness of the Hilbert space in the null-cone quantization of gravity:
-edge modes and zero-point focusing".
+"Is the Hilbert space of a causal diamond finite? An examination of the null-cone quantization of gravity".
 
 Each statement is elementary.  The file verifies the inference steps on which the
 critique of arXiv:2611.34924v1 rests.  It does not formalize the analytic inputs
