@@ -3,7 +3,7 @@
 Copyright (c) 2026 Shashank Chaurasia
 
 The manuscript, its figures and the other written material
-in this repository (`manuscript/`, `arxiv_submission/`, `README.md`) are licensed under the Creative Commons Attribution 4.0
+in this repository (`manuscript/`, `README.md`) are licensed under the Creative Commons Attribution 4.0
 International licence (CC BY 4.0).
 
 You may share and adapt this material for any purpose, provided that you give
