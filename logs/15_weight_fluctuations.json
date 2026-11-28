@@ -1,0 +1,112 @@
+{
+ "checks": [
+  {
+   "name": "1 a weight of first order at the corner has a variance that grows as (1/24 pi^2) ln L",
+   "ok": true,
+   "detail": "slope/prediction = 1.0001"
+  },
+  {
+   "name": "2 a weight of second order at the corner has a variance that converges",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "3 a weight of third order at the corner has a variance that converges",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "4 the convergent variances agree with the continuum two-point function of T within 3 percent",
+   "ok": true,
+   "detail": "ratios 1.0000, 1.0000"
+  },
+  {
+   "name": "5 the variance of E_c - E_K grows as (1/24 pi^2) ln L: the clock weight is of first order at the tip",
+   "ok": true,
+   "detail": "slope/prediction = 1.0002"
+  },
+  {
+   "name": "6 the variance of E_K - E_CKV converges (second order at both ends)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "7 with a sharp cap the variance grows as a power of L",
+   "ok": true,
+   "detail": "ratios 16.6, 15.8"
+  }
+ ],
+ "L": [
+  64,
+  128,
+  256,
+  512,
+  1024,
+  2048,
+  4096
+ ],
+ "variance": {
+  "first order at the corner: x (1-x)^3": [
+   0.020441591444580354,
+   0.023379681998903834,
+   0.026309309934731573,
+   0.02923652029130608,
+   0.0321630509570241,
+   0.035089390352368355,
+   0.03801567852497101
+  ],
+  "second order at the corner: x^2 (1-x)^3": [
+   0.00052648814423506,
+   0.000527371695511647,
+   0.0005276198317005765,
+   0.0005276885931380093,
+   0.0005277074669720605,
+   0.0005277124000713229,
+   0.0005277134478092194
+  ],
+  "third order at the corner: x^3 (1-x)^3": [
+   0.00010546587030901833,
+   0.00010552359435678227,
+   0.00010553806970392543,
+   0.00010554169148235815,
+   0.00010554259642958641,
+   0.00010554280015639961,
+   0.00010554306209087372
+  ]
+ },
+ "slope_first_order": 0.004222134643597552,
+ "slope_prediction_c_over_24pi2": 0.004221715985097407,
+ "last_increment": {
+  "first": 0.0029262881726026535,
+  "second": 1.0477378964424133e-09,
+  "third": 2.6193447411060333e-10
+ },
+ "continuum": {
+  "second": 0.0005277182239243192,
+  "third": 0.0001055435882312394
+ },
+ "extra_L": [
+  128,
+  512,
+  2048
+ ],
+ "extra_variance": {
+  "E_c - E_K with the tip: v (1-v)^2 = (1-x) x^2": [
+   0.02619630188746669,
+   0.0320511672180146,
+   0.03790387883782387
+  ],
+  "E_K - E_CKV with the tip: v^2 (1-v)^2 = (1-x)^2 x^2": [
+   0.0014065356509718185,
+   0.0014071857876842842,
+   0.0014072349295020103
+  ],
+  "E_c - E_K with a sharp cap at v = 0.1": [
+   2.644322879651554,
+   43.98954207490897,
+   695.5034801401198
+  ]
+ },
+ "slope_Ec_minus_EK_tip": 0.004222615801776558,
+ "summary": "7/7 checks passed"
+}

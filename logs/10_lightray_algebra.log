@@ -1,0 +1,35 @@
+==============================================================================
+Part A1: transformation law of T_b = -p q' + a q'' + b p'
+  delta_g q = -b*Derivative(g(v), v) - g(v)*Derivative(q(v), v)
+  delta_g p = -a*Derivative(g(v), (v, 2)) - g(v)*Derivative(p(v), v) - p(v)*Derivative(g(v), v)
+PASS A1.1 delta_g q = -(g q' + b g')
+PASS A1.2 delta_g p = -((g p)' + a g'')
+PASS A1.3 delta_g T_b = -(g T_b' + 2 g' T_b) - 2ab g'''
+  central charge: c/(24 pi) = 2 a b; with a = 1/(8 pi G): c = 6 b /(G hbar)
+  untwisted focusing constraint (b = 0): no classical central term, for every a
+==============================================================================
+Part A2: segment [eps, 1], corner at v = 1, generators with f(1) = 0
+PASS A2.1 untwisted: {H[f],H[g]} = -H[[f,g]] exactly, corner charge included   max defect 0
+PASS A2.2 twisted: {H[f],H[g]} = -H[[f,g]] + a b int (g f''' - f g''')   max defect 0
+PASS A2.3 the Gelfand-Fuchs term is nonzero on the test fields
+PASS A2.4 [f,g]'(1) = 0 for f(1) = g(1) = 0 (no area-proportional corner cocycle)
+==============================================================================
+Part B: clock identities on one generator
+  amp= 0.0  u_* (area gauge) = 1.6150000000   u_* (ODE) = 1.6150000000
+  amp= 0.3  u_* (area gauge) = 1.6269016825   u_* (ODE) = 1.6269016825
+  amp= 0.8  u_* (area gauge) = 1.7052960030   u_* (ODE) = 1.7052960030
+  amp= 1.5  u_* (area gauge) = 2.0104904041   u_* (ODE) = 2.0104904041
+PASS B1 clock formula u_* = rho_S int e^Xi dv agrees with the Raychaudhuri ODE
+  amp= 0.3  rho_free - rho_S = 0.0119016825   (1/4) int (U-u) rho z_u^2 = 0.0119016825   a_free - a_S = 0.04060737   8 pi G E_c (rho_free+rho_S)/(2 rho_S) = 0.04060737
+  amp= 0.8  rho_free - rho_S = 0.0902960030   (1/4) int (U-u) rho z_u^2 = 0.0902960030   a_free - a_S = 0.31515978   8 pi G E_c (rho_free+rho_S)/(2 rho_S) = 0.31515978
+  amp= 1.5  rho_free - rho_S = 0.3954904041   (1/4) int (U-u) rho z_u^2 = 0.3954904041   a_free - a_S = 1.50108003   8 pi G E_c (rho_free+rho_S)/(2 rho_S) = 1.50108003
+PASS B2.1 rho_free - rho_S = (1/4) int (U-u) rho |z_u|^2 du (exact)
+PASS B2.2 a_free - a_S = 8 pi G E_c (rho_free + rho_S)/(2 rho_S) (exact)
+  amp= 0.200  delta u_* = 5.259801e-03   rho_S int (1-v)(v/4)|z'|^2 = 5.236193e-03   ratio = 1.004509
+  amp= 0.100  delta u_* = 1.310518e-03   rho_S int (1-v)(v/4)|z'|^2 = 1.309048e-03   ratio = 1.001123
+  amp= 0.050  delta u_* = 3.273538e-04   rho_S int (1-v)(v/4)|z'|^2 = 3.272620e-04   ratio = 1.000281
+  amp= 0.025  delta u_* = 8.182125e-05   rho_S int (1-v)(v/4)|z'|^2 = 8.181551e-05   ratio = 1.000070
+PASS B3 delta u_* -> rho_S int (1-v)(v/4)|z_v|^2 dv as the amplitude -> 0
+  weights on |z_v|^2: clock v(1-v); Killing boost v^2(1-v); diamond conformal Killing v^3(1-v)
+==============================================================================
+11/11 checks passed

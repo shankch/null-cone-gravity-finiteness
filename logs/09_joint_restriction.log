@@ -1,0 +1,115 @@
+1. One cell: sinc kernel on [0, x]
+   x      trace     #(lam>1/2)   lam_0            1-lam_0      sum lam^2
+     0.5   0.500000       0      0.467791059211  5.322e-01   0.2198
+     1.0   1.000000       1      0.783368789210  2.166e-01   0.6558
+     2.0   2.000000       2      0.981046277752  1.895e-02   1.5843
+     4.0   4.000000       4      0.999942753354  5.725e-05   3.5137
+     8.0   8.000000       8      0.999999999705  2.946e-10   7.4433
+    16.0  16.000000      16      1.000000000000  -5.107e-15   15.3731
+    32.0  32.000000      32      1.000000000000  -8.216e-15   31.3028
+   change of the first 12 eigenvalues between 100 and 200 nodes at x=8: 1.49e-14
+
+2. Simplex  sum t_i <= x  with n = 2, 3 cells (Duffy map, Gauss-Legendre)
+   n   x     nodes   trace      x^n/n!     #(lam>1/2)   #(lam>0.9)   lam_0
+   2    6.0    1600    18.0000    18.0000       15          10     0.9996600909
+   2    6.0    3136    18.0000    18.0000       15          10     0.9996600909
+   2   12.0    3136    72.0000    72.0000       66          46     0.9999999937
+   2   12.0    5184    72.0000    72.0000       66          46     0.9999999937
+   3    5.0    2744    20.8333    20.8333       19           4     0.9731714485
+   3    5.0    5832    20.8333    20.8333       19           4     0.9731713837
+   3    8.0    5832    85.3333    85.3333       80          20     0.9993721421
+
+3. Clock region  sum tau_i <= sum sqrt(tau_i)  (tau_i = n t_i / x)
+   closed form of I(beta) agrees with quadrature within 1.8e-15
+   v_* = min_beta I(beta) = 2.216422 at beta = 2.37926;   v_*/e = 0.815376
+   V_1 = 1 exactly; tilted Monte Carlo gives 0.99680 (rel. err 1.1e-03)
+   V_2 = 1.618731 by quadrature; tilted Monte Carlo gives 1.61653 (rel. err 1.4e-03)
+   n     ln V_n     V_n^(1/n)   rel. MC error
+     3     1.0840   1.43525    1.6e-03
+     4     1.7454   1.54706    1.8e-03
+     6     3.1363   1.68661    2.1e-03
+     8     4.5871   1.77426    2.3e-03
+    12     7.5714   1.87939    2.6e-03
+    16    10.6109   1.94096    2.9e-03
+    24    16.7729   2.01148    6.5e-03
+    32    23.0046   2.05216    7.1e-03
+    48    35.5249   2.09615    8.0e-03
+    64    48.1387   2.12159    8.5e-03
+    96    73.3815   2.14769    9.7e-03
+   128    98.7187   2.16245    5.2e-03
+
+4. Trace count as a function of the angular resolution n
+   x      max_n ln(x^n/n!)   at n    /x        max_n ln Tr(clock)  at n    /x      first n with x^n/n! < 1/2
+    10.0       7.921           9   0.7921         6.372           8   0.6372       26  (= 2.600 x)
+    20.0      17.579          19   0.8790        14.181          16   0.7091       53  (= 2.650 x)
+    40.0      37.235          40   0.9309        30.145          32   0.7536      107  (= 2.675 x)
+    80.0      76.889          79   0.9611        62.420          64   0.7802      215  (= 2.688 x)
+   limits: simplex rate 1, clock rate v_*/e = 0.8154
+
+5. States with concentration >= 1/2 in the window
+   5a. lower bound from the product box [0, x/n]^n
+   x       best n   x/n     ln N_box    ln N_box / x    ln(x^n/n!) at that n
+     10.0      3     3.33      3.296   0.3296             5.116
+     20.0      5     4.00      6.590   0.3295            10.191
+     40.0     10     4.00     12.496   0.3124            21.784
+     80.0     18     4.44     24.208   0.3026            42.481
+    160.0     34     4.71     45.781   0.2861            83.975
+   5b. one-cell weighted operator G_1(beta): kernel exp(-beta t/2) sinc(t-t') exp(-beta t'/2) on t >= 0
+       computed in the dual variable: kernel 1/(beta + 2 pi i (w - w')) on [-1/2, 1/2]
+       beta       r_0 = ||G_1||     (1 - r_0)/beta
+        1.00000   0.52186039       0.4781
+        0.50000   0.67466401       0.6507
+        0.25000   0.79503507       0.8199
+        0.12500   0.87810641       0.9751
+        0.06250   0.93037263       1.1140
+        0.03125   0.96129511       1.2386
+        0.01562   0.97887347       1.3521
+       change of r_0(1/16) between 1160 and 2000 nodes: 1.7e-13
+   5c. at n = x:  ||T|| <= exp(-kappa n) with kappa = 0.00968 (beta = 0.0604);
+       no state with concentration >= 1/2 at n = x once x > 71.6
+   5d. bracket on max_n ln N_{1/2}:   x     lower (5a)   upper    upper/x   best n of the upper bound   trace bound
+                                         10       3.30       8.61   0.861           9                    10.69     (N = 0 from n = 14)
+                                         20       6.59      17.44   0.872          14                    20.69     (N = 0 from n = 25)
+                                         40      12.50      32.50   0.812          22                    40.69     (N = 0 from n = 44)
+                                         80      24.21      60.29   0.754          43                    80.69     (N = 0 from n = 79)
+                                        160      45.78     113.13   0.707          75                   160.69     (N = 0 from n = 145)
+                                        320       --       215.25   0.673         133                   320.69     (N = 0 from n = 276)
+                                        640       --       419.47   0.655         255                   640.69     (N = 0 from n = 537)
+                                       1280       --       827.89   0.647         502                  1280.69     (N = 0 from n = 1059)
+
+6. Compact conjugate variable: integer areas m_i >= 0, clock  sum m <= sqrt(x/n) sum sqrt(m)
+   m >= 0, Chernoff rate: sup_r r inf_beta ln sum_m e^(-beta(m - sqrt(m/r))) = 0.81649 at n/x = 0.7316  (value at n = x: 0.69315 = ln 2)
+   m >= 1, Chernoff rate: 0.63554 at n/x = 0.4904
+   x     m>=0: max_n ln P_n  at n   /x     P_x = 2^x - 1   P_(x+1)     m>=1: max_n ln P_n  at n   /x
+     8       5.541           8  0.6927   True            0              3.584           4  0.4479
+    16      11.295          12  0.7059   True            0              8.351           8  0.5220
+    24      17.619          19  0.7341   True            0             13.249          12  0.5520
+    32      23.998          23  0.7499   True            0             18.182          16  0.5682
+    40      30.434          30  0.7609   True            0             23.169          19  0.5792
+    48      36.853          35  0.7678   True            0             28.142          24  0.5863
+
+7. The weight exp(-s_hat) on the window-restricted corner sector
+   zeta = Lambda/4pi^2   trace     <s> per cell (exact)   entropy per cell h   1 + ln zeta    top eigenvalue
+     0.25             0.25000    1.00000        0.43163         -0.38629   0.21813
+     0.50             0.50000    1.00000        0.81377          0.30685   0.35905
+     1.00             1.00000    1.00000        1.30504          1.00000   0.52186
+     2.00             2.00000    1.00000        1.87250          1.69315   0.67466
+     4.00             4.00000    1.00000        2.48977          2.38629   0.79504
+     8.00             8.00000    1.00000        3.13820          3.07944   0.87811
+    16.00            16.00000    1.00000        3.80552          3.77259   0.93037
+   entropy per cell equals <s> per cell (= 1) at z = 0.6606
+   integer areas, nonzero cells: z = 1/(e^a - 1) = 1 at a = ln 2; area quantum = 4 ln 2 G hbar = 2.7726 G hbar
+      entropy per cell = <s> per cell = 2 ln 2 = 1.3863
+
+8. Window widths
+   Lambda singled out by trace_count_area_bound                  :   39.478
+   Lambda singled out by trace_count_clock                       :   48.417
+   Lambda singled out by integer_areas_m_ge_0_clock_at_least     :   48.352
+   Lambda singled out by integer_areas_m_ge_1_clock_at_least     :   62.118
+   Lambda singled out by entropy_equals_mean_area_window         :   26.079
+   Lambda singled out by weight_fixed_point_box                  :   39.478
+   Lambda singled out by weight_fixed_point_integer_m_ge_1       :   56.955
+   s-wave window of the thought experiment at epsilon = 0.1: |ln(1-eps)| = 0.10536
+   number of s-wave states = 0.002669 s
+
+written logs/09_joint_restriction.json

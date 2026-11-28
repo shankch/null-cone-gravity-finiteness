@@ -1,0 +1,40 @@
+A. exact corner clock with one area-density mode f_S = q cos(theta)
+   a(q)/sqrt(4 pi A) = sqrt(tanh(q/2)/(q/2)); max abs deviation from quadrature = 3.33e-16
+   clock(q)/l_min = sqrt((q/2)/tanh(q/2)), l_min = (1-eps) sqrt(A/4 pi)
+   l/l_min = 1.01  ->  allowed window |q| <=   0.4921
+   l/l_min = 1.10  ->  allowed window |q| <=   1.6212
+   l/l_min = 1.50  ->  allowed window |q| <=   4.3897
+   l/l_min = 2.00  ->  allowed window |q| <=   7.9946
+   Gram matrix of Psi_n = exp(2 pi i n F(q)) psi, n=-6..6, inside window |q|<=4.390:
+   max |G - 1| = 2.98e-11.  All Psi_n satisfy clock <= l by construction.
+   The family extends to all integers n, so the selected subspace is infinite dimensional.
+
+B. rank of 1[clock <= l] in truncated bases of dimension M (edge mode) x 12 (radiative)
+   (i)  paper-type clock   u = l_min * c(q) * exp(gamma (n + 1/2)),  independent of p
+   (ii) control clock      u = l_min * (1 + kappa (N_q + 1/2)) * exp(gamma (n + 1/2)), N_q ~ (q^2+p^2)/2
+   M=   50   rank(i)=   30   rank(ii)= 32
+   M=  100   rank(i)=   46   rank(ii)= 32
+   M=  200   rank(i)=   64   rank(ii)= 32
+   M=  400   rank(i)=   88   rank(ii)= 32
+   M=  800   rank(i)=  124   rank(ii)= 32
+   M= 1600   rank(i)=  176   rank(ii)= 32
+   M= 3200   rank(i)=  250   rank(ii)= 32
+   M= 6400   rank(i)=  354   rank(ii)= 32
+   rank(i) grows as M^0.50 without bound (continuous spectrum, Gauss-Hermite node density).
+   rank(ii) saturates at a finite nonzero value (compact resolvent, finite Liouville volume).
+
+C. s-wave sector in Schwarzschild
+   lambda = -log|d_{v_L} . d_{v_R}| at the sphere r = r_S:
+   lambda = log(1 - 2m/r_S) - log(2 r_S^2);  max numeric deviation = 4.4e-16
+   The null clock equals (1-eps) r_S for every m, since r is affine on radial null rays
+   (verified symbolically in 01_verify_identities.py).
+   With an untrapped cap, 2m < eps r_S (eps = 0.1), lambda covers an interval of length
+   |ln(1-eps)| = 0.1054 at fixed area.  The clock does not fix lambda in this window.
+   The family is bounded.  The noncompact direction of the conjugate variable lambda - gamma is the
+   frame rapidity gamma, see Section 4.2 of the manuscript.
+      m/r_S = 0.0000   lambda + log 2 =   0.00000
+      m/r_S = 0.0100   lambda + log 2 =  -0.02020
+      m/r_S = 0.0200   lambda + log 2 =  -0.04082
+      m/r_S = 0.0300   lambda + log 2 =  -0.06188
+      m/r_S = 0.0400   lambda + log 2 =  -0.08338
+      m/r_S = 0.0490   lambda + log 2 =  -0.10314

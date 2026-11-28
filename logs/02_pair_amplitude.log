@@ -1,0 +1,39 @@
+(a) exact sum versus partial sums, s = 50
+   N=    10  |partial-exact|=1.323e-5  tail of sum 1/k^2 /(2s^2)=1.903e-5
+   N=   100  |partial-exact|=4.271e-7  tail of sum 1/k^2 /(2s^2)=1.99e-6
+   N=  1000  |partial-exact|=4.983e-9  tail of sum 1/k^2 /(2s^2)=1.999e-7
+   N= 10000  |partial-exact|=5.0e-11  tail of sum 1/k^2 /(2s^2)=2.0e-8
+   The bound uses only sum 1/k^2 < infinity. The phase plays no role in convergence.
+
+(b) coefficient of g^(2+m) in the termwise expansion, truncated at N modes
+    c_m(N) = (1/2) (-2i)^m / m! * sum_{k<=N} k^(m-2)
+    N=    100 |c_0|=0.81749  |c_1|=5.1874  |c_2|=100.0  |c_3|=3366.7  |c_4|=1.1278e+5
+    N=   1000 |c_0|=0.82197  |c_1|=7.4855  |c_2|=1000.0  |c_3|=3.3367e+5  |c_4|=1.1128e+8
+    N=  10000 |c_0|=0.82242  |c_1|=9.7876  |c_2|=10000.0  |c_3|=3.3337e+7  |c_4|=1.1113e+11
+    N= 100000 |c_0|=0.82246  |c_1|=12.09  |c_2|=1.0e+5  |c_3|=3.3334e+9  |c_4|=1.1111e+14
+    m=0 converges, m=1 grows like log N, m>=2 grows like N^(m-1).
+    The paper reports only m=1, eq. (4.34). Every higher order diverges faster.
+
+    exact asymptotics: A(s) = pi^2/(12 s^2) - pi/(2 s^3) - i[1+log(s/2)]/s^3 + 1/(2 s^4) + ...
+    s=   20  rel. error of asymptotic form = 9.1e-6
+    s=  200  rel. error of asymptotic form = 8.52e-9
+    s= 2000  rel. error of asymptotic form = 8.45e-12
+
+(c) control with a G_N independent time shift tau (phase exp(-2 i k tau)):
+    A_tau(s) = Li_2(exp(-2 i tau)) / (2 s^2), exactly quadratic in g = 1/s.
+    s=   10  s^2 A_tau = (0.30972239251 - 0.484230692992j)
+    s=  100  s^2 A_tau = (0.30972239251 - 0.484230692992j)
+    s= 1000  s^2 A_tau = (0.30972239251 - 0.484230692992j)
+    s^2 A_tau is independent of s. No G_N^3 term exists and no divergence appears.
+    The G_N^3 log N term of (4.34) is produced by choosing the shift 1/(s omega_1),
+    which depends on G_N through s = A/(4 G_N hbar).
+
+(d) free scalar on a circle of length 2 pi, modes omega_k = k, <q_k^2> = hbar/(2 k):
+    <:phi_+^2:(t) :phi_+^2:(0)>_c per chirality = 2 sum_k (hbar/2k)^2 exp(-2 i k t)
+                                              = (hbar^2/2) Li_2(exp(-2 i t)).
+    t=0.5     exact=(0.16206887 - 0.50697957j)   pi^2/6 - pi t - 2it(1-log 2t) form=(0.03706887 - 0.5j)
+    t=0.05    exact=(0.74517722 - 0.1651362j)   pi^2/6 - pi t - 2it(1-log 2t) form=(0.74392722 - 0.16512925j)
+    t=0.005   exact=(0.81462555 - 0.028025858j)   pi^2/6 - pi t - 2it(1-log 2t) form=(0.81461305 - 0.028025851j)
+    Identifying t = 1/s reproduces (4.33) up to the prefactor. The t log t term is the
+    short distance singularity of a free composite operator. It is unrelated to graviton
+    interactions, which are absent from the Gaussian computation.

@@ -1,0 +1,60 @@
+==============================================================================
+Part 1: energy density of rho_A^beta, compared with (1/24 pi)(1/beta^2 - 1)[L/(x(L-x))]^2
+  L= 1000 beta= 0.50  ratio(x=20)=1.0043  ratio(x=100)=1.0007  mean ratio (middle half)=1.0031   24 pi kappa_fit=1.0025
+  L= 1000 beta= 0.60  ratio(x=20)=1.0048  ratio(x=100)=1.0002  mean ratio (middle half)=1.0002   24 pi kappa_fit=1.0023
+  L= 1000 beta= 0.75  ratio(x=20)=1.0072  ratio(x=100)=1.0002  mean ratio (middle half)=1.0000   24 pi kappa_fit=1.0024
+  L= 1000 beta= 0.90  ratio(x=20)=1.0110  ratio(x=100)=1.0003  mean ratio (middle half)=1.0000   24 pi kappa_fit=1.0026
+  L= 1000 beta= 1.25  ratio(x=20)=1.0218  ratio(x=100)=1.0010  mean ratio (middle half)=1.0000   24 pi kappa_fit=1.0033
+  L= 1000 beta= 1.50  ratio(x=20)=1.0292  ratio(x=100)=1.0017  mean ratio (middle half)=1.0000   24 pi kappa_fit=1.0039
+  L= 1000 beta= 2.00  ratio(x=20)=1.0410  ratio(x=100)=1.0035  mean ratio (middle half)=1.0005   24 pi kappa_fit=1.0051
+  L= 1000 beta= 3.00  ratio(x=20)=1.0584  ratio(x=100)=1.0102  mean ratio (middle half)=1.0048   24 pi kappa_fit=1.0105
+  L= 2000 beta= 0.50  ratio(x=20)=1.0043  ratio(x=100)=1.0008  mean ratio (middle half)=1.0153   24 pi kappa_fit=1.0026
+  L= 2000 beta= 0.60  ratio(x=20)=1.0049  ratio(x=100)=1.0002  mean ratio (middle half)=1.0009   24 pi kappa_fit=1.0024
+  L= 2000 beta= 0.75  ratio(x=20)=1.0073  ratio(x=100)=1.0002  mean ratio (middle half)=1.0000   24 pi kappa_fit=1.0024
+  L= 2000 beta= 0.90  ratio(x=20)=1.0112  ratio(x=100)=1.0004  mean ratio (middle half)=1.0000   24 pi kappa_fit=1.0027
+  L= 2000 beta= 1.25  ratio(x=20)=1.0222  ratio(x=100)=1.0011  mean ratio (middle half)=1.0000   24 pi kappa_fit=1.0034
+  L= 2000 beta= 1.50  ratio(x=20)=1.0297  ratio(x=100)=1.0018  mean ratio (middle half)=1.0000   24 pi kappa_fit=1.0040
+  L= 2000 beta= 2.00  ratio(x=20)=1.0415  ratio(x=100)=1.0036  mean ratio (middle half)=1.0002   24 pi kappa_fit=1.0051
+  L= 2000 beta= 3.00  ratio(x=20)=1.0572  ratio(x=100)=1.0089  mean ratio (middle half)=1.0030   24 pi kappa_fit=1.0089
+PASS 1.1 consistency of the reconstruction at beta = 1 (an identity, not a test)
+  alternating component over the uniform law at x = 20, 100, 300 (L = 2000):
+     beta= 0.50:     0.00     0.00     0.00
+     beta= 0.60:     0.15     0.05     0.02
+     beta= 0.75:     0.71     0.41     0.23
+     beta= 0.90:     1.78     1.45     1.05
+     beta= 1.25:     5.82     7.87     8.51
+     beta= 1.50:     9.33    15.83    20.59
+     beta= 2.00:    16.15    36.91    60.89
+     beta= 3.00:    26.47    82.24   170.80
+PASS 1.2 coefficient of the 1/x^2 law equals c/(24 pi) with c = 1, within 2 percent, for all beta   24 pi kappa: 1.0026, 1.0024, 1.0024, 1.0027, 1.0034, 1.0040, 1.0051, 1.0089
+PASS 1.3 the energy density at fixed distance from the end point is nonzero for every beta != 1
+==============================================================================
+Part 1b: direct test of the factor 2 pi (Bisognano-Wichmann form of the modular Hamiltonian)
+  bond x= 1: h =  -3.064772   -pi x (L-x)/L =  -3.063053   ratio = 1.0006
+  bond x= 2: h =  -5.979699   -pi x (L-x)/L =  -5.969026   ratio = 1.0018
+  bond x= 3: h =  -8.750488   -pi x (L-x)/L =  -8.717920   ratio = 1.0037
+  bond x= 5: h = -13.874698   -pi x (L-x)/L = -13.744468   ratio = 1.0095
+  bond x=10: h = -24.308287   -pi x (L-x)/L = -23.561945   ratio = 1.0317
+  bond x=20: h = -33.702626   -pi x (L-x)/L = -31.415927   ratio = 1.0728
+PASS 1b the nearest-neighbour element of K_A at the end point equals -pi x(L-x)/L within 0.2 percent (factor 2 pi)   ratio at x = 1: 1.0006
+==============================================================================
+Part 2: entropy and variance of the modular Hamiltonian versus L
+  L=   16  S=1.650197  Var(K)=1.458444  level spacing at zero=1.83668  spacing*ln(L)=5.0924
+  L=   32  S=1.881296  Var(K)=1.689734  level spacing at zero=1.62392  spacing*ln(L)=5.6281
+  L=   64  S=2.112357  Var(K)=1.920841  level spacing at zero=1.45589  spacing*ln(L)=6.0549
+  L=  128  S=2.343409  Var(K)=2.151904  level spacing at zero=1.31972  spacing*ln(L)=6.4033
+  L=  256  S=2.574459  Var(K)=2.382957  level spacing at zero=1.20707  spacing*ln(L)=6.6934
+  L=  512  S=2.805508  Var(K)=2.614007  level spacing at zero=1.11227  spacing*ln(L)=6.9387
+  L= 1024  S=3.036558  Var(K)=2.845056  level spacing at zero=1.03136  spacing*ln(L)=7.1488
+  L= 2048  S=3.267607  Var(K)=3.076105  level spacing at zero=0.96147  spacing*ln(L)=7.3309
+  L= 4096  S=3.498656  Var(K)=3.307154  level spacing at zero=0.90050  spacing*ln(L)=7.4901
+  fit S      = 0.33333 ln L + 0.72607   (CFT: 1/3, lattice constant 0.7261)
+  fit Var(K) = 0.33333 ln L + 0.53456   (CFT: 1/3)
+PASS 2.1 entropy grows as (1/3) ln L   slope 0.33333
+PASS 2.2 variance of K_A grows as (1/3) ln L   slope 0.33333
+==============================================================================
+Part 3: spacing of the modular energies
+  pi^2/spacing = 1.0045 ln L + 2.6058   (asymptotic slope 1)
+PASS 3.1 pi^2/spacing grows linearly in ln L with slope 1   slope 1.0045
+==============================================================================
+7/7 checks passed

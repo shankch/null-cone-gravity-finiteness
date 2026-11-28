@@ -1,0 +1,102 @@
+[
+ {
+  "title": "Gravitational Radiation in an Expanding Universe",
+  "authors": [
+   "Hawking"
+  ],
+  "journal": "Journal of Mathematical Physics",
+  "volume": "9",
+  "issue": "4",
+  "page": "598-604",
+  "year": 1968,
+  "doi": "10.1063/1.1664615"
+ },
+ {
+  "title": "Notes on black-hole evaporation",
+  "authors": [
+   "Unruh"
+  ],
+  "journal": "Physical Review D",
+  "volume": "14",
+  "issue": "4",
+  "page": "870-892",
+  "year": 1976,
+  "doi": "10.1103/physrevd.14.870"
+ },
+ {
+  "title": "On the duality condition for quantum fields",
+  "authors": [
+   "Bisognano",
+   "Wichmann"
+  ],
+  "journal": "Journal of Mathematical Physics",
+  "volume": "17",
+  "issue": "3",
+  "page": "303-321",
+  "year": 1976,
+  "doi": "10.1063/1.522898"
+ },
+ {
+  "title": "On the Algebraic Problem Concerning the Normal Forms of Linear Dynamical Systems",
+  "authors": [
+   "Williamson"
+  ],
+  "journal": "American Journal of Mathematics",
+  "volume": "58",
+  "issue": "1",
+  "page": "141",
+  "year": 1936,
+  "doi": "10.2307/2371062"
+ },
+ {
+  "title": "Linear symmetries of free boson fields",
+  "authors": [
+   "Shale"
+  ],
+  "journal": "Transactions of the American Mathematical Society",
+  "volume": "103",
+  "issue": "1",
+  "page": "149-167",
+  "year": 1962,
+  "doi": "10.1090/s0002-9947-1962-0137504-6"
+ },
+ {
+  "title": "The lean mathematical library",
+  "authors": [
+   "The mathlib Community"
+  ],
+  "journal": "Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs",
+  "volume": null,
+  "issue": null,
+  "page": "367-381",
+  "year": 2020,
+  "doi": "10.1145/3372885.3373824"
+ },
+ {
+  "title": "Generalized entropy for general subregions in quantum gravity",
+  "authors": [
+   "Jensen",
+   "Sorce",
+   "Speranza"
+  ],
+  "journal": "Journal of High Energy Physics",
+  "volume": "2023",
+  "issue": "12",
+  "page": "20",
+  "year": 2023,
+  "doi": "10.1007/jhep12(2023)020"
+ },
+ {
+  "title": "Extensions of Pure States",
+  "authors": [
+   "Kadison",
+   "Singer"
+  ],
+  "journal": "American Journal of Mathematics",
+  "volume": "81",
+  "issue": "2",
+  "page": "383",
+  "year": 1959,
+  "doi": "10.2307/2372748"
+ }
+]

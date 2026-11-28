@@ -1,0 +1,41 @@
+1. radial zero-point value of the averaged linearized clock delay
+   nu_k = (16 pi^2 / s) nu~_k ;   e0~(N) = (1/2) sum_{k<=N} nu~_k   (N canonical pairs)
+   N=  2  e0~=   0.25619  (1/2)Tr(K Sigma)=   0.25619  nu~_min=0.0554  nu~_max=   0.457
+   N=  4  e0~=   1.02371  (1/2)Tr(K Sigma)=   1.02371  nu~_min=0.0364  nu~_max=   1.476
+   N=  8  e0~=   3.99667  (1/2)Tr(K Sigma)=   3.99667  nu~_min=0.0276  nu~_max=   4.278
+   N= 16  e0~=  15.41122  (1/2)Tr(K Sigma)=  15.41122  nu~_min=0.0225  nu~_max=  11.244
+   N= 32  e0~=  59.52250  (1/2)Tr(K Sigma)=  59.52250  nu~_min=0.0191  nu~_max=  27.419
+   N= 64  e0~= 231.82102  (1/2)Tr(K Sigma)= 231.82102  nu~_min=0.0167  nu~_max=  63.509
+   fit e0~(N) ~ 0.0688 * N^1.952   (N = 8..64)
+   Weyl-law estimate: e0~(N)/N^2 -> [ln(1/eps) - (1-eps)] / (32 (1-eps)^2) = 0.05411
+   numerical e0~(N)/N^2: N=2: 0.06405  N=4: 0.06398  N=8: 0.06245  N=16: 0.06020  N=32: 0.05813  N=64: 0.05660
+
+2. state-independent lower bound  u_bar/rho_S - (1-eps) >= E0(N,J) = 2 (J^2+2J-3) (16 pi^2/s) e0~(N)
+   s=1e6  N=  4 J=  4  modes=    168  E0=6.7896e-03
+   s=1e6  N=  8 J=  8  modes=   1232  E0=9.7194e-02
+   s=1e6  N= 16 J= 16  modes=   9120  E0=1.3872e+00
+   s=1e6  N= 32 J= 32  modes=  69440  E0=2.0397e+01
+   s=1e6  N= 64 J= 64  modes= 540288  E0=3.0904e+02
+   With the fit, E0 > Delta once  N^1.95 (J^2+2J-3) > s Delta / 21.7.
+   s = 1e6: for N = J and Delta = 1 the selected space is empty beyond N = J ~ 1.56e+01 (Weyl law; fitted exponent gives 1.51e+01)
+   solar-mass horizon, s ~ 1e77: for N = J and Delta = 1 the selected space is empty beyond N = J ~ 8.75e+18 (Weyl law; fitted exponent gives 1.39e+19)
+   exact check at s = 1e6: E0(N=J=14)=0.830, E0(N=J=15)=1.082, E0(N=J=16)=1.387, E0(N=J=17)=1.753
+   Hence for every fixed l the projector 1[u_bar <= l] vanishes identically at large cutoff.
+
+3. Wick ordering in one reference state does not preserve positivity
+   N=16: <X> in the null-energy vacuum = 17.01064,  ground value of X = 15.41122  (units 16 pi^2/s)
+   X normal ordered in the null-energy vacuum has expectation -1.59942 < 0 in the ground state of X.
+   Other subtractions (pointwise lowest spectral value, averaged lowest value) are analysed in 08_renormalization.py.
+
+4. Monte Carlo of the nonlinear clock (3.27) under Gaussian (Wigner) sampling, cf. source (5.9)
+   s = 2e+04, J = 6, eps = 0.1; probability that u_bar/rho_S <= (1-eps) + 0.5
+   N=  2  median u_bar/rho_S= 1.144e+00  min= 1.071e+00  P(allowed)=0.993   quantum bound (1-eps)+E0=  1.0821
+   N=  4  median u_bar/rho_S= 4.434e+00  min= 2.190e+00  P(allowed)=0.000   quantum bound (1-eps)+E0=  1.6275
+   N=  6  median u_bar/rho_S= 2.204e+03  min= 1.086e+01  P(allowed)=0.000   quantum bound (1-eps)+E0=  2.5176
+   N=  8  median u_bar/rho_S= 2.840e+08  min= 5.371e+02  P(allowed)=0.000   quantum bound (1-eps)+E0=  3.7401
+   N= 12  median u_bar/rho_S= 7.539e+26  min= 3.618e+08  P(allowed)=0.000   quantum bound (1-eps)+E0=  7.1576
+   N= 16  median u_bar/rho_S= 3.133e+59  min= 4.112e+20  P(allowed)=0.000   quantum bound (1-eps)+E0= 11.8514
+   Sampling treats the clock as a classical function, so single samples may lie below the quantum
+   bound, which constrains the operator spectrum.  Both evaluations agree on the conclusion:
+   the allowed probability drops from one to zero as the radial cutoff grows at fixed l.
+   The limits of large cutoff and large l do not commute.

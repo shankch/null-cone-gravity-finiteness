@@ -1,0 +1,28 @@
+(a) number of graviton Fock states with sum n_i nu_i <= Q*,  nu(k,j) = (k + j(j+1)/k)/s
+   s=     100   log d(s) <=      57.91   beta*=   46.34   log d / s =  0.5791   log d / s^(3/4) =  1.831
+   s=    1000   log d(s) <=     354.50   beta*=  274.85   log d / s =  0.3545   log d / s^(3/4) =  1.994
+   s=   10000   log d(s) <=    2074.63   beta*= 1578.64   log d / s =  0.2075   log d / s^(3/4) =  2.075
+   s=  100000   log d(s) <=   11858.71   beta*= 8943.95   log d / s =  0.1186   log d / s^(3/4) =  2.109
+   s= 1000000   log d(s) <=   67093.43   beta*=50421.03   log d / s =  0.0671   log d / s^(3/4) =  2.122
+   s=10000000   log d(s) <=  378097.99   beta*=283767.56   log d / s =  0.0378   log d / s^(3/4) =  2.126
+   fitted exponent: log d(s) ~ s^0.762   (source (D.46c): 3/4)
+   log d(s) ~ C s^(3/4) with C ~ 2.12 for Q* = 1
+
+(b) comparison with the statement (5.64): dim(area <= a s*) = exp[a s* + o(s*)]
+    Radiative states at fixed corner and cap data supply at most exp[C s^(3/4)].  In the source the
+    factor exp(s) is attached to the weights from the Euclidean action of a disk at the corner.
+    s= 1.0e+03:  log of radiative count <=  3.768e+02,   s =  1.000e+03,   ratio = 3.77e-01
+    s= 1.0e+06:  log of radiative count <=  6.701e+04,   s =  1.000e+06,   ratio = 6.70e-02
+    s= 1.0e+12:  log of radiative count <=  2.119e+09,   s =  1.000e+12,   ratio = 2.12e-03
+    s= 1.0e+77:  log of radiative count <=  1.192e+58,   s =  1.000e+77,   ratio = 1.19e-19
+
+(c) clock slack versus the cost functional Q of (D.40)
+    profile: (d_v h)^2 = 4X/delta on [1-delta, 1], zero elsewhere, on every generator
+    target clock slack Delta = u*/rho_S - (1-eps) = 0.3
+    delta=  1e-01   Xi(1)=  2.364   Q_rad=  1.124   slack=0.3000
+    delta=  1e-02   Xi(1)=  5.066   Q_rad=  2.520   slack=0.3000
+    delta=  1e-03   Xi(1)=  7.756   Q_rad=  3.876   slack=0.3000
+    delta=  1e-04   Xi(1)= 10.343   Q_rad=  5.171   slack=0.3000
+    delta=  1e-05   Xi(1)= 12.863   Q_rad=  6.432   slack=0.3000
+    Q_rad grows logarithmically in 1/delta at fixed clock slack.  The clock bound alone does not
+    bound Q, so the count of (a) rests on a condition additional to the projector P_D.

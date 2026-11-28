@@ -1,0 +1,174 @@
+note: Running TeX ...
+note: downloading SHA256SUM
+note: downloading t1lmr.fd
+note: downloading ec-lmr10.tfm
+note: downloading mathtools.sty
+note: downloading mhsetup.sty
+note: downloading amsthm.sty
+note: downloading mathrsfs.sty
+note: downloading bm.sty
+note: downloading placeins.sty
+note: downloading footmisc.sty
+note: downloading authblk.sty
+note: downloading fullpage.sty
+note: downloading needspace.sty
+note: downloading mt-cmr.cfg
+note: downloading ec-lmr17.tfm
+note: downloading ec-lmr12.tfm
+note: downloading ursfs.fd
+note: downloading rsfs10.tfm
+note: downloading rsfs5.tfm
+note: downloading cmbx10.tfm
+note: downloading cmbx8.tfm
+note: downloading cmbx6.tfm
+note: downloading cmmib10.tfm
+note: downloading cmmib8.tfm
+note: downloading cmmib6.tfm
+note: downloading cmbsy10.tfm
+note: downloading cmbsy8.tfm
+note: downloading cmbsy6.tfm
+note: downloading ec-lmr8.tfm
+note: downloading ts1-lmr8.tfm
+note: downloading ec-lmr9.tfm
+note: downloading cmbx5.tfm
+note: downloading cmmib5.tfm
+note: downloading cmbsy5.tfm
+note: downloading ec-lmr6.tfm
+note: downloading ts1-lmr6.tfm
+note: downloading ec-lmbx9.tfm
+note: downloading cmbx9.tfm
+note: downloading cmmib9.tfm
+note: downloading cmbsy9.tfm
+note: downloading ec-lmbx12.tfm
+note: downloading ec-lmbx10.tfm
+note: downloading rsfs7.tfm
+note: downloading cmbx7.tfm
+note: downloading cmmib7.tfm
+note: downloading cmbsy7.tfm
+note: downloading ec-lmr7.tfm
+note: downloading ec-lmbx8.tfm
+note: downloading ec-lmri10.tfm
+note: downloading t1lmss.fd
+note: downloading ec-lmssbx10.tfm
+note: downloading ec-lmss9.tfm
+note: downloading ueuf.fd
+note: downloading eufm10.tfm
+note: downloading mt-euf.cfg
+note: downloading eufm7.tfm
+note: downloading eufm5.tfm
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+note: downloading cmti10.tfm
+note: downloading cmti7.tfm
+note: downloading cmti8.tfm
+note: downloading cmti9.tfm
+note: downloading cmr12.tfm
+note: downloading cmti12.tfm
+note: downloading cmbx12.tfm
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+note: downloading cmss10.tfm
+note: downloading cmss8.tfm
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+note: downloading cmss9.tfm
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+note: Running BibTeX on main.aux ...
+note: Rerunning TeX because bibtex was run ...
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+warning: main.tex:1438: Underfull \vbox (badness 1057) has occurred while \output is active
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+warning: main.tex:1981: Underfull \vbox (badness 10000) has occurred while \output is active
+note: downloading t1lmtt.fd
+note: downloading ec-lmtt10.tfm
+note: Rerunning TeX because "main.toc" changed ...
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+warning: main.tex:1438: Underfull \vbox (badness 1057) has occurred while \output is active
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+warning: main.tex:1981: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: internal consistency problem when checking if main.bbl changed
+note: Rerunning TeX because "main.bbl" changed ...
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+warning: main.tex:1438: Underfull \vbox (badness 1057) has occurred while \output is active
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+warning: main.tex:1981: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: internal consistency problem when checking if main.bbl changed
+note: Rerunning TeX because "main.bbl" changed ...
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+warning: main.tex:1438: Underfull \vbox (badness 1057) has occurred while \output is active
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+warning: main.tex:1981: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: internal consistency problem when checking if main.bbl changed
+note: Rerunning TeX because "main.bbl" changed ...
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+warning: main.tex:1438: Underfull \vbox (badness 1057) has occurred while \output is active
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+warning: main.tex:1981: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: internal consistency problem when checking if main.bbl changed
+note: Rerunning TeX because "main.bbl" changed ...
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+warning: main.tex:1438: Underfull \vbox (badness 1057) has occurred while \output is active
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+warning: main.tex:1981: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: internal consistency problem when checking if main.bbl changed
+warning: TeX rerun seems needed, but stopping at 6 passes
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
+note: Running xdvipdfmx ...
+note: downloading lm-ec.enc
+note: downloading lmr12.pfb
+note: downloading lmr10.pfb
+note: downloading lm-ts1.enc
+note: downloading lmr8.pfb
+note: downloading lmr9.pfb
+note: downloading lmbx9.pfb
+note: downloading lmbx12.pfb
+note: downloading lmbx10.pfb
+note: downloading lmr6.pfb
+note: downloading lmr7.pfb
+note: downloading msam10.pfb
+note: downloading rsfs10.pfb
+note: downloading lmri10.pfb
+note: downloading cmex9.pfb
+note: downloading lmssbx10.pfb
+note: downloading lmss9.pfb
+note: downloading eufm10.pfb
+note: downloading cmr5.pfb
+note: downloading rsfs7.pfb
+note: downloading cmmib10.pfb
+note: downloading cmsy5.pfb
+note: downloading msbm7.pfb
+note: downloading cmbx10.pfb
+note: downloading rsfs5.pfb
+note: downloading cmmib6.pfb
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+note: downloading cmti10.pfb
+note: downloading cmex8.pfb
+note: downloading eufm7.pfb
+note: downloading cmmib7.pfb
+note: downloading cmr12.pfb
+note: downloading cmmi12.pfb
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+note: downloading cmss10.pfb
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+note: downloading cmss9.pfb
+note: downloading cmbx8.pfb
+warning: Trying to include PDF file with version (1.7), which is newer than current output PDF setting (1.5).
+note: downloading cmbsy10.pfb
+note: downloading lmtt10.pfb
+note: Writing `literature/chandrasekaran_2611.34924/build/main.aux` (89.94 KiB)
+note: Writing `literature/chandrasekaran_2611.34924/build/main.blg` (228 B)
+note: Writing `literature/chandrasekaran_2611.34924/build/main.toc` (4.16 KiB)
+note: Writing `literature/chandrasekaran_2611.34924/build/main.bbl` (21.26 KiB)
+note: Writing `literature/chandrasekaran_2611.34924/build/main.log` (26.58 KiB)
+note: Writing `literature/chandrasekaran_2611.34924/build/main.out` (9.77 KiB)
+note: Writing `literature/chandrasekaran_2611.34924/build/main.pdf` (1.46 MiB)
+EXIT:0

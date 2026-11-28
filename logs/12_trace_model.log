@@ -1,0 +1,79 @@
+==============================================================================
+Part 1: tau_n(s)
+  n=  1 s=  3.0  ln tau = 2.9489308191  series 2.9489308191  recursion 2.9489308191  quadrature 2.9489308191
+  n=  2 s=  3.0  ln tau = 3.7177359187  series 3.7177359187  recursion 3.7177359187  quadrature 3.7177359187
+  n=  3 s=  7.5  ln tau = 10.5738244763  series 10.5738244763  recursion 10.5738244763  quadrature 10.5738244763
+  n=  5 s= 12.0  ln tau = 18.4567696459  series 18.4567696459  recursion 18.4567696459  quadrature 18.4567696459
+  n=  8 s= 20.0  ln tau = 32.1347468679  series 32.1347468679  recursion 32.1347468679  quadrature 32.1347468679
+  n= 12 s= 30.0  ln tau = 49.5917244938  series 49.5917244938  recursion 49.5917244938  quadrature 49.5917244938
+PASS 1.1 four evaluations of tau_n(s) agree   max difference 7.11e-15
+PASS 1.2 tau_1(s) = e^s - 1
+PASS 1.3 bounds 1 - (n-1)/s <= tau_n(s) (n-1)! e^{-s} s^{1-n} <= 1
+==============================================================================
+Part 2: coefficient of s in the entropy ln tau_n(s), resolution r = s/n, c0 = 1
+  r=    1  s=1000: 1.994934  s=10000: 1.999378  s=100000: 1.999926   1+(1+ln r)/r = 2.000000
+  r=    2  s=1000: 1.841449  s=10000: 1.845946  s=100000: 1.846499   1+(1+ln r)/r = 1.846574
+  r=    5  s=1000: 1.516528  s=10000: 1.521236  s=100000: 1.521811   1+(1+ln r)/r = 1.521888
+  r=   10  s=1000: 1.324639  s=10000: 1.329581  s=100000: 1.330179   1+(1+ln r)/r = 1.330259
+  r=   30  s=1000: 1.139459  s=10000: 1.145867  s=100000: 1.146611   1+(1+ln r)/r = 1.146707
+  r=  100  s=1000: 1.049359  s=10000: 1.055268  s=100000: 1.055962   1+(1+ln r)/r = 1.056052
+  r= 1000  s=1000: 1.000000  s=10000: 1.007009  s=100000: 1.007806   1+(1+ln r)/r = 1.007908
+PASS 2.1 coefficient tends to 1 + (1 + ln r)/r at fixed r
+PASS 2.2 coefficient within 1 percent of one for cells of 1000 units
+  fixed n=  1  s=100: 1.000000  s=1000: 1.000000  s=10000: 1.000000  s=100000: 1.000000
+  fixed n=  3  s=100: 1.084972  s=1000: 1.013120  s=10000: 1.001773  s=100000: 1.000223
+  fixed n= 10  s=100: 1.285578  s=1000: 1.049359  s=10000: 1.007009  s=100000: 1.000908
+  fixed n= 30  s=100: 1.620365  s=1000: 1.129039  s=10000: 1.019584  s=100000: 1.002626
+PASS 2.3 at fixed n the coefficient tends to one
+  c0=  0.1  simplex: r=0.2: -13.5605  r=1: -0.3029  r=10: 1.0996  r=100: 1.0326  r=1000: 1.0051
+            box:     r=0.2: -19.051784  r=1: -1.761260  r=10: 0.769737  r=100: 0.976974  r=1000: 0.997697
+  c0=  1.0  simplex: r=0.2: -2.0475  r=1: 1.9997  r=10: 1.3299  r=100: 1.0556  r=1000: 1.0074
+            box:     r=0.2: -7.538859  r=1: 0.541325  r=10: 0.999995  r=100: 1.000000  r=1000: 1.000000
+  c0= 10.0  simplex: r=0.2: 9.4654  r=1: 4.3023  r=10: 1.5602  r=100: 1.0787  r=1000: 1.0097
+            box:     r=0.2: 3.974066  r=1: 2.843910  r=10: 1.230254  r=100: 1.023026  r=1000: 1.002303
+PASS 2.5 the correction to the coefficient is negative for c0 r < 1/e (simplex)
+PASS 2.6 box projection with c0 = 1: correction below 1e-5 for cells of ten units   -4.54e-06
+  ln tau_n(400) for n = 400, 4000, 40000: 795.4, -4815.5, -143813.0
+PASS 2.7 at fixed s the trace of the simplex tends to zero as n grows
+  sup over n at s = 400: ln tau = 795.393 at n = 400, ratio 1.9885 (limit 2 for c0 = 1)
+PASS 2.4 with n unrestricted the exponent is (1 + c0) s, attained near n = c0 s
+==============================================================================
+Part 3: the state proportional to exp(-s_hat) on the area projection
+  n=  1  <s> = 250.0000  S = 256.214608  <s> + n ln<s> + n ln((n+1)/n) - ln n! = 256.214608
+  n=  2  <s> = 333.3333  S = 345.069402  <s> + n ln<s> + n ln((n+1)/n) - ln n! = 345.069402
+  n=  3  <s> = 375.0000  S = 391.852065  <s> + n ln<s> + n ln((n+1)/n) - ln n! = 391.852065
+  n=  5  <s> = 416.6667  S = 442.952215  <s> + n ln<s> + n ln((n+1)/n) - ln n! = 442.952215
+  n= 10  <s> = 454.5455  S = 501.587123  <s> + n ln<s> + n ln((n+1)/n) - ln n! = 501.587123
+PASS 3.1 S = <s> + n ln <s> + n ln((n+1)/n) - ln n!
+PASS 3.2 <s>/s = n/(n+1) for the uniform distribution on the simplex (Monte Carlo, n = 5)   0.83322 vs 0.83333
+  source: log coefficient q/(2(1-q)) = 257/90 = 2.8556; model: n (canonical) or n-1 (projection)
+==============================================================================
+Part 4: clock region with the density exp(sum X)
+  n=2 s= 20.0  quadrature 21.95496  Monte Carlo 21.95528 +- 0.00160  Laplace 22.07023
+  n=2 s= 60.0  quadrature 62.58173  Monte Carlo 62.57920 +- 0.00217  Laplace 62.61954
+PASS 4.1 n = 2: importance sampling agrees with quadrature
+  n= 2 s=  100.0  ln tau_clock = 102.8500 +- 0.0048   Laplace 102.8750   difference -0.0249   area region 104.5951
+  n= 2 s=  400.0  ln tau_clock = 403.5597 +- 0.0046   Laplace 403.5681   difference -0.0083   area region 405.9890
+  n= 2 s= 1600.0  ln tau_clock = 1604.2560 +- 0.0045   Laplace 1604.2612   difference -0.0053   area region 1607.3771
+  n= 3 s=  100.0  ln tau_clock = 105.4303 +- 0.0099   Laplace 105.4883   difference -0.0580   area region 108.4972
+  n= 3 s=  400.0  ln tau_clock = 406.8575 +- 0.0084   Laplace 406.8746   difference -0.0170   area region 411.2848
+  n= 3 s= 1600.0  ln tau_clock = 1608.2539 +- 0.0081   Laplace 1608.2609   difference -0.0070   area region 1614.0611
+  n= 4 s=  100.0  ln tau_clock = 107.8043 +- 0.0168   Laplace 107.9317   difference -0.1274   area region 111.9939
+  n= 4 s=  400.0  ln tau_clock = 409.9681 +- 0.0164   Laplace 410.0111   difference -0.0430   area region 416.1751
+  n= 4 s= 1600.0  ln tau_clock = 1612.0699 +- 0.0164   Laplace 1612.0906   difference -0.0206   area region 1620.3396
+  n= 6 s=  100.0  ln tau_clock = 112.1632 +- 0.0242   Laplace 112.4652   difference -0.3020   area region 118.1891
+  n= 6 s=  400.0  ln tau_clock = 415.8372 +- 0.0269   Laplace 415.9309   difference -0.0938   area region 425.1574
+  n= 6 s= 1600.0  ln tau_clock = 1619.3567 +- 0.0279   Laplace 1619.3967   difference -0.0400   area region 1632.0982
+  n= 8 s=  100.0  ln tau_clock = 116.1226 +- 0.0555   Laplace 116.6589   difference -0.5363   area region 123.6427
+  n= 8 s=  400.0  ln tau_clock = 421.3045 +- 0.0551   Laplace 421.5109   difference -0.2065   area region 433.3977
+  n= 8 s= 1600.0  ln tau_clock = 1626.2294 +- 0.0547   Laplace 1626.3630   difference -0.1336   area region 1643.1148
+PASS 4.2 ln tau_clock approaches s + ((n-1)/2) ln(4 pi s) - (n/2) ln n as s grows
+PASS 4.3 clock region is contained in the area region (trace is smaller)
+==============================================================================
+Part 5: comparison with the flat density and matching conditions
+  area quantum for an exponent equal to s: Bekenstein-Mukhanov, degeneracy 2^(N-1): 2.773 G hbar
+  area quantum for an exponent equal to s: integer cells m>=0, corner clock (upper limit): 3.266 G hbar
+  area quantum for an exponent equal to s: integer cells m>=0, corner clock (lower limit, rate ln 2): 2.773 G hbar
+  area quantum for an exponent equal to s: integer cells m>=1, corner clock (upper limit): 2.542 G hbar
+==============================================================================
+15/15 checks passed

@@ -1,0 +1,194 @@
+{
+ "arxiv": [
+  {
+   "id": "http://arxiv.org/abs/hep-th/9401070v3",
+   "title": "Black Hole Entropy in Canonical Quantum Gravity and Superstring Theory",
+   "authors": [
+    "L. Susskind",
+    "J. Uglum"
+   ],
+   "published": "1994-01-15",
+   "journal_ref": "Phys.Rev.D50:2700-2711,1994",
+   "doi": "10.1103/PhysRevD.50.2700"
+  },
+  {
+   "id": "http://arxiv.org/abs/gr-qc/0407051v2",
+   "title": "Black hole entropy from Quantum Geometry",
+   "authors": [
+    "Marcin Domagala",
+    "Jerzy Lewandowski"
+   ],
+   "published": "2004-07-14",
+   "journal_ref": "Class.Quant.Grav. 21 (2004) 5233-5244",
+   "doi": "10.1088/0264-9381/21/22/014"
+  },
+  {
+   "id": "http://arxiv.org/abs/gr-qc/0407052v1",
+   "title": "Black hole entropy in Loop Quantum Gravity",
+   "authors": [
+    "Krzysztof A. Meissner"
+   ],
+   "published": "2004-07-14",
+   "journal_ref": "Class.Quant.Grav. 21 (2004) 5245-5252",
+   "doi": "10.1088/0264-9381/21/22/015"
+  },
+  {
+   "id": "http://arxiv.org/abs/gr-qc/9505012v1",
+   "title": "Spectroscopy of the quantum black hole",
+   "authors": [
+    "Jacob D. Bekenstein",
+    "V. F. Mukhanov"
+   ],
+   "published": "1995-05-10",
+   "journal_ref": "Phys.Lett. B360 (1995) 7-12",
+   "doi": "10.1016/0370-2693(95)01148-J"
+  },
+  {
+   "id": "http://arxiv.org/abs/1107.1320v3",
+   "title": "Black hole entropy and isolated horizons thermodynamics",
+   "authors": [
+    "Amit Ghosh",
+    "Alejandro Perez"
+   ],
+   "published": "2011-07-07",
+   "journal_ref": null,
+   "doi": "10.1103/PhysRevLett.107.241301"
+  },
+  {
+   "id": "http://arxiv.org/abs/gr-qc/9504004v2",
+   "title": "Thermodynamics of Spacetime: The Einstein Equation of State",
+   "authors": [
+    "Ted Jacobson"
+   ],
+   "published": "1995-04-04",
+   "journal_ref": "Phys.Rev.Lett.75:1260-1263,1995",
+   "doi": "10.1103/PhysRevLett.75.1260"
+  }
+ ],
+ "crossref": [
+  {
+   "doi": "10.1002/j.1538-7305.1961.tb03976.x",
+   "title": [
+    "Prolate Spheroidal Wave Functions, Fourier Analysis and Uncertainty - I"
+   ],
+   "container": [
+    "Bell System Technical Journal"
+   ],
+   "volume": "40",
+   "page": "43-63",
+   "year": [
+    [
+     1961,
+     1
+    ]
+   ],
+   "authors": [
+    "Slepian",
+    "Pollak"
+   ]
+  },
+  {
+   "doi": "10.1002/j.1538-7305.1961.tb03977.x",
+   "title": [
+    "Prolate Spheroidal Wave Functions, Fourier Analysis and Uncertainty - II"
+   ],
+   "container": [
+    "Bell System Technical Journal"
+   ],
+   "volume": "40",
+   "page": "65-84",
+   "year": [
+    [
+     1961,
+     1
+    ]
+   ],
+   "authors": [
+    "Landau",
+    "Pollak"
+   ]
+  },
+  {
+   "doi": "10.1002/j.1538-7305.1962.tb03279.x",
+   "title": [
+    "Prolate Spheroidal Wave Functions, Fourier Analysis and Uncertainty-III: The Dimension of the Space of Essentially Time- and Band-Limited Signals"
+   ],
+   "container": [
+    "Bell System Technical Journal"
+   ],
+   "volume": "41",
+   "page": "1295-1336",
+   "year": [
+    [
+     1962,
+     7
+    ]
+   ],
+   "authors": [
+    "Landau",
+    "Pollak"
+   ]
+  },
+  {
+   "doi": "10.1002/j.1538-7305.1961.tb03977.x",
+   "title": [
+    "Prolate Spheroidal Wave Functions, Fourier Analysis and Uncertainty - II"
+   ],
+   "container": [
+    "Bell System Technical Journal"
+   ],
+   "volume": "40",
+   "page": "65-84",
+   "year": [
+    [
+     1961,
+     1
+    ]
+   ],
+   "authors": [
+    "Landau",
+    "Pollak"
+   ]
+  },
+  {
+   "doi": "10.1007/bf02786820",
+   "title": [
+    "On Szeg\u00f6\u2019s eingenvalue distribution theorem and non-Hermitian kernels"
+   ],
+   "container": [
+    "Journal d'Analyse Math\u00e9matique"
+   ],
+   "volume": "28",
+   "page": "335-357",
+   "year": [
+    [
+     1975,
+     12
+    ]
+   ],
+   "authors": [
+    "Landau"
+   ]
+  },
+  {
+   "doi": "10.2307/1971438",
+   "title": [
+    "Szego Kernels on Pseudoconvex Domains with One Degenerate Eigenvalue"
+   ],
+   "container": [
+    "The Annals of Mathematics"
+   ],
+   "volume": "128",
+   "page": "619",
+   "year": [
+    [
+     1988,
+     11
+    ]
+   ],
+   "authors": [
+    "Machedon"
+   ]
+  }
+ ]
+}

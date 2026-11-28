@@ -1,0 +1,27 @@
+lowest radial frequency nu~_1 for N=1: 0.12635
+
+log D_up(N, J) at s = 1e4, Delta = 0.5  (rows N, columns J;  '--' means the space is empty)
+      J=2       J=4       J=8       J=16      J=32      J=64      J=128     
+N=1        42.2     117.0     226.5    --        --        --        --     
+N=2        65.9     153.7    --        --        --        --        --     
+N=4        87.2    --        --        --        --        --        --     
+N=8      --        --        --        --        --        --        --     
+N=16     --        --        --        --        --        --        --     
+N=32     --        --        --        --        --        --        --     
+Along each row and each column the bound first increases and then the space becomes empty.
+
+maximum over cutoffs of log D_up, as a function of s
+   s=   1e+03   max log D_up =         24.0  at N=1, J=3   ratio to s:  0.0240   modes used: 24
+   s=   1e+04   max log D_up =        240.9  at N=1, J=10   ratio to s:  0.0241   modes used: 234
+   s=   1e+05   max log D_up =       2410.7  at N=1, J=33   ratio to s:  0.0241   modes used: 2304
+   s=   1e+06   max log D_up =      24117.7  at N=1, J=105   ratio to s:  0.0241   modes used: 22464
+   s=   1e+07   max log D_up =     241177.3  at N=1, J=334   ratio to s:  0.0241   modes used: 224442
+   fitted scaling of the maximum: s^1.000
+   The maximizing cutoff keeps few radial pairs and about s angular modes.  The value depends on the
+   regulator and on Delta.  It is an upper bound for a regulated model, not a count of physical states.
+
+exact binomial counts for one radial pair per harmonic (M = 2 D_J identical oscillators)
+   s=   1e+03   max over J of log binom(n+M, M) =      22.0 at J=3 (M=24)   2 ln(phi) Delta/nu =      24.1
+   s=   1e+04   max over J of log binom(n+M, M) =     237.2 at J=10 (M=234)   2 ln(phi) Delta/nu =     241.2
+   s=   1e+05   max over J of log binom(n+M, M) =    2405.5 at J=33 (M=2304)   2 ln(phi) Delta/nu =    2411.8
+   lowest radial frequency versus N: N=1: 0.1264, N=2: 0.0554, N=8: 0.0276, N=32: 0.0191

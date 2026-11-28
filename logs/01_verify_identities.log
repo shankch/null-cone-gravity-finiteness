@@ -1,0 +1,30 @@
+[PASS] (4.21a) det qbar = 1 
+[PASS] (4.21b,c) g = diag(1, exp(2 z1)) 
+[PASS] (3.25c) theta = 2 rho'/rho 
+[PASS] sigma^2 = (1/2) g(z',z') 
+[PASS] (dq)^{AB}(dq)_{AB} = 2 g(z',z') 
+[PASS] (3.25e,f) C_l = (2/rho)[rho'' + (rho/8)(dq)^2] 
+[PASS] (3.26) rho_u = p exp(-Xi) solves Raychaudhuri with Xi' = (v/4) g 
+[PASS] (A.25) f = v is homogeneous 
+[PASS] (A.25) f = v*Int dw/(w^2 U) is homogeneous 
+[PASS] (2.4b) L tan(sigma) = L sinh(lambda/L) symbolic=True, max numeric residual=8.9e-16
+[PASS] (2.4a) d/dsigma log(tan+sec) = sec 
+[PASS] (2.8) three dilaton modes solve Hess(Phi) = g Phi / L^2 
+[PASS] (2.15) dilation shift = 2 pi n hbar Int u |h|^4 
+[PASS] (2.14c) <Psi_0|Psi_3> = 0 |overlap| = 2.0e-37
+[PASS] (5.76) Int nu cos(a nu)/sinh(pi nu) = sech^2(a/2)/4 
+[PASS] (5.29) boost ratio = sech^2(eta/2) = 1 - tanh^2(eta/2) 
+[PASS] (D.19) regulated vacuum shear correlator -> -1/x^2 
+[PASS] (5.66) Int f_b ds_b/(4 pi s_b)^(1/2) = 1 for sigma_s^2 = 2 s_b 
+[PASS] (4.33) sum = Li_2(exp(-2i/s))/(2 s^2) 
+[PASS] small-angle form: Li_2(e^{-i th}) = pi^2/6 - pi th/2 + th^2/4 - i Cl_2(th) rel.err = 1.37e-11
+[PASS] (5.68) q/(1-q) = 2(106/45 + 1/2) 
+[PASS] (5.69) q/(2(1-q)) - 1/2 = 106/45 
+[PASS] (5.67c) (53/45)(4pi)^-2 (8 pi * 8 pi)(1/2) = 106/45 
+[PASS] (5.61) q = 2x^2/(1+x^2), q/(2(1-q)) = x^2/(1-x^2) 
+[PASS] (5.60) u = u^2/ell + Int_u^ell (u/t)^2 dt 
+[PASS] Schwarzschild: area radius r is affine on ingoing radial null rays 
+[PASS] Schwarzschild: theta_l theta_n /(-l.n) = -(2/r^2)(1-2m/r) 
+[PASS] Schwarzschild: Hawking mass of round spheres equals m 
+
+28 / 28 checks passed

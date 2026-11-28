@@ -1,0 +1,698 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/27mECPhb3SxjylkQCcjXjQi1fFA</id>
+  <title>arXiv Query: search_query=&amp;id_list=2611.34924,1205.0971,2206.10780,2209.10454,2112.12828,2306.01837,1804.01081,hep-th/9905177,1404.5635,1406.4545,1105.3445,gr-qc/9310026,1601.04744,1706.05061,gr-qc/0703134,0712.2541,1211.3880,2309.03932,2407.11132,1902.06062,gr-qc/9312002,1706.00479,1811.05382,2002.08950,2310.02189,1903.11115,gr-qc/9403003,gr-qc/9303006,0804.2182,1911.12333,hep-th/9306069,1609.00026&amp;start=0&amp;max_results=60</title>
+  <updated>2026-11-27T09:10:50Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=60&amp;id_list=2611.34924,1205.0971,2206.10780,2209.10454,2112.12828,2306.01837,1804.01081,hep-th/9905177,1404.5635,1406.4545,1105.3445,gr-qc/9310026,1601.04744,1706.05061,gr-qc/0703134,0712.2541,1211.3880,2309.03932,2407.11132,1902.06062,gr-qc/9312002,1706.00479,1811.05382,2002.08950,2310.02189,1903.11115,gr-qc/9403003,gr-qc/9303006,0804.2182,1911.12333,hep-th/9306069,1609.00026" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>60</opensearch:itemsPerPage>
+  <opensearch:totalResults>32</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2209.10454v1</id>
+    <title>Large N algebras and generalized entropy</title>
+    <updated>2022-09-21T15:58:21Z</updated>
+    <link href="https://arxiv.org/abs/2209.10454v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2209.10454v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We construct a Type II$_\infty$ von Neumann algebra that describes the large $N$ physics of single-trace operators in AdS/CFT in the microcanonical ensemble, where there is no need to include perturbative $1/N$ corrections. Using only the extrapolate dictionary, we show that the entropy of semiclassical states on this algebra is holographically dual to the generalized entropy of the black hole bifurcation surface. From a boundary perspective, this constitutes a derivation of a special case of the QES prescription without any use of Euclidean gravity or replicas; from a purely bulk perspective, it is a derivation of the quantum-corrected Bekenstein-Hawking formula as the entropy of an explicit algebra in the $G \to 0$ limit of Lorentzian effective field theory quantum gravity. In a limit where a black hole is first allowed to equilibrate and then is later potentially re-excited, we show that the generalized second law is a direct consequence of the monotonicity of the entropy of algebras under trace-preserving inclusions. Finally, by considering excitations that are separated by more than a scrambling time we construct a "free product" von Neumann algebra that describes the semiclassical physics of long wormholes supported by shocks. We compute Rényi entropies for this algebra and show that they are equal to a sum over saddles associated to quantum extremal surfaces in the wormhole. Surprisingly, however, the saddles associated to "bulge" quantum extremal surfaces contribute with a negative sign.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-09-21T15:58:21Z</published>
+    <arxiv:comment>57 pages + appendices</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Venkatesa Chandrasekaran</name>
+    </author>
+    <author>
+      <name>Geoff Penington</name>
+    </author>
+    <author>
+      <name>Edward Witten</name>
+    </author>
+    <arxiv:doi>10.1007/JHEP04(2023)009</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/JHEP04(2023)009" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1903.11115v1</id>
+    <title>JT gravity as a matrix integral</title>
+    <updated>2019-03-26T18:54:39Z</updated>
+    <link href="https://arxiv.org/abs/1903.11115v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1903.11115v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present exact results for partition functions of Jackiw-Teitelboim (JT) gravity on two-dimensional surfaces of arbitrary genus with an arbitrary number of boundaries. The boundaries are of the type relevant in the NAdS${}_2$/NCFT${}_1$ correspondence. We show that the partition functions correspond to the genus expansion of a certain matrix integral. A key fact is that Mirzakhani's recursion relation for Weil-Petersson volumes maps directly onto the Eynard-Orantin "topological recursion" formulation of the loop equations for this matrix integral. The matrix integral provides a (non-unique) nonperturbative completion of the genus expansion, sensitive to the underlying discreteness of the matrix eigenvalues. In matrix integral descriptions of noncritical strings, such effects are due to an infinite number of disconnected worldsheets connected to D-branes. In JT gravity, these effects can be reproduced by a sum over an infinite number of disconnected geometries -- a type of D-brane logic applied to spacetime.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-03-26T18:54:39Z</published>
+    <arxiv:comment>78 pages</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Phil Saad</name>
+    </author>
+    <author>
+      <name>Stephen H. Shenker</name>
+    </author>
+    <author>
+      <name>Douglas Stanford</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/gr-qc/9310026v2</id>
+    <title>Dimensional Reduction in Quantum Gravity</title>
+    <updated>2009-03-20T21:49:19Z</updated>
+    <link href="https://arxiv.org/abs/gr-qc/9310026v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/gr-qc/9310026v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The requirement that physical phenomena associated with gravitational collapse should be duly reconciled with the postulates of quantum mechanics implies that at a Planckian scale our world is not 3+1 dimensional. Rather, the observable degrees of freedom can best be described as if they were Boolean variables defined on a two-dimensional lattice, evolving with time. This observation, deduced from not much more than unitarity, entropy and counting arguments, implies severe restrictions on possible models of quantum gravity. Using cellular automata as an example it is argued that this dimensional reduction implies more constraints than the freedom we have in constructing models. This is the main reason why so-far no completely consistent mathematical models of quantum black holes have been found.
+  Essay dedicated to Abdus Salam.</summary>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>1993-10-19T14:17:10Z</published>
+    <arxiv:comment>13 pages. TEX. 2 figures in postscript. Figures are now made visible if pdf file is downloaded</arxiv:comment>
+    <arxiv:primary_category term="gr-qc"/>
+    <author>
+      <name>G. 't Hooft</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1706.05061v2</id>
+    <title>Local phase space and edge modes for diffeomorphism-invariant theories</title>
+    <updated>2017-07-18T15:12:50Z</updated>
+    <link href="https://arxiv.org/abs/1706.05061v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1706.05061v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We discuss an approach to characterizing local degrees of freedom of a subregion in diffeomorphism-invariant theories using the extended phase space of Donnelly and Freidel, [JHEP 2016 (2016) 102]. Such a characterization is important for defining local observables and entanglement entropy in gravitational theories. Traditional phase space constructions for subregions are not invariant with respect to diffeomorphisms that act at the boundary. The extended phase space remedies this problem by introducing edge mode fields at the boundary whose transformations under diffeomorphisms render the extended symplectic structure fully gauge invariant. In this work, we present a general construction for the edge mode symplectic structure. We show that the new fields satisfy a surface symmetry algebra generated by the Noether charges associated with the edge mode fields. For surface-preserving symmetries, the algebra is universal for all diffeomorphism-invariant theories, comprised of diffeomorphisms of the boundary, $SL(2,\mathbb{R})$ transformations of the normal plane, and, in some cases, normal shearing transformations. We also show that if boundary conditions are chosen such that surface translations are symmetries, the algebra acquires a central extension.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-06-15T19:59:53Z</published>
+    <arxiv:comment>29+12 pages, references added and minor typos fixed</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Antony J. Speranza</name>
+    </author>
+    <arxiv:doi>10.1007/JHEP02(2018)021</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/JHEP02(2018)021" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1911.12333v2</id>
+    <title>Replica Wormholes and the Entropy of Hawking Radiation</title>
+    <updated>2020-04-24T11:14:44Z</updated>
+    <link href="https://arxiv.org/abs/1911.12333v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1911.12333v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The information paradox can be realized in anti-de Sitter spacetime joined to a Minkowski region. In this setting, we show that the large discrepancy between the von Neumann entropy as calculated by Hawking and the requirements of unitarity is fixed by including new saddles in the gravitational path integral. These saddles arise in the replica method as complexified wormholes connecting different copies of the black hole. As the replica number $n \to 1$, the presence of these wormholes leads to the island rule for the computation of the fine-grained gravitational entropy. We discuss these replica wormholes explicitly in two-dimensional Jackiw-Teitelboim gravity coupled to matter.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-11-27T18:23:34Z</published>
+    <arxiv:comment>46 pages; v2 references added</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Ahmed Almheiri</name>
+    </author>
+    <author>
+      <name>Thomas Hartman</name>
+    </author>
+    <author>
+      <name>Juan Maldacena</name>
+    </author>
+    <author>
+      <name>Edgar Shaghoulian</name>
+    </author>
+    <author>
+      <name>Amirhossein Tajdini</name>
+    </author>
+    <arxiv:doi>10.1007/JHEP05(2020)013</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/JHEP05(2020)013" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2002.08950v1</id>
+    <title>Transcending the ensemble: baby universes, spacetime wormholes, and the order and disorder of black hole information</title>
+    <updated>2020-02-20T18:58:54Z</updated>
+    <link href="https://arxiv.org/abs/2002.08950v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2002.08950v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the 1980's, work by Coleman and by Giddings and Strominger linked the physics of spacetime wormholes to `baby universes' and an ensemble of theories. We revisit such ideas, using features associated with a negative cosmological constant and asymptotically AdS boundaries to strengthen the results, introduce a change in perspective, and connect with recent replica wormhole discussions of the Page curve. A key new feature is an emphasis on the role of null states. We explore this structure in detail in simple topological models of the bulk that allow us to compute the full spectrum of associated boundary theories. The dimension of the asymptotically AdS Hilbert space turns out to become a random variable $Z$, whose value can be less than the naive number $k$ of independent states in the theory. For $k&gt;Z$, consistency arises from an exact degeneracy in the inner product defined by the gravitational path integral, so that many a priori independent states differ only by a null state. We argue that a similar property must hold in any consistent gravitational path integral. We also comment on other aspects of extrapolations to more complicated models, and on possible implications for the black hole information problem in the individual members of the above ensemble.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-02-20T18:58:54Z</published>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Donald Marolf</name>
+    </author>
+    <author>
+      <name>Henry Maxfield</name>
+    </author>
+    <arxiv:doi>10.1007/JHEP08(2020)044</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/JHEP08(2020)044" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1811.05382v3</id>
+    <title>Flat entanglement spectra in fixed-area states of quantum gravity</title>
+    <updated>2019-10-11T07:47:09Z</updated>
+    <link href="https://arxiv.org/abs/1811.05382v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1811.05382v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We use the Einstein-Hilbert gravitational path integral to investigate gravitational entanglement at leading order $O(1/G)$. We argue that semiclassical states prepared by a Euclidean path integral have the property that projecting them onto a subspace in which the Ryu-Takayanagi or Hubeny-Rangamani-Takayanagi surface has definite area gives a state with a flat entanglement spectrum at this order in gravitational perturbation theory. This means that the reduced density matrix can be approximated as proportional to the identity to the extent that its Renyi entropies $S_n$ are independent of $n$ at this order. The $n$-dependence of $S_n$ in more general states then arises from sums over the RT/HRT-area, which are generally dominated by different values of this area for each $n$. This provides a simple picture of gravitational entanglement, bolsters the connection between holographic systems and tensor network models, clarifies the bulk interpretation of algebraic centers which arise in the quantum error-correcting description of holography, and strengthens the connection between bulk and boundary modular Hamiltonians described by Jafferis, Lewkowycz, Maldacena, and Suh.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-11-13T16:19:06Z</published>
+    <arxiv:comment>29 pages, 3 figures; v2: added references and minor corrections, removed an incorrect assertion about the necessity of Renyi flatness for preserving the bulk algebra in the entanglement wedge under boundary modular flow; v3: minor clarifications added to the Discussion section</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Xi Dong</name>
+    </author>
+    <author>
+      <name>Daniel Harlow</name>
+    </author>
+    <author>
+      <name>Donald Marolf</name>
+    </author>
+    <arxiv:doi>10.1007/JHEP10(2019)240</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/JHEP10(2019)240" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0804.2182v3</id>
+    <title>Relative entropy and the Bekenstein bound</title>
+    <updated>2008-08-25T16:27:14Z</updated>
+    <link href="https://arxiv.org/abs/0804.2182v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0804.2182v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Elaborating on a previous work by Marolf et al, we relate some exact results in quantum field theory and statistical mechanics to the Bekenstein universal bound on entropy. Specifically, we consider the relative entropy between the vacuum and another state, both reduced to a local region. We propose that, with the adequate interpretation, the positivity of the relative entropy in this case constitutes a well defined statement of the bound in flat space. We show that this version arises naturally from the original derivation of the bound from the generalized second law when quantum effects are taken into account. In this formulation the bound holds automatically, and in particular it does not suffer from the proliferation of the species problem. The results suggest that while the bound is relevant at the classical level, it does not introduce new physical constraints semiclassically.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2008-04-14T13:38:42Z</published>
+    <arxiv:comment>12 pages, 1 figure, minor changes and references added</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <arxiv:journal_ref>Class.Quant.Grav.25:205021,2008</arxiv:journal_ref>
+    <author>
+      <name>H. Casini</name>
+    </author>
+    <arxiv:doi>10.1088/0264-9381/25/20/205021</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/0264-9381/25/20/205021" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1601.04744v2</id>
+    <title>Local subsystems in gauge theory and gravity</title>
+    <updated>2016-09-08T19:18:03Z</updated>
+    <link href="https://arxiv.org/abs/1601.04744v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1601.04744v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the problem of defining localized subsystems in gauge theory and gravity. Such systems are associated to spacelike hypersurfaces with boundaries and provide the natural setting for studying entanglement entropy of regions of space. We present a general formalism to associate a gauge-invariant classical phase space to a spatial slice with boundary by introducing new degrees of freedom on the boundary. In Yang-Mills theory the new degrees of freedom are a choice of gauge on the boundary, transformations of which are generated by the normal component of the nonabelian electric field. In general relativity the new degrees of freedom are the location of a codimension-2 surface and a choice of conformal normal frame. These degrees of freedom transform under a group of surface symmetries, consisting of diffeomorphisms of the codimension-2 boundary, and position-dependent linear deformations of its normal plane. We find the observables which generate these symmetries, consisting of the conformal normal metric and curvature of the normal connection. We discuss the implications for the problem of defining entanglement entropy in quantum gravity. Our work suggests that the Bekenstein-Hawking entropy may arise from the different ways of gluing together two partial Cauchy surfaces at a cross-section of the horizon.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-01-18T22:25:06Z</published>
+    <arxiv:comment>46 pages. v2: Error corrected in appendix B, results unchanged</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <arxiv:journal_ref>JHEP 09 (2016) 102</arxiv:journal_ref>
+    <author>
+      <name>William Donnelly</name>
+    </author>
+    <author>
+      <name>Laurent Freidel</name>
+    </author>
+    <arxiv:doi>10.1007/JHEP09(2016)102</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/JHEP09(2016)102" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/gr-qc/0703134v1</id>
+    <title>The symplectic 2-form and Poisson bracket of null canonical gravity</title>
+    <updated>2007-03-27T19:47:49Z</updated>
+    <link href="https://arxiv.org/abs/gr-qc/0703134v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/gr-qc/0703134v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  It is well known that free (unconstrained) initial data for the gravitational field in general relativity can be identified on an initial hypersurface consisting of two intersecting null hypersurfaces. Here the phase space of vacuum general relativity associated with such an initial data hypersurface is defined; a Poisson bracket is defined, via Peierls' prescription, on sufficiently regular functions on this phase space, called ``observables''; and a bracket on initial data is defined so that it reproduces the Peierls bracket between observables when these are expressed in terms of the initial data. The brackets between all elements of a free initial data set are calculated explicitly. The bracket on initial data presented here has all the characteristics of a Poisson bracket except that it does not satisfy the Jacobi relations (even though the brackets between the observables do).
+  The initial data set used is closely related to that of Sachs. However, one significant difference is that it includes a ``new'' pair of degrees of freedom on the intersection of the two null hypersurfaces which are present but quite hidden in Sachs' formalism. As a step in the calculation an explicit expression for the symplectic 2-form in terms of these free initial data is obtained.</summary>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2007-03-27T19:47:49Z</published>
+    <arxiv:comment>132 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="gr-qc"/>
+    <author>
+      <name>Michael P. Reisenberger</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.34924v1</id>
+    <title>An algebraic quantization of gravity from the null cone</title>
+    <updated>2026-11-25T18:58:55Z</updated>
+    <link href="https://arxiv.org/abs/2611.34924v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.34924v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose a background independent quantization of vacuum general relativity on four dimensional Lorentzian spacetimes. Starting from first order gravity, we solve the gravitational constraints on intersecting null cones of a bulk subregion and obtain the reduced phase space at finite $G_N$. We promote its canonical Poisson brackets to commutation relations and use deformations of the reduced action to define an algebra of observables. Equipped with this, we use Gaussian wavefunctions of canonical pairs to construct a nonperturbative Hilbert space representation, for which this algebra generates a type I factor. By composing amplitudes between states prepared on null cones, we then obtain a Lorentzian path integral in which each sum over intermediate states converges absolutely. As a check, we compute the amplitude for graviton pair creation and annihilation on a null cone nonperturbatively in $G_N$ and find a finite closed form expression, even though expanding first in $G_N$ yields a logarithmic divergence. We next use diffeomorphism invariance of the path integral to show that a macroscopic causal diamond with a given maximum size has a finite dimensional Hilbert space. From the Lorentzian trace we obtain the Bekenstein Hawking entropy for marginally trapped surfaces and calculate its logarithmic correction for large Schwarzschild black holes, recovering at one loop the coefficient Sen obtained through Euclidean methods. We end by deriving the semiclassical Einstein equations to one loop as the low energy limit of this theory.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-25T18:58:55Z</published>
+    <arxiv:comment>54 pages + appendices, 34 figures</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Venkatesa Chandrasekaran</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/0712.2541v4</id>
+    <title>The Poisson bracket on free null initial data for gravity</title>
+    <updated>2009-06-26T14:50:27Z</updated>
+    <link href="https://arxiv.org/abs/0712.2541v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/0712.2541v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Free initial data for general relativity on a pair of intersecting null hypersurfaces are well known, but the lack of a Poisson bracket and concerns about caustics have stymied the development of a constraint free canonical theory. Here it is pointed out how caustics and generator crossings can be neatly avoided and a Poisson bracket on free data is given. On sufficiently regular functions of the solution spacetime geometry this bracket matches the Poisson bracket defined on such functions by the Hilbert action via Peierls' prescription. The symplectic form is also given in terms of free data.</summary>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2007-12-15T22:18:55Z</published>
+    <arxiv:comment>4 pages,1 figure. Some changes to text to improve clarity of presentation, this is the final published version</arxiv:comment>
+    <arxiv:primary_category term="gr-qc"/>
+    <arxiv:journal_ref>Phys.Rev.Lett.101:211101,2008</arxiv:journal_ref>
+    <author>
+      <name>Michael P. Reisenberger</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevLett.101.211101</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevLett.101.211101" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/hep-th/9905177v3</id>
+    <title>A Covariant Entropy Conjecture</title>
+    <updated>1999-06-24T07:20:14Z</updated>
+    <link href="https://arxiv.org/abs/hep-th/9905177v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/hep-th/9905177v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We conjecture the following entropy bound to be valid in all space-times admitted by Einstein's equation: Let A be the area of any two-dimensional surface. Let L be a hypersurface generated by surface-orthogonal null geodesics with non-positive expansion. Let S be the entropy on L. Then S does not exceed A/4.
+  We present evidence that the bound can be saturated, but not exceeded, in cosmological solutions and in the interior of black holes. For systems with limited self-gravity it reduces to Bekenstein's bound. Because the conjecture is manifestly time reversal invariant, its origin cannot be thermodynamic, but must be statistical. Thus it places a fundamental limit on the number of degrees of freedom in nature.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>1999-05-24T23:54:35Z</published>
+    <arxiv:comment>41 pages, 7 figures. v2,v3: references added</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <arxiv:journal_ref>JHEP 9907:004,1999</arxiv:journal_ref>
+    <author>
+      <name>Raphael Bousso</name>
+      <arxiv:affiliation>Stanford</arxiv:affiliation>
+    </author>
+    <arxiv:doi>10.1088/1126-6708/1999/07/004</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/1126-6708/1999/07/004" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.02189v3</id>
+    <title>Algebras and Hilbert spaces from gravitational path integrals: Understanding Ryu-Takayanagi/HRT as entropy without AdS/CFT</title>
+    <updated>2024-10-15T20:28:03Z</updated>
+    <link href="https://arxiv.org/abs/2310.02189v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.02189v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent works by Chandrasekaran, Penington, and Witten have shown in various special contexts that the quantum-corrected Ryu-Takayanagi (RT) entropy (or its covariant Hubeny-Rangamani-Takayanagi (HRT) generalization) can be understood as computing an entropy on an algebra of bulk observables. These arguments do not rely on the existence of a local holographic dual field theory. We show that analogous-but-stronger results hold in any UV-completion of asymptotically AdS quantum gravity with a Euclidean path integral satisfying a simple and (largely) familiar set of axioms. We consider a quantum context in which a standard Lorentz-signature classical bulk limit would have Cauchy slices with asymptotic boundaries $B_L \sqcup B_R$ where both $B_L$ and $B_R$ are compact manifolds without boundary. Our main result is that (the UV-completion of) the quantum gravity path integral defines type I von Neumann algebras ${\cal A}^{B_L}_L$, ${\cal A}^{B_R}_{R}$ of observables acting respectively at $B_L$, $B_R$ such that ${\cal A}^{B_L}_L$, ${\cal A}^{B_R}_{R}$ are commutants. The path integral also defines entropies on ${\cal A}^{B_L}_L, {\cal A}^{B_R}_R$. Positivity of the Hilbert space inner product then turns out to require the entropy of any projection operator to be quantized in the form $\ln N$ for some $N \in {\mathbb Z}^+$ (unless it is infinite). As a result, our entropies can be written in terms of standard density matrices and standard Hilbert space traces. Furthermore, in appropriate semiclassical limits our entropies are computed by the RT-formula with quantum corrections. Our work thus provides a Hilbert space interpretation of the RT entropy. Since our axioms do not severely constrain UV bulk structures, it is plausible that they hold equally well for successful formulations of string field theory, spin-foam models, or any other approach to constructing a UV-complete theory of gravity.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-03T16:35:04Z</published>
+    <arxiv:comment>74 pages, 13 figures; v2: minor edits, additional comments, references updated; v3: title slightly modified</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <arxiv:journal_ref>J. High Energ. Phys. 2024, 63 (2024)</arxiv:journal_ref>
+    <author>
+      <name>Eugenia Colafranceschi</name>
+    </author>
+    <author>
+      <name>Xi Dong</name>
+    </author>
+    <author>
+      <name>Donald Marolf</name>
+    </author>
+    <author>
+      <name>Zhencheng Wang</name>
+    </author>
+    <arxiv:doi>10.1007/JHEP10(2024)063</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/JHEP10(2024)063" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1205.0971v2</id>
+    <title>Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions</title>
+    <updated>2013-02-27T07:11:03Z</updated>
+    <link href="https://arxiv.org/abs/1205.0971v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1205.0971v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Euclidean gravity method has been successful in computing logarithmic corrections to extremal black hole entropy in terms of low energy data, and gives results in perfect agreement with the microscopic results in string theory. Motivated by this success we apply Euclidean gravity to compute logarithmic corrections to the entropy of various non-extremal black holes in different dimensions, taking special care of integration over the zero modes and keeping track of the ensemble in which the computation is done. These results provide strong constraint on any ultraviolet completion of the theory if the latter is able to give an independent computation of the entropy of non-extremal black holes from microscopic description. For Schwarzschild black holes in four space-time dimensions the macroscopic result seems to disagree with the existing result in loop quantum gravity.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-05-04T14:57:08Z</published>
+    <arxiv:comment>LaTeX, 40 pages; corrected small typos and added references</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <arxiv:journal_ref>JHEP04(2013)156</arxiv:journal_ref>
+    <author>
+      <name>Ashoke Sen</name>
+    </author>
+    <arxiv:doi>10.1007/JHEP04(2013)156</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/JHEP04(2013)156" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2306.01837v3</id>
+    <title>Generalized entropy for general subregions in quantum gravity</title>
+    <updated>2023-12-07T16:45:01Z</updated>
+    <link href="https://arxiv.org/abs/2306.01837v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.01837v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider quantum algebras of observables associated with subregions in theories of Einstein gravity coupled to matter in the $G_N\rightarrow 0$ limit. When the subregion is spatially compact or encompasses an asymptotic boundary, we argue that the algebra is a type II von Neumann factor. To do so in the former case we introduce a model of an observer living in the region; in the latter, the ADM Hamiltonian effectively serves as an observer. In both cases the entropy of states on which this algebra acts is UV finite, and we find that it agrees, up to a state-independent constant, with the generalized entropy. For spatially compact regions the algebra is type II$_1$, implying the existence of an entropy maximizing state, which realizes a version of Jacobson's entanglement equilibrium hypothesis. The construction relies on the existence of well-motivated but conjectural states whose modular flow is geometric at an instant in time. Our results generalize the recent work of Chandrasekaran, Longo, Penington, and Witten on an algebra of operators for the static patch of de Sitter space.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-06-02T18:00:06Z</published>
+    <arxiv:comment>60 pages + 22 pages in appendices; v2 includes extra references and fixes some typos; v3 fixes two additional typos and matches the version in JHEP</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <arxiv:journal_ref>J. High Energ. Phys. 2023, 20 (2023)</arxiv:journal_ref>
+    <author>
+      <name>Kristan Jensen</name>
+    </author>
+    <author>
+      <name>Jonathan Sorce</name>
+    </author>
+    <author>
+      <name>Antony Speranza</name>
+    </author>
+    <arxiv:doi>10.1007/JHEP12(2023)020</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/JHEP12(2023)020" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2309.03932v3</id>
+    <title>Null Raychaudhuri: Canonical Structure and the Dressing Time</title>
+    <updated>2023-11-17T15:21:49Z</updated>
+    <link href="https://arxiv.org/abs/2309.03932v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2309.03932v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We initiate a study of gravity focusing on generic null hypersurfaces, non-perturbatively in the Newton coupling. We present an off-shell account of the extended phase space of the theory, which includes the expected spin-2 data as well as spin-0, spin-1 and arbitrary matter degrees of freedom. We construct the charges and the corresponding kinematic Poisson brackets, employing a Beltrami parameterization of the spin-2 modes. We explicitly show that the constraint algebra closes, the details of which depend on the non-perturbative mixing between spin-0 and spin-2 modes. Finally we show that the spin zero sector encodes a notion of a clock, called dressing time, which is dynamical and conjugate to the constraint.
+  It is well-known that the null Raychaudhuri equation describes how the geometric data of a null hypersurface evolve in null time in response to gravitational radiation and external matter. Our analysis leads to three complementary viewpoints on this equation. First, it can be understood as a Carrollian stress tensor conservation equation. Second, we construct spin-$0$, spin-$2$ and matter stress tensors that act as generators of null time reparametrizations for each sector. This leads to the perspective that the null Raychaudhuri equation can be understood as imposing that the sum of CFT-like stress tensors vanishes. Third, we solve the Raychaudhuri constraint non-perturbatively. The solution relates the dressing time to the spin-$2$ and matter boost charge operators.
+  Finally we establish that the corner charge corresponding to the boost operator in the dressing time frame is monotonic. These results show that the notion of an observer can be thought of as emerging from the gravitational degrees of freedom themselves. We briefly mention that the construction offers new insights into focusing conjectures.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-09-07T17:49:57Z</published>
+    <arxiv:comment>V3, Refs added, minor modifications, boost charge discussion improved in Section 5.3</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Luca Ciambelli</name>
+    </author>
+    <author>
+      <name>Laurent Freidel</name>
+    </author>
+    <author>
+      <name>Robert G. Leigh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1404.5635v2</id>
+    <title>Proof of a Quantum Bousso Bound</title>
+    <updated>2014-05-08T18:02:07Z</updated>
+    <link href="https://arxiv.org/abs/1404.5635v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1404.5635v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We prove the generalized Covariant Entropy Bound, $ΔS\leq (A-A')/4G\hbar$, for light-sheets with initial area $A$ and final area $A'$. The entropy $ΔS$ is defined as a difference of von Neumann entropies of an arbitrary state and the vacuum, with both states restricted to the light-sheet under consideration. The proof applies to free fields, in the limit where gravitational backreaction is small. We do not assume the null energy condition. In regions where it is violated, we find that the bound is protected by the defining property of light-sheets: that their null generators are nowhere expanding.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-04-22T20:05:59Z</published>
+    <arxiv:comment>19 pages, 3 figures; v2: references added</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <arxiv:journal_ref>Phys. Rev. D 90, 044002 (2014)</arxiv:journal_ref>
+    <author>
+      <name>Raphael Bousso</name>
+    </author>
+    <author>
+      <name>Horacio Casini</name>
+    </author>
+    <author>
+      <name>Zachary Fisher</name>
+    </author>
+    <author>
+      <name>Juan Maldacena</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevD.90.044002</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevD.90.044002" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1406.4545v1</id>
+    <title>Entropy on a null surface for interacting quantum field theories and the Bousso bound</title>
+    <updated>2014-06-17T21:24:55Z</updated>
+    <link href="https://arxiv.org/abs/1406.4545v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1406.4545v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study the vacuum-subtracted von Neumann entropy of a segment on a null plane. We argue that for interacting quantum field theories in more than two dimensions, this entropy has a simple expression in terms of the expectation value of the null components of the stress tensor on the null interval. More explicitly $ΔS = 2π\int d^{d-2}y \int_0^1 dx^+\, g(x^+)\, \langle T_{++}\rangle$, where $g(x^+)$ is a theory-dependent function. This function is constrained by general properties of quantum relative entropy. These constraints are enough to extend our recent free field proof of the quantum Bousso bound to the interacting case.
+  This unusual expression for the entropy as the expectation value of an operator implies that the entropy is equal to the modular Hamiltonian, $ΔS = \langle ΔK \rangle $, where $K$ is the operator in the right hand side. We explain how this equality is compatible with a non-zero value for $ΔS$. Finally, we also compute explicitly the function $g(x^+)$ for theories that have a gravity dual.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2014-06-17T21:24:55Z</published>
+    <arxiv:comment>35 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <arxiv:journal_ref>Phys. Rev. D 91, 084030 (2015)</arxiv:journal_ref>
+    <author>
+      <name>Raphael Bousso</name>
+    </author>
+    <author>
+      <name>Horacio Casini</name>
+    </author>
+    <author>
+      <name>Zachary Fisher</name>
+    </author>
+    <author>
+      <name>Juan Maldacena</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevD.91.084030</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevD.91.084030" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1902.06062v3</id>
+    <title>A C*-algebraic approach to interacting quantum field theories</title>
+    <updated>2021-11-22T20:13:31Z</updated>
+    <link href="https://arxiv.org/abs/1902.06062v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1902.06062v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A novel C*-algebraic framework is presented for relativistic quantum field theories, fixed by a Lagrangean. It combines the postulates of local quantum physics, encoded in the Haag-Kastler axioms, with insights gained in the perturbative approach to quantum field theory. Key ingredients are an appropriate version of Bogolubov's relative $S$-operators and a reformulation of the Schwinger-Dyson equations. These are used to define for any classical relativistic Lagrangean of a scalar field a non-trivial local net of C*-algebras, encoding the resulting interactions at the quantum level. The construction works in any number of space-time dimensions. It reduces the longstanding existence problem of interacting quantum field theories in physical spacetimeto the question of whether the C*-algebras so constructed admit suitable states, such as stable ground and equilibrium states. The method is illustrated on the example of a non-interacting field and it is shown how to pass from it within the algebra to interacting theories by relying on a rigorous local version of the interaction picture.</summary>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-02-16T08:06:16Z</published>
+    <arxiv:comment>28 pages, 4 figures, v3: sign error corrected</arxiv:comment>
+    <arxiv:primary_category term="math-ph"/>
+    <author>
+      <name>Detlev Buchholz</name>
+    </author>
+    <author>
+      <name>Klaus Fredenhagen</name>
+    </author>
+    <arxiv:doi>10.1007/s00220-020-03700-9</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s00220-020-03700-9" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1609.00026v1</id>
+    <title>Lectures on Gravity and Entanglement</title>
+    <updated>2016-08-31T20:09:50Z</updated>
+    <link href="https://arxiv.org/abs/1609.00026v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1609.00026v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The AdS/CFT correspondence provides quantum theories of gravity in which spacetime and gravitational physics emerge from ordinary non-gravitational quantum systems with many degrees of freedom. Recent work in this context has uncovered fascinating connections between quantum information theory and quantum gravity, suggesting that spacetime geometry is directly related to the entanglement structure of the underlying quantum mechanical degrees of freedom and that aspects of spacetime dynamics (gravitation) can be understood from basic quantum information theoretic constraints. In these notes, we provide an elementary introduction to these developments, suitable for readers with some background in general relativity and quantum field theory. The notes are based on lectures given at the CERN Spring School 2014, the Jerusalem Winter School 2014, the TASI Summer School 2015, and the Trieste Spring School 2015.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-08-31T20:09:50Z</published>
+    <arxiv:comment>75 pages, beta version: please e-mail corrections</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Mark Van Raamsdonk</name>
+    </author>
+    <arxiv:doi>10.1142/9789813149441_0005</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1142/9789813149441_0005" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2407.11132v2</id>
+    <title>Quantum Null Geometry and Gravity</title>
+    <updated>2024-12-14T19:27:22Z</updated>
+    <link href="https://arxiv.org/abs/2407.11132v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.11132v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this work, we demonstrate that quantizing gravity on a null hypersurface leads to the emergence of a CFT associated with each null ray. This result stems from the ultralocal nature of null physics and is derived through a canonical analysis of the Raychaudhuri equation, interpreted as a constraint generating null time reparametrizations. The CFT exhibits a non-zero central charge, providing a mechanism for the quantum emergence of time in gravitational systems and an associated choice of vacuum state. Our analysis reveals that the central charge quantifies the degrees of freedom along each null ray. Throughout our investigation, the area element of a cut plays a crucial role, necessitating its treatment as a quantum operator due to its dynamic nature in phase space or because of quantum backreaction. Furthermore, we show that the total central charge diverges in a perturbative analysis due to the infinite number of null generators. This divergence is resolved if there is a discrete spectrum for the area form operator. We introduce the concept of `embadons' to denote these localized geometric units of area, the fundamental building blocks of geometry at a mesoscopic quantum gravity scale.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-15T18:00:08Z</published>
+    <arxiv:comment>V2, minor improvements and references added. Version published in JHEP</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Luca Ciambelli</name>
+    </author>
+    <author>
+      <name>Laurent Freidel</name>
+    </author>
+    <author>
+      <name>Robert G. Leigh</name>
+    </author>
+    <arxiv:doi>10.1007/JHEP12(2024)028</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/JHEP12(2024)028" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1706.00479v1</id>
+    <title>Fock representation of gravitational boundary modes and the discreteness of the area spectrum</title>
+    <updated>2017-06-01T20:01:32Z</updated>
+    <link href="https://arxiv.org/abs/1706.00479v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1706.00479v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this article, we study the quantum theory of gravitational boundary modes on a null surface. These boundary modes are given by a spinor and a spinor-valued two-form, which enter the gravitational boundary term for self-dual gravity. Using a Fock representation, we quantise the boundary fields, and show that the area of a two-dimensional cross section turns into the difference of two number operators. The spectrum is discrete, and it agrees with the one known from loop quantum gravity with the correct dependence on the Barbero--Immirzi parameter. No discrete structures (such as spin network functions, or triangulations of space) are ever required---the entire derivation happens at the level of the continuum theory. In addition, the area spectrum is manifestly Lorentz invariant.</summary>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-06-01T20:01:32Z</published>
+    <arxiv:comment>27 pages, two figures</arxiv:comment>
+    <arxiv:primary_category term="gr-qc"/>
+    <arxiv:journal_ref>Ann. Henri Poincaré 18 (2017), 3695</arxiv:journal_ref>
+    <author>
+      <name>Wolfgang Wieland</name>
+    </author>
+    <arxiv:doi>10.1007/s00023-017-0598-6</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/s00023-017-0598-6" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/gr-qc/9403003v1</id>
+    <title>Geometrodynamics of Schwarzschild Black Holes</title>
+    <updated>1994-03-01T21:44:32Z</updated>
+    <link href="https://arxiv.org/abs/gr-qc/9403003v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/gr-qc/9403003v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The curvature coordinates $T,R$ of a Schwarz\-schild spacetime are turned into canonical coordinates $T(r), {\sf R}(r)$ on the phase space of spherically symmetric black holes. The entire dynamical content of the Hamiltonian theory is reduced to the constraints requiring that the momenta $P_{T}(r), P_{\sf R}(r)$ vanish. What remains is a conjugate pair of canonical variables $m$ and $p$ whose values are the same on every embedding. The coordinate $m$ is the Schwarzschild mass, and the momentum $p$ the difference of parametrization times at right and left infinities. The Dirac constraint quantization in the new representation leads to the state functional $Ψ(m; T, {\sf R}] = Ψ(m)$ which describes an unchanging superposition of black holes with different masses. The new canonical variables may be employed in the study of collapsing matter systems.</summary>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>1994-03-01T21:44:32Z</published>
+    <arxiv:comment>44 pages, Latex file, UU-REL-94/3/1</arxiv:comment>
+    <arxiv:primary_category term="gr-qc"/>
+    <arxiv:journal_ref>Phys.Rev.D50:3961-3981,1994</arxiv:journal_ref>
+    <author>
+      <name>Karel V. Kuchař</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevD.50.3961</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevD.50.3961" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/hep-th/9306069v2</id>
+    <title>The Stretched Horizon and Black Hole Complementarity</title>
+    <updated>1993-06-28T23:07:28Z</updated>
+    <link href="https://arxiv.org/abs/hep-th/9306069v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/hep-th/9306069v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Three postulates asserting the validity of conventional quantum theory, semi-classical general relativity and the statistical basis for thermodynamics are introduced as a foundation for the study of black hole evolution. We explain how these postulates may be implemented in a ``stretched horizon'' or membrane description of the black hole, appropriate to a distant observer. The technical analysis is illustrated in the simplified context of 1+1 dimensional dilaton gravity. Our postulates imply that the dissipative properties of the stretched horizon arise from a course graining of microphysical degrees of freedom that the horizon must possess. A principle of black hole complementarity is advocated. The overall viewpoint is similar to that pioneered by 't~Hooft but the detailed implementation is different.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>1993-06-16T00:48:25Z</published>
+    <arxiv:comment>(some misprints in equations have been fixed), 48 pages (including figures), SU-ITP-93-15</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <arxiv:journal_ref>Phys.Rev.D48:3743-3761,1993</arxiv:journal_ref>
+    <author>
+      <name>L. Susskind</name>
+    </author>
+    <author>
+      <name>L. Thorlacius</name>
+    </author>
+    <author>
+      <name>J. Uglum</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevD.48.3743</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevD.48.3743" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/gr-qc/9303006v3</id>
+    <title>General Laws of Black-Hole Dynamics</title>
+    <updated>1994-05-25T06:08:20Z</updated>
+    <link href="https://arxiv.org/abs/gr-qc/9303006v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/gr-qc/9303006v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  A general definition of a black hole is given, and general `laws of black-hole dynamics' derived. The definition involves something similar to an apparent horizon, a trapping horizon, defined as a hypersurface foliated by marginal surfaces of one of four non-degenerate types, described as future or past, and outer or inner. If the boundary of an inextendible trapped region is suitably regular, then it is a (possibly degenerate) trapping horizon. The future outer trapping horizon provides the definition of a black hole. Outer marginal surfaces have spherical or planar topology. Trapping horizons are null only in the instantaneously stationary case, and otherwise outer trapping horizons are spatial and inner trapping horizons are Lorentzian. Future outer trapping horizons have non-decreasing area form, constant only in the null case---the `second law'. A definition of the trapping gravity of an outer trapping horizon is given, generalizing surface gravity. The total trapping gravity of a compact outer marginal surface has an upper bound, attained if and only if the trapping gravity is constant---the `zeroth law'. The variation of the area form along an outer trapping horizon is determined by the trapping gravity and an energy flux---the `first law'.</summary>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>1993-03-02T15:27:53Z</published>
+    <arxiv:comment>16 pages</arxiv:comment>
+    <arxiv:primary_category term="gr-qc"/>
+    <author>
+      <name>Sean A. Hayward</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevD.49.6467</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevD.49.6467" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2112.12828v5</id>
+    <title>Gravity and the Crossed Product</title>
+    <updated>2022-09-19T13:30:09Z</updated>
+    <link href="https://arxiv.org/abs/2112.12828v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2112.12828v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recently Leutheusser and Liu [1,2] identified an emergent algebra of Type III$_1$ in the operator algebra of ${\mathcal N}=4$ super Yang-Mills theory for large $N$. Here we describe some $1/N$ corrections to this picture and show that the emergent Type III$_1$ algebra becomes an algebra of Type II$_\infty$. The Type II$_\infty$ algebra is the crossed product of the Type III$_1$ algebra by its modular automorphism group. In the context of the emergent Type II$_\infty$ algebra, the entropy of a black hole state is well-defined up to an additive constant, independent of the state. This is somewhat analogous to entropy in classical physics.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-12-23T20:27:03Z</published>
+    <arxiv:comment>28 pp, a number of corrections in v. 2, minor corrections in v. 3,4,5</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Edward Witten</name>
+    </author>
+    <arxiv:doi>10.1007/JHEP10(2022)008</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/JHEP10(2022)008" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1105.3445v6</id>
+    <title>A proof of the generalized second law for rapidly changing fields and arbitrary horizon slices</title>
+    <updated>2018-10-17T02:25:50Z</updated>
+    <link href="https://arxiv.org/abs/1105.3445v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1105.3445v6" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The generalized second law is proven for semiclassical quantum fields falling across a causal horizon, minimally coupled to general relativity. The proof is much more general than previous proofs in that it permits the quantum fields to be rapidly changing with time, and shows that entropy increases when comparing any slice of the horizon to any earlier slice. The proof requires the existence of an algebra of observables restricted to the horizon, satisfying certain axioms (Determinism, Ultralocality, Local Lorentz Invariance, and Stability). These axioms are explicitly verified in the case of free fields of various spins, as well as 1+1 conformal field theories. The validity of the axioms for other interacting theories is discussed.</summary>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-05-17T18:03:55Z</published>
+    <arxiv:comment>44 pages, 1 fig. v3: clarified Sec. 2; signs, factors/notation corrected in Eq. 75-80, 105-107; reflects published version. v4: clearer axioms in Sec. 2.3, fixed compensating factor of 2 errors in Eq. 54,74 etc., and other errors. Results unaffected. v5: fixed typos. v6: replaced faulty 1+1 CFT argument, added note on recent progress</arxiv:comment>
+    <arxiv:primary_category term="gr-qc"/>
+    <arxiv:journal_ref>Phys. Rev. D 85, 104049 (2012)</arxiv:journal_ref>
+    <author>
+      <name>Aron C. Wall</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevD.85.104049</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevD.85.104049" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1211.3880v1</id>
+    <title>The symplectic 2-form for gravity in terms of free null initial data</title>
+    <updated>2012-11-16T12:54:21Z</updated>
+    <link href="https://arxiv.org/abs/1211.3880v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1211.3880v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A hypersurface formed of two null sheets, or "light fronts", swept out by the future null normal geodesics emerging from a common spacelike 2-disk can serve as a Cauchy surface for a region of spacetime. Already in the 1960s free (unconstrained) initial data for general relativity were found for such hypersurfaces. Here an expression is obtained for the symplectic 2-form of vacuum general relativity in terms of such free data. This can be done, even though variations of the geometry do not in general preserve the nullness of the initial hypersurface, because of the diffeomorphism gauge invariance of general relativity. The present expression for the symplectic 2-form has been used previously to calculate the Poisson brackets of the free data.</summary>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-11-16T12:54:21Z</published>
+    <arxiv:comment>44 pages, 2 figures</arxiv:comment>
+    <arxiv:primary_category term="gr-qc"/>
+    <author>
+      <name>Michael P. Reisenberger</name>
+    </author>
+    <arxiv:doi>10.1088/0264-9381/30/15/155022</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/0264-9381/30/15/155022" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1804.01081v2</id>
+    <title>The Factorization Problem in Jackiw-Teitelboim Gravity</title>
+    <updated>2019-11-08T12:42:16Z</updated>
+    <link href="https://arxiv.org/abs/1804.01081v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1804.01081v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this note we study the $1+1$ dimensional Jackiw-Teitelboim gravity in Lorentzian signature, explicitly constructing the gauge-invariant classical phase space and the quantum Hilbert space and Hamiltonian. We also semiclassically compute the Hartle-Hawking wave function in two different bases of this Hilbert space. We then use these results to illustrate the gravitational version of the factorization problem of AdS/CFT: the Hilbert space of the two-boundary system tensor-factorizes on the CFT side, which appears to be in tension with the existence of gauge constraints in the bulk. In this model the tension is acute: we argue that JT gravity is a sensible quantum theory, based on a well-defined Lorentzian bulk path integral, which has no CFT dual. In bulk language, it has wormholes but it does not have black hole microstates. It does however give some hint as to what could be added to to rectify these issues, and we give an example of how this works using the SYK model. Finally we suggest that similar comments should apply to pure Einstein gravity in $2+1$ dimensions, which we'd then conclude also cannot have a CFT dual, consistent with the results of Maloney and Witten.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-04-03T17:51:21Z</published>
+    <arxiv:comment>32 pages, 8 figures. v2: references added, and an algebra error pointed out by H. Lin fixed in the construction of the Hamiltonian</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Daniel Harlow</name>
+    </author>
+    <author>
+      <name>Daniel Jafferis</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/gr-qc/9312002v3</id>
+    <title>The Off-Shell Black Hole</title>
+    <updated>1994-01-05T17:37:07Z</updated>
+    <link href="https://arxiv.org/abs/gr-qc/9312002v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/gr-qc/9312002v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  The standard (Euclidean) action principle for the gravitational field implies that for spacetimes with black hole topology, the opening angle at the horizon and the horizon area are canonical conjugates. It is shown that the opening angle bears the same relation to the horizon area that the time separation bears to the mass at infinity. The dependence of the wave function on this new degree of freedom is governed by an extended Wheeler-DeWitt equation. Summing over all horizon areas yields the black hole entropy.</summary>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <published>1993-12-01T21:07:55Z</published>
+    <arxiv:comment>5 pages, LaTeX, IASSNS-HEP-93/84 and UCD-93-34 (minor changes and some added speculation)</arxiv:comment>
+    <arxiv:primary_category term="gr-qc"/>
+    <arxiv:journal_ref>Class.Quant.Grav.12:1699-1704,1995</arxiv:journal_ref>
+    <author>
+      <name>S. Carlip</name>
+    </author>
+    <author>
+      <name>C. Teitelboim</name>
+    </author>
+    <arxiv:doi>10.1088/0264-9381/12/7/011</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/0264-9381/12/7/011" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2206.10780v5</id>
+    <title>An Algebra of Observables for de Sitter Space</title>
+    <updated>2023-07-03T14:54:23Z</updated>
+    <link href="https://arxiv.org/abs/2206.10780v5" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2206.10780v5" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We describe an algebra of observables for a static patch in de Sitter space, with operators gravitationally dressed to the worldline of an observer. The algebra is a von Neumann algebra of Type II$_1$. There is a natural notion of entropy for a state of such an algebra. There is a maximum entropy state, which corresponds to empty de Sitter space, and the entropy of any semiclassical state of the Type II$_1$ algebras agrees, up to an additive constant independent of the state, with the expected generalized entropy $S_{\text{gen}}=(A/4G_N)+S_{\text{out}}$. An arbitrary additive constant is present because of the renormalization that is involved in defining entropy for a Type II$_1$ algebra.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OA" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-06-22T00:22:20Z</published>
+    <arxiv:comment>54 pages, v2: added references, v3,v4: minor corrections, v5: correction at end of section 2.4</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Venkatesa Chandrasekaran</name>
+    </author>
+    <author>
+      <name>Roberto Longo</name>
+    </author>
+    <author>
+      <name>Geoff Penington</name>
+    </author>
+    <author>
+      <name>Edward Witten</name>
+    </author>
+    <arxiv:doi>10.1007/JHEP02(2023)082</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/JHEP02(2023)082" title="doi"/>
+  </entry>
+</feed>

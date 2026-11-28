@@ -1,0 +1,22 @@
+.venv/
+tools/
+__pycache__/
+*.pyc
+formal/QGFormal/.lake/
+# third-party papers are not redistributed; only our verification metadata is kept
+literature/*
+!literature/metadata/
+# private drafts
+correspondence/
+project_guidance
+# TeX build products
+manuscript/*.aux
+manuscript/*.log
+manuscript/*.out
+manuscript/*.toc
+manuscript/*.blg
+logs/lean_setup.log
+logs/compile_manuscript.log
+# local working files
+review/
+archive/

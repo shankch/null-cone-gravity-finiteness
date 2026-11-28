@@ -1,0 +1,2955 @@
+{
+ "meta": {
+  "description": "Bibliographic records verified for the second manuscript (manuscript2/refs2.bib).",
+  "date_checked": "2026-11-27",
+  "sources": [
+   "arXiv API (export.arxiv.org/api/query), one batch request for all arXiv identifiers",
+   "Crossref REST API (api.crossref.org/works/<DOI>), one request per DOI",
+   "INSPIRE REST API (inspirehep.net/api/arxiv/<id>) for publication info where the arXiv record has none"
+  ],
+  "conventions": [
+   "title/journal/volume/pages/year are the values used in manuscript2/refs2.bib",
+   "arxiv_* and crossref_* fields are the raw values returned by the services",
+   "key reuses the key of manuscript/refs.bib whenever that file already holds the same paper; suggested_key records the key proposed in the request when it differs",
+   "verified = true means authors, title, journal reference, year, arXiv id and DOI (where they exist) were matched against at least one of the services; differences are stated in note",
+   "urls_checked lists the requests actually made; the arXiv API was queried once with all identifiers in id_list, and the per-record URL is the single-identifier equivalent. arxiv_abs_url is the canonical abstract page, given for convenience and not fetched separately",
+   "part_b_statement_checks records the checks of technical statements against the full texts (arXiv PDF and TeX source of the version named in arxiv_version_read); equation numbers are those of that arXiv version"
+  ],
+  "number_of_records": 57
+ },
+ "records": [
+  {
+   "key": "BisognanoWichmann1975",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Joseph J. Bisognano",
+    "Eyvind H. Wichmann"
+   ],
+   "title": "On the duality condition for a Hermitian scalar field",
+   "journal": "J. Math. Phys.",
+   "volume": "16",
+   "pages": "985-1007",
+   "year": 1975,
+   "arxiv_id": null,
+   "arxiv_abs_url": null,
+   "arxiv_version_checked": null,
+   "arxiv_title": null,
+   "arxiv_authors": null,
+   "arxiv_journal_ref": null,
+   "doi": "10.1063/1.522605",
+   "crossref_title": "On the duality condition for a Hermitian scalar field",
+   "crossref_authors": [
+    "Joseph J. Bisognano",
+    "Eyvind H. Wichmann"
+   ],
+   "crossref_container": "Journal of Mathematical Physics",
+   "crossref_volume": "16",
+   "crossref_page_or_article_number": "985-1007",
+   "urls_checked": [
+    "https://api.crossref.org/works/10.1063/1.522605"
+   ],
+   "verified": true,
+   "note": "New key. manuscript/refs.bib holds a different paper under BisognanoWichmann1976 (J. Math. Phys. 17, 303), so this is not a duplicate.",
+   "part": "A"
+  },
+  {
+   "key": "HislopLongo1982",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Peter D. Hislop",
+    "Roberto Longo"
+   ],
+   "title": "Modular structure of the local algebras associated with the free massless scalar field theory",
+   "journal": "Commun. Math. Phys.",
+   "volume": "84",
+   "pages": "71-85",
+   "year": 1982,
+   "arxiv_id": null,
+   "arxiv_abs_url": null,
+   "arxiv_version_checked": null,
+   "arxiv_title": null,
+   "arxiv_authors": null,
+   "arxiv_journal_ref": null,
+   "doi": "10.1007/BF01208372",
+   "crossref_title": "Modular structure of the local algebras associated with the free massless scalar field theory",
+   "crossref_authors": [
+    "Peter D. Hislop",
+    "Roberto Longo"
+   ],
+   "crossref_container": "Communications in Mathematical Physics",
+   "crossref_volume": "84",
+   "crossref_page_or_article_number": "71-85",
+   "urls_checked": [
+    "https://api.crossref.org/works/10.1007/BF01208372"
+   ],
+   "verified": true,
+   "note": "",
+   "part": "A"
+  },
+  {
+   "key": "BrunettiGuidoLongo1993",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "R. Brunetti",
+    "D. Guido",
+    "R. Longo"
+   ],
+   "title": "Modular structure and duality in conformal quantum field theory",
+   "journal": "Commun. Math. Phys.",
+   "volume": "156",
+   "pages": "201-219",
+   "year": 1993,
+   "arxiv_id": "funct-an/9302008",
+   "arxiv_abs_url": "https://arxiv.org/abs/funct-an/9302008",
+   "arxiv_version_checked": "funct-an/9302008v1",
+   "arxiv_title": "Modular Structure and Duality in Conformal Quantum Field Theory",
+   "arxiv_authors": [
+    "R. Brunetti",
+    "D. Guido",
+    "R. Longo"
+   ],
+   "arxiv_journal_ref": "Commun.Math.Phys.156:201-220,1993",
+   "doi": "10.1007/BF02096738",
+   "crossref_title": "Modular structure and duality in conformal quantum field theory",
+   "crossref_authors": [
+    "R. Brunetti",
+    "D. Guido",
+    "R. Longo"
+   ],
+   "crossref_container": "Communications in Mathematical Physics",
+   "crossref_volume": "156",
+   "crossref_page_or_article_number": "201-219",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=funct-an/9302008",
+    "https://api.crossref.org/works/10.1007/BF02096738"
+   ],
+   "verified": true,
+   "note": "Crossref gives pages 201-219; the arXiv journal-ref field says 201-220. arXiv id funct-an/9302008 was found in addition to the data supplied.",
+   "part": "A"
+  },
+  {
+   "key": "GabbianiFrohlich1993",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Fabrizio Gabbiani",
+    "Jürg Fröhlich"
+   ],
+   "title": "Operator algebras and conformal field theory",
+   "journal": "Commun. Math. Phys.",
+   "volume": "155",
+   "pages": "569-640",
+   "year": 1993,
+   "arxiv_id": null,
+   "arxiv_abs_url": null,
+   "arxiv_version_checked": null,
+   "arxiv_title": null,
+   "arxiv_authors": null,
+   "arxiv_journal_ref": null,
+   "doi": "10.1007/BF02096729",
+   "crossref_title": "Operator algebras and conformal field theory",
+   "crossref_authors": [
+    "Fabrizio Gabbiani",
+    "Jürg Fröhlich"
+   ],
+   "crossref_container": "Communications in Mathematical Physics",
+   "crossref_volume": "155",
+   "crossref_page_or_article_number": "569-640",
+   "urls_checked": [
+    "https://api.crossref.org/works/10.1007/BF02096729"
+   ],
+   "verified": true,
+   "note": "",
+   "part": "A"
+  },
+  {
+   "key": "Takesaki1973",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Masamichi Takesaki"
+   ],
+   "title": "Duality for crossed products and the structure of von Neumann algebras of type III",
+   "journal": "Acta Math.",
+   "volume": "131",
+   "pages": "249-310",
+   "year": 1973,
+   "arxiv_id": null,
+   "arxiv_abs_url": null,
+   "arxiv_version_checked": null,
+   "arxiv_title": null,
+   "arxiv_authors": null,
+   "arxiv_journal_ref": null,
+   "doi": "10.1007/BF02392041",
+   "crossref_title": "Duality for crossed products and the structure of von Neumann algebras of type III",
+   "crossref_authors": [
+    "Masamichi Takesaki"
+   ],
+   "crossref_container": "Acta Mathematica",
+   "crossref_volume": "131",
+   "crossref_page_or_article_number": "249-310",
+   "urls_checked": [
+    "https://api.crossref.org/works/10.1007/BF02392041"
+   ],
+   "verified": true,
+   "note": "",
+   "part": "A"
+  },
+  {
+   "key": "Connes1973",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Alain Connes"
+   ],
+   "title": "Une classification des facteurs de type III",
+   "journal": "Ann. Sci. Ecole Norm. Sup. (4)",
+   "volume": "6",
+   "pages": "133-252",
+   "year": 1973,
+   "arxiv_id": null,
+   "arxiv_abs_url": null,
+   "arxiv_version_checked": null,
+   "arxiv_title": null,
+   "arxiv_authors": null,
+   "arxiv_journal_ref": null,
+   "doi": "10.24033/asens.1247",
+   "crossref_title": "Une classification des facteurs de type ${\\rm III}$",
+   "crossref_authors": [
+    "Alain Connes"
+   ],
+   "crossref_container": "Annales scientifiques de l'École normale supérieure",
+   "crossref_volume": "6",
+   "crossref_page_or_article_number": "133-252",
+   "urls_checked": [
+    "https://api.crossref.org/works/10.24033/asens.1247"
+   ],
+   "verified": true,
+   "note": "Series 4, tome 6, fascicule 2.",
+   "part": "A"
+  },
+  {
+   "key": "Unruh1976",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": true,
+   "authors": [
+    "W. G. Unruh"
+   ],
+   "title": "Notes on black-hole evaporation",
+   "journal": "Phys. Rev. D",
+   "volume": "14",
+   "pages": "870-892",
+   "year": 1976,
+   "arxiv_id": null,
+   "arxiv_abs_url": null,
+   "arxiv_version_checked": null,
+   "arxiv_title": null,
+   "arxiv_authors": null,
+   "arxiv_journal_ref": null,
+   "doi": "10.1103/PhysRevD.14.870",
+   "crossref_title": "Notes on black-hole evaporation",
+   "crossref_authors": [
+    "W. G. Unruh"
+   ],
+   "crossref_container": "Physical Review D",
+   "crossref_volume": "14",
+   "crossref_page_or_article_number": "870-892",
+   "urls_checked": [
+    "https://api.crossref.org/works/10.1103/PhysRevD.14.870"
+   ],
+   "verified": true,
+   "note": "Key already present in manuscript/refs.bib; reused.",
+   "part": "A"
+  },
+  {
+   "key": "Witten2021",
+   "suggested_key": "Witten2022Crossed",
+   "key_in_manuscript_refs_bib": true,
+   "authors": [
+    "Edward Witten"
+   ],
+   "title": "Gravity and the crossed product",
+   "journal": "JHEP",
+   "volume": "10",
+   "pages": "008",
+   "year": 2022,
+   "arxiv_id": "2112.12828",
+   "arxiv_abs_url": "https://arxiv.org/abs/2112.12828",
+   "arxiv_version_checked": "2112.12828v5",
+   "arxiv_title": "Gravity and the Crossed Product",
+   "arxiv_authors": [
+    "Edward Witten"
+   ],
+   "arxiv_journal_ref": null,
+   "doi": "10.1007/JHEP10(2022)008",
+   "crossref_title": "Gravity and the crossed product",
+   "crossref_authors": [
+    "Edward Witten"
+   ],
+   "crossref_container": "Journal of High Energy Physics",
+   "crossref_volume": "2022",
+   "crossref_page_or_article_number": "8",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=2112.12828",
+    "https://export.arxiv.org/pdf/2112.12828",
+    "https://export.arxiv.org/e-print/2112.12828",
+    "https://inspirehep.net/api/arxiv/2112.12828",
+    "https://api.crossref.org/works/10.1007/JHEP10(2022)008"
+   ],
+   "verified": true,
+   "note": "Key already present in manuscript/refs.bib (there as @misc with the arXiv id only); key reused, journal reference JHEP 10 (2022) 008 added here.",
+   "part": "A"
+  },
+  {
+   "key": "CLPW2022",
+   "suggested_key": "CLPW2023",
+   "key_in_manuscript_refs_bib": true,
+   "authors": [
+    "Venkatesa Chandrasekaran",
+    "Roberto Longo",
+    "Geoff Penington",
+    "Edward Witten"
+   ],
+   "title": "An algebra of observables for de Sitter space",
+   "journal": "JHEP",
+   "volume": "02",
+   "pages": "082",
+   "year": 2023,
+   "arxiv_id": "2206.10780",
+   "arxiv_abs_url": "https://arxiv.org/abs/2206.10780",
+   "arxiv_version_checked": "2206.10780v5",
+   "arxiv_title": "An Algebra of Observables for de Sitter Space",
+   "arxiv_authors": [
+    "Venkatesa Chandrasekaran",
+    "Roberto Longo",
+    "Geoff Penington",
+    "Edward Witten"
+   ],
+   "arxiv_journal_ref": null,
+   "doi": "10.1007/JHEP02(2023)082",
+   "crossref_title": "An algebra of observables for de Sitter space",
+   "crossref_authors": [
+    "Venkatesa Chandrasekaran",
+    "Roberto Longo",
+    "Geoff Penington",
+    "Edward Witten"
+   ],
+   "crossref_container": "Journal of High Energy Physics",
+   "crossref_volume": "2023",
+   "crossref_page_or_article_number": "82",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=2206.10780",
+    "https://export.arxiv.org/pdf/2206.10780",
+    "https://export.arxiv.org/e-print/2206.10780",
+    "https://api.crossref.org/works/10.1007/JHEP02(2023)082"
+   ],
+   "verified": true,
+   "note": "Key already present in manuscript/refs.bib; reused.",
+   "part": "A"
+  },
+  {
+   "key": "CPW2022",
+   "suggested_key": "CPW2023",
+   "key_in_manuscript_refs_bib": true,
+   "authors": [
+    "Venkatesa Chandrasekaran",
+    "Geoff Penington",
+    "Edward Witten"
+   ],
+   "title": "Large N algebras and generalized entropy",
+   "journal": "JHEP",
+   "volume": "04",
+   "pages": "009",
+   "year": 2023,
+   "arxiv_id": "2209.10454",
+   "arxiv_abs_url": "https://arxiv.org/abs/2209.10454",
+   "arxiv_version_checked": "2209.10454v1",
+   "arxiv_title": "Large N algebras and generalized entropy",
+   "arxiv_authors": [
+    "Venkatesa Chandrasekaran",
+    "Geoff Penington",
+    "Edward Witten"
+   ],
+   "arxiv_journal_ref": null,
+   "doi": "10.1007/JHEP04(2023)009",
+   "crossref_title": "Large N algebras and generalized entropy",
+   "crossref_authors": [
+    "Venkatesa Chandrasekaran",
+    "Geoff Penington",
+    "Edward Witten"
+   ],
+   "crossref_container": "Journal of High Energy Physics",
+   "crossref_volume": "2023",
+   "crossref_page_or_article_number": "9",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=2209.10454",
+    "https://api.crossref.org/works/10.1007/JHEP04(2023)009"
+   ],
+   "verified": true,
+   "note": "Key already present in manuscript/refs.bib; reused.",
+   "part": "A"
+  },
+  {
+   "key": "JSS2023",
+   "suggested_key": "JensenSorceSperanza2023",
+   "key_in_manuscript_refs_bib": true,
+   "authors": [
+    "Kristan Jensen",
+    "Jonathan Sorce",
+    "Antony J. Speranza"
+   ],
+   "title": "Generalized entropy for general subregions in quantum gravity",
+   "journal": "JHEP",
+   "volume": "12",
+   "pages": "020",
+   "year": 2023,
+   "arxiv_id": "2306.01837",
+   "arxiv_abs_url": "https://arxiv.org/abs/2306.01837",
+   "arxiv_version_checked": "2306.01837v3",
+   "arxiv_title": "Generalized entropy for general subregions in quantum gravity",
+   "arxiv_authors": [
+    "Kristan Jensen",
+    "Jonathan Sorce",
+    "Antony Speranza"
+   ],
+   "arxiv_journal_ref": "J. High Energ. Phys. 2023, 20 (2023)",
+   "doi": "10.1007/JHEP12(2023)020",
+   "crossref_title": "Generalized entropy for general subregions in quantum gravity",
+   "crossref_authors": [
+    "Kristan Jensen",
+    "Jonathan Sorce",
+    "Antony J. Speranza"
+   ],
+   "crossref_container": "Journal of High Energy Physics",
+   "crossref_volume": "2023",
+   "crossref_page_or_article_number": "20",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=2306.01837",
+    "https://api.crossref.org/works/10.1007/JHEP12(2023)020"
+   ],
+   "verified": true,
+   "note": "Key already present in manuscript/refs.bib; reused.",
+   "part": "A"
+  },
+  {
+   "key": "KudlerFlamLS2023",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Jonah Kudler-Flam",
+    "Samuel Leutheusser",
+    "Gautam Satishchandran"
+   ],
+   "title": "Generalized black hole entropy is von Neumann entropy",
+   "journal": "Phys. Rev. D",
+   "volume": "111",
+   "pages": "025013",
+   "year": 2025,
+   "arxiv_id": "2309.15897",
+   "arxiv_abs_url": "https://arxiv.org/abs/2309.15897",
+   "arxiv_version_checked": "2309.15897v6",
+   "arxiv_title": "Generalized Black Hole Entropy is von Neumann Entropy",
+   "arxiv_authors": [
+    "Jonah Kudler-Flam",
+    "Samuel Leutheusser",
+    "Gautam Satishchandran"
+   ],
+   "arxiv_journal_ref": null,
+   "doi": "10.1103/PhysRevD.111.025013",
+   "crossref_title": "Generalized black hole entropy is von Neumann entropy",
+   "crossref_authors": [
+    "Jonah Kudler-Flam",
+    "Samuel Leutheusser",
+    "Gautam Satishchandran"
+   ],
+   "crossref_container": "Physical Review D",
+   "crossref_volume": "111",
+   "crossref_page_or_article_number": "025013",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=2309.15897",
+    "https://export.arxiv.org/pdf/2309.15897",
+    "https://export.arxiv.org/e-print/2309.15897",
+    "https://inspirehep.net/api/arxiv/2309.15897",
+    "https://api.crossref.org/works/10.1103/PhysRevD.111.025013"
+   ],
+   "verified": true,
+   "note": "The request listed this as arXiv only. It is published: Phys. Rev. D 111, 025013 (2025). The abstract on the arXiv listing page is shorter than the abstract printed in the v6 PDF.",
+   "part": "A"
+  },
+  {
+   "key": "FaulknerSperanza2024",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Thomas Faulkner",
+    "Antony J. Speranza"
+   ],
+   "title": "Gravitational algebras and the generalized second law",
+   "journal": "JHEP",
+   "volume": "11",
+   "pages": "099",
+   "year": 2024,
+   "arxiv_id": "2405.00847",
+   "arxiv_abs_url": "https://arxiv.org/abs/2405.00847",
+   "arxiv_version_checked": "2405.00847v2",
+   "arxiv_title": "Gravitational algebras and the generalized second law",
+   "arxiv_authors": [
+    "Thomas Faulkner",
+    "Antony J. Speranza"
+   ],
+   "arxiv_journal_ref": null,
+   "doi": "10.1007/JHEP11(2024)099",
+   "crossref_title": "Gravitational algebras and the generalized second law",
+   "crossref_authors": [
+    "Thomas Faulkner",
+    "Antony J. Speranza"
+   ],
+   "crossref_container": "Journal of High Energy Physics",
+   "crossref_volume": "2024",
+   "crossref_page_or_article_number": "99",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=2405.00847",
+    "https://export.arxiv.org/pdf/2405.00847",
+    "https://export.arxiv.org/e-print/2405.00847",
+    "https://inspirehep.net/api/arxiv/2405.00847",
+    "https://api.crossref.org/works/10.1007/JHEP11(2024)099"
+   ],
+   "verified": true,
+   "note": "The request listed this as arXiv only. It is published: JHEP 11 (2024) 099 (INSPIRE and Crossref).",
+   "part": "A"
+  },
+  {
+   "key": "PeningtonWitten2023",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Geoff Penington",
+    "Edward Witten"
+   ],
+   "title": "Algebras and states in JT gravity",
+   "journal": null,
+   "volume": null,
+   "pages": null,
+   "year": 2023,
+   "arxiv_id": "2301.07257",
+   "arxiv_abs_url": "https://arxiv.org/abs/2301.07257",
+   "arxiv_version_checked": "2301.07257v3",
+   "arxiv_title": "Algebras and States in JT Gravity",
+   "arxiv_authors": [
+    "Geoff Penington",
+    "Edward Witten"
+   ],
+   "arxiv_journal_ref": null,
+   "doi": null,
+   "crossref_title": null,
+   "crossref_authors": null,
+   "crossref_container": null,
+   "crossref_volume": null,
+   "crossref_page_or_article_number": null,
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=2301.07257",
+    "https://export.arxiv.org/pdf/2301.07257",
+    "https://export.arxiv.org/e-print/2301.07257",
+    "https://inspirehep.net/api/arxiv/2301.07257"
+   ],
+   "verified": true,
+   "note": "arXiv record verified. No journal reference found: the arXiv record has no journal-ref or DOI, INSPIRE lists no publication info, and a Crossref bibliographic search returned no matching journal article. Cited by arXiv identifier only.",
+   "part": "A"
+  },
+  {
+   "key": "Kolchmeyer2023",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "David K. Kolchmeyer"
+   ],
+   "title": "von Neumann algebras in JT gravity",
+   "journal": "JHEP",
+   "volume": "06",
+   "pages": "067",
+   "year": 2023,
+   "arxiv_id": "2303.04701",
+   "arxiv_abs_url": "https://arxiv.org/abs/2303.04701",
+   "arxiv_version_checked": "2303.04701v2",
+   "arxiv_title": "von Neumann algebras in JT gravity",
+   "arxiv_authors": [
+    "David K. Kolchmeyer"
+   ],
+   "arxiv_journal_ref": null,
+   "doi": "10.1007/JHEP06(2023)067",
+   "crossref_title": "von Neumann algebras in JT gravity",
+   "crossref_authors": [
+    "David K. Kolchmeyer"
+   ],
+   "crossref_container": "Journal of High Energy Physics",
+   "crossref_volume": "2023",
+   "crossref_page_or_article_number": "67",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=2303.04701",
+    "https://export.arxiv.org/pdf/2303.04701",
+    "https://export.arxiv.org/e-print/2303.04701",
+    "https://inspirehep.net/api/arxiv/2303.04701",
+    "https://api.crossref.org/works/10.1007/JHEP06(2023)067"
+   ],
+   "verified": true,
+   "note": "",
+   "part": "A"
+  },
+  {
+   "key": "HarlowJafferis2018",
+   "suggested_key": "HarlowJafferis2020",
+   "key_in_manuscript_refs_bib": true,
+   "authors": [
+    "Daniel Harlow",
+    "Daniel Jafferis"
+   ],
+   "title": "The factorization problem in Jackiw-Teitelboim gravity",
+   "journal": "JHEP",
+   "volume": "02",
+   "pages": "177",
+   "year": 2020,
+   "arxiv_id": "1804.01081",
+   "arxiv_abs_url": "https://arxiv.org/abs/1804.01081",
+   "arxiv_version_checked": "1804.01081v2",
+   "arxiv_title": "The Factorization Problem in Jackiw-Teitelboim Gravity",
+   "arxiv_authors": [
+    "Daniel Harlow",
+    "Daniel Jafferis"
+   ],
+   "arxiv_journal_ref": null,
+   "doi": "10.1007/JHEP02(2020)177",
+   "crossref_title": "The factorization problem in Jackiw-Teitelboim gravity",
+   "crossref_authors": [
+    "Daniel Harlow",
+    "Daniel Jafferis"
+   ],
+   "crossref_container": "Journal of High Energy Physics",
+   "crossref_volume": "2020",
+   "crossref_page_or_article_number": "177",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=1804.01081",
+    "https://export.arxiv.org/pdf/1804.01081",
+    "https://export.arxiv.org/e-print/1804.01081",
+    "https://inspirehep.net/api/arxiv/1804.01081",
+    "https://api.crossref.org/works/10.1007/JHEP02(2020)177"
+   ],
+   "verified": true,
+   "note": "Key already present in manuscript/refs.bib; reused.",
+   "part": "A"
+  },
+  {
+   "key": "StanfordWitten2017",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Douglas Stanford",
+    "Edward Witten"
+   ],
+   "title": "Fermionic localization of the Schwarzian theory",
+   "journal": "JHEP",
+   "volume": "10",
+   "pages": "008",
+   "year": 2017,
+   "arxiv_id": "1703.04612",
+   "arxiv_abs_url": "https://arxiv.org/abs/1703.04612",
+   "arxiv_version_checked": "1703.04612v1",
+   "arxiv_title": "Fermionic Localization of the Schwarzian Theory",
+   "arxiv_authors": [
+    "Douglas Stanford",
+    "Edward Witten"
+   ],
+   "arxiv_journal_ref": null,
+   "doi": "10.1007/JHEP10(2017)008",
+   "crossref_title": "Fermionic localization of the schwarzian theory",
+   "crossref_authors": [
+    "Douglas Stanford",
+    "Edward Witten"
+   ],
+   "crossref_container": "Journal of High Energy Physics",
+   "crossref_volume": "2017",
+   "crossref_page_or_article_number": "8",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=1703.04612",
+    "https://inspirehep.net/api/arxiv/1703.04612",
+    "https://api.crossref.org/works/10.1007/JHEP10(2017)008"
+   ],
+   "verified": true,
+   "note": "",
+   "part": "A"
+  },
+  {
+   "key": "CasiniTesteTorroba2017",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Horacio Casini",
+    "Eduardo Testé",
+    "Gonzalo Torroba"
+   ],
+   "title": "Modular Hamiltonians on the null plane and the Markov property of the vacuum state",
+   "journal": "J. Phys. A: Math. Theor.",
+   "volume": "50",
+   "pages": "364001",
+   "year": 2017,
+   "arxiv_id": "1703.10656",
+   "arxiv_abs_url": "https://arxiv.org/abs/1703.10656",
+   "arxiv_version_checked": "1703.10656v4",
+   "arxiv_title": "Modular Hamiltonians on the null plane and the Markov property of the vacuum state",
+   "arxiv_authors": [
+    "Horacio Casini",
+    "Eduardo Teste",
+    "Gonzalo Torroba"
+   ],
+   "arxiv_journal_ref": null,
+   "doi": "10.1088/1751-8121/aa7eaa",
+   "crossref_title": "Modular Hamiltonians on the null plane and the Markov property of the vacuum state",
+   "crossref_authors": [
+    "Horacio Casini",
+    "Eduardo Testé",
+    "Gonzalo Torroba"
+   ],
+   "crossref_container": "Journal of Physics A: Mathematical and Theoretical",
+   "crossref_volume": "50",
+   "crossref_page_or_article_number": "364001",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=1703.10656",
+    "https://export.arxiv.org/pdf/1703.10656",
+    "https://export.arxiv.org/e-print/1703.10656",
+    "https://inspirehep.net/api/arxiv/1703.10656",
+    "https://api.crossref.org/works/10.1088/1751-8121/aa7eaa"
+   ],
+   "verified": true,
+   "note": "The journal prints the second author as Teste with an acute accent (Crossref); arXiv and INSPIRE print Teste. arXiv version v4 (2024) corrects a typo in the null-cone formula; the null-plane formula is unchanged.",
+   "part": "A"
+  },
+  {
+   "key": "Wall2011",
+   "suggested_key": "Wall2012",
+   "key_in_manuscript_refs_bib": true,
+   "authors": [
+    "Aron C. Wall"
+   ],
+   "title": "Proof of the generalized second law for rapidly changing fields and arbitrary horizon slices",
+   "journal": "Phys. Rev. D",
+   "volume": "85",
+   "pages": "104049",
+   "year": 2012,
+   "arxiv_id": "1105.3445",
+   "arxiv_abs_url": "https://arxiv.org/abs/1105.3445",
+   "arxiv_version_checked": "1105.3445v6",
+   "arxiv_title": "A proof of the generalized second law for rapidly changing fields and arbitrary horizon slices",
+   "arxiv_authors": [
+    "Aron C. Wall"
+   ],
+   "arxiv_journal_ref": "Phys. Rev. D 85, 104049 (2012)",
+   "doi": "10.1103/PhysRevD.85.104049",
+   "crossref_title": "Proof of the generalized second law for rapidly changing fields and arbitrary horizon slices",
+   "crossref_authors": [
+    "Aron C. Wall"
+   ],
+   "crossref_container": "Physical Review D",
+   "crossref_volume": "85",
+   "crossref_page_or_article_number": "104049",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=1105.3445",
+    "https://api.crossref.org/works/10.1103/PhysRevD.85.104049"
+   ],
+   "verified": true,
+   "note": "Key already present in manuscript/refs.bib; reused. TITLE DIFFERS: the published title is \"Proof of the generalized second law ...\" (no leading \"A\"); the arXiv title is \"A proof of the generalized second law ...\". refs2.bib uses the published title; manuscript/refs.bib uses the arXiv title. An erratum exists: Phys. Rev. D 87, 069904 (2013), DOI 10.1103/PhysRevD.87.069904.",
+   "part": "A"
+  },
+  {
+   "key": "CasiniHuertaMyers2011",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Horacio Casini",
+    "Marina Huerta",
+    "Robert C. Myers"
+   ],
+   "title": "Towards a derivation of holographic entanglement entropy",
+   "journal": "JHEP",
+   "volume": "05",
+   "pages": "036",
+   "year": 2011,
+   "arxiv_id": "1102.0440",
+   "arxiv_abs_url": "https://arxiv.org/abs/1102.0440",
+   "arxiv_version_checked": "1102.0440v2",
+   "arxiv_title": "Towards a derivation of holographic entanglement entropy",
+   "arxiv_authors": [
+    "Horacio Casini",
+    "Marina Huerta",
+    "Robert C. Myers"
+   ],
+   "arxiv_journal_ref": "JHEP 1105:036,2011",
+   "doi": "10.1007/JHEP05(2011)036",
+   "crossref_title": "Towards a derivation of holographic entanglement entropy",
+   "crossref_authors": [
+    "Horacio Casini",
+    "Marina Huerta",
+    "Robert C. Myers"
+   ],
+   "crossref_container": "Journal of High Energy Physics",
+   "crossref_volume": "2011",
+   "crossref_page_or_article_number": "36",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=1102.0440",
+    "https://api.crossref.org/works/10.1007/JHEP05(2011)036"
+   ],
+   "verified": true,
+   "note": "",
+   "part": "A"
+  },
+  {
+   "key": "Jacobson2016",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Ted Jacobson"
+   ],
+   "title": "Entanglement equilibrium and the Einstein equation",
+   "journal": "Phys. Rev. Lett.",
+   "volume": "116",
+   "pages": "201101",
+   "year": 2016,
+   "arxiv_id": "1505.04753",
+   "arxiv_abs_url": "https://arxiv.org/abs/1505.04753",
+   "arxiv_version_checked": "1505.04753v4",
+   "arxiv_title": "Entanglement Equilibrium and the Einstein Equation",
+   "arxiv_authors": [
+    "Ted Jacobson"
+   ],
+   "arxiv_journal_ref": "Phys. Rev. Lett. 116, 201101 (2016)",
+   "doi": "10.1103/PhysRevLett.116.201101",
+   "crossref_title": "Entanglement Equilibrium and the Einstein Equation",
+   "crossref_authors": [
+    "Ted Jacobson"
+   ],
+   "crossref_container": "Physical Review Letters",
+   "crossref_volume": "116",
+   "crossref_page_or_article_number": "201101",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=1505.04753",
+    "https://api.crossref.org/works/10.1103/PhysRevLett.116.201101"
+   ],
+   "verified": true,
+   "note": "",
+   "part": "A"
+  },
+  {
+   "key": "JacobsonVisser2019",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Ted Jacobson",
+    "Manus R. Visser"
+   ],
+   "title": "Gravitational thermodynamics of causal diamonds in (A)dS",
+   "journal": "SciPost Phys.",
+   "volume": "7",
+   "pages": "079",
+   "year": 2019,
+   "arxiv_id": "1812.01596",
+   "arxiv_abs_url": "https://arxiv.org/abs/1812.01596",
+   "arxiv_version_checked": "1812.01596v3",
+   "arxiv_title": "Gravitational Thermodynamics of Causal Diamonds in (A)dS",
+   "arxiv_authors": [
+    "Ted Jacobson",
+    "Manus R. Visser"
+   ],
+   "arxiv_journal_ref": "SciPost Phys. 7, 079 (2019)",
+   "doi": "10.21468/SciPostPhys.7.6.079",
+   "crossref_title": "Gravitational thermodynamics of causal diamonds in (A)dS",
+   "crossref_authors": [
+    "Theodore Jacobson",
+    "Manus R. Visser"
+   ],
+   "crossref_container": "SciPost Physics",
+   "crossref_volume": "7",
+   "crossref_page_or_article_number": "079",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=1812.01596",
+    "https://api.crossref.org/works/10.21468/SciPostPhys.7.6.079"
+   ],
+   "verified": true,
+   "note": "Crossref prints the first author as Theodore Jacobson; arXiv prints Ted Jacobson.",
+   "part": "A"
+  },
+  {
+   "key": "Carlip1999",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "S. Carlip"
+   ],
+   "title": "Black hole entropy from conformal field theory in any dimension",
+   "journal": "Phys. Rev. Lett.",
+   "volume": "82",
+   "pages": "2828-2831",
+   "year": 1999,
+   "arxiv_id": "hep-th/9812013",
+   "arxiv_abs_url": "https://arxiv.org/abs/hep-th/9812013",
+   "arxiv_version_checked": "hep-th/9812013v3",
+   "arxiv_title": "Black Hole Entropy from Conformal Field Theory in Any Dimension",
+   "arxiv_authors": [
+    "S. Carlip"
+   ],
+   "arxiv_journal_ref": "Phys.Rev.Lett.82:2828-2831,1999",
+   "doi": "10.1103/PhysRevLett.82.2828",
+   "crossref_title": "Black Hole Entropy from Conformal Field Theory in Any Dimension",
+   "crossref_authors": [
+    "S. Carlip"
+   ],
+   "crossref_container": "Physical Review Letters",
+   "crossref_volume": "82",
+   "crossref_page_or_article_number": "2828-2831",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=hep-th/9812013",
+    "https://export.arxiv.org/pdf/hep-th/9812013",
+    "https://export.arxiv.org/e-print/hep-th/9812013",
+    "https://api.crossref.org/works/10.1103/PhysRevLett.82.2828"
+   ],
+   "verified": true,
+   "note": "",
+   "part": "A"
+  },
+  {
+   "key": "Carlip2018",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "S. Carlip"
+   ],
+   "title": "Black hole entropy from Bondi-Metzner-Sachs symmetry at the horizon",
+   "journal": "Phys. Rev. Lett.",
+   "volume": "120",
+   "pages": "101301",
+   "year": 2018,
+   "arxiv_id": "1702.04439",
+   "arxiv_abs_url": "https://arxiv.org/abs/1702.04439",
+   "arxiv_version_checked": "1702.04439v3",
+   "arxiv_title": "Black Hole Entropy from BMS Symmetry at the Horizon",
+   "arxiv_authors": [
+    "S. Carlip"
+   ],
+   "arxiv_journal_ref": "Phys. Rev. Lett. 120, 101301 (2018)",
+   "doi": "10.1103/PhysRevLett.120.101301",
+   "crossref_title": "Black Hole Entropy from Bondi-Metzner-Sachs Symmetry at the Horizon",
+   "crossref_authors": [
+    "S. Carlip"
+   ],
+   "crossref_container": "Physical Review Letters",
+   "crossref_volume": "120",
+   "crossref_page_or_article_number": "101301",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=1702.04439",
+    "https://export.arxiv.org/pdf/1702.04439",
+    "https://export.arxiv.org/e-print/1702.04439",
+    "https://api.crossref.org/works/10.1103/PhysRevLett.120.101301"
+   ],
+   "verified": true,
+   "note": "Published title spells out Bondi-Metzner-Sachs; the arXiv title is \"Black Hole Entropy from BMS Symmetry at the Horizon\".",
+   "part": "A"
+  },
+  {
+   "key": "Strominger1998",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Andrew Strominger"
+   ],
+   "title": "Black hole entropy from near-horizon microstates",
+   "journal": "JHEP",
+   "volume": "02",
+   "pages": "009",
+   "year": 1998,
+   "arxiv_id": "hep-th/9712251",
+   "arxiv_abs_url": "https://arxiv.org/abs/hep-th/9712251",
+   "arxiv_version_checked": "hep-th/9712251v3",
+   "arxiv_title": "Black Hole Entropy from Near-Horizon Microstates",
+   "arxiv_authors": [
+    "Andrew Strominger"
+   ],
+   "arxiv_journal_ref": "JHEP 9802:009,1998",
+   "doi": "10.1088/1126-6708/1998/02/009",
+   "crossref_title": "Black hole entropy from near-horizon microstates",
+   "crossref_authors": [
+    "Andrew Strominger"
+   ],
+   "crossref_container": "Journal of High Energy Physics",
+   "crossref_volume": "1998",
+   "crossref_page_or_article_number": "009-009",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=hep-th/9712251",
+    "https://api.crossref.org/works/10.1088/1126-6708/1998/02/009"
+   ],
+   "verified": true,
+   "note": "",
+   "part": "A"
+  },
+  {
+   "key": "BrownHenneaux1986",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "J. D. Brown",
+    "Marc Henneaux"
+   ],
+   "title": "Central charges in the canonical realization of asymptotic symmetries: an example from three dimensional gravity",
+   "journal": "Commun. Math. Phys.",
+   "volume": "104",
+   "pages": "207-226",
+   "year": 1986,
+   "arxiv_id": null,
+   "arxiv_abs_url": null,
+   "arxiv_version_checked": null,
+   "arxiv_title": null,
+   "arxiv_authors": null,
+   "arxiv_journal_ref": null,
+   "doi": "10.1007/BF01211590",
+   "crossref_title": "Central charges in the canonical realization of asymptotic symmetries: An example from three dimensional gravity",
+   "crossref_authors": [
+    "J. D. Brown",
+    "Marc Henneaux"
+   ],
+   "crossref_container": "Communications in Mathematical Physics",
+   "crossref_volume": "104",
+   "crossref_page_or_article_number": "207-226",
+   "urls_checked": [
+    "https://api.crossref.org/works/10.1007/BF01211590"
+   ],
+   "verified": true,
+   "note": "Crossref title has \"three dimensional gravity\" without a hyphen; the request wrote \"three-dimensional\".",
+   "part": "A"
+  },
+  {
+   "key": "Cardy1986",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "John L. Cardy"
+   ],
+   "title": "Operator content of two-dimensional conformally invariant theories",
+   "journal": "Nucl. Phys. B",
+   "volume": "270",
+   "pages": "186-204",
+   "year": 1986,
+   "arxiv_id": null,
+   "arxiv_abs_url": null,
+   "arxiv_version_checked": null,
+   "arxiv_title": null,
+   "arxiv_authors": null,
+   "arxiv_journal_ref": null,
+   "doi": "10.1016/0550-3213(86)90552-3",
+   "crossref_title": "Operator content of two-dimensional conformally invariant theories",
+   "crossref_authors": [
+    "John L. Cardy"
+   ],
+   "crossref_container": "Nuclear Physics B",
+   "crossref_volume": "270",
+   "crossref_page_or_article_number": "186-204",
+   "urls_checked": [
+    "https://api.crossref.org/works/10.1016/0550-3213(86)90552-3"
+   ],
+   "verified": true,
+   "note": "",
+   "part": "A"
+  },
+  {
+   "key": "BTZ1992",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Máximo Bañados",
+    "Claudio Teitelboim",
+    "Jorge Zanelli"
+   ],
+   "title": "Black hole in three-dimensional spacetime",
+   "journal": "Phys. Rev. Lett.",
+   "volume": "69",
+   "pages": "1849-1851",
+   "year": 1992,
+   "arxiv_id": "hep-th/9204099",
+   "arxiv_abs_url": "https://arxiv.org/abs/hep-th/9204099",
+   "arxiv_version_checked": "hep-th/9204099v3",
+   "arxiv_title": "The Black Hole in Three Dimensional Space Time",
+   "arxiv_authors": [
+    "Máximo Bañados",
+    "Claudio Teitelboim",
+    "Jorge Zanelli"
+   ],
+   "arxiv_journal_ref": "Phys.Rev.Lett. 69 (1992) 1849-1851",
+   "doi": "10.1103/PhysRevLett.69.1849",
+   "crossref_title": "Black hole in three-dimensional spacetime",
+   "crossref_authors": [
+    "Máximo Bañados",
+    "Claudio Teitelboim",
+    "Jorge Zanelli"
+   ],
+   "crossref_container": "Physical Review Letters",
+   "crossref_volume": "69",
+   "crossref_page_or_article_number": "1849-1851",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=hep-th/9204099",
+    "https://api.crossref.org/works/10.1103/PhysRevLett.69.1849"
+   ],
+   "verified": true,
+   "note": "TITLE DIFFERS: the published title is \"Black hole in three-dimensional spacetime\" (no leading \"The\"); the arXiv title is \"The Black Hole in Three Dimensional Space Time\". arXiv id hep-th/9204099 was found in addition to the data supplied.",
+   "part": "A"
+  },
+  {
+   "key": "AfsharEtAl2016",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Hamid Afshar",
+    "Stephane Detournay",
+    "Daniel Grumiller",
+    "Wout Merbis",
+    "Alfredo Perez",
+    "David Tempo",
+    "Ricardo Troncoso"
+   ],
+   "title": "Soft Heisenberg hair on black holes in three dimensions",
+   "journal": "Phys. Rev. D",
+   "volume": "93",
+   "pages": "101503",
+   "year": 2016,
+   "arxiv_id": "1603.04824",
+   "arxiv_abs_url": "https://arxiv.org/abs/1603.04824",
+   "arxiv_version_checked": "1603.04824v1",
+   "arxiv_title": "Soft Heisenberg hair on black holes in three dimensions",
+   "arxiv_authors": [
+    "Hamid Afshar",
+    "Stephane Detournay",
+    "Daniel Grumiller",
+    "Wout Merbis",
+    "Alfredo Perez",
+    "David Tempo",
+    "Ricardo Troncoso"
+   ],
+   "arxiv_journal_ref": "Phys. Rev. D 93, 101503 (2016)",
+   "doi": "10.1103/PhysRevD.93.101503",
+   "crossref_title": "Soft Heisenberg hair on black holes in three dimensions",
+   "crossref_authors": [
+    "Hamid Afshar",
+    "Stephane Detournay",
+    "Daniel Grumiller",
+    "Wout Merbis",
+    "Alfredo Perez",
+    "David Tempo",
+    "Ricardo Troncoso"
+   ],
+   "crossref_container": "Physical Review D",
+   "crossref_volume": "93",
+   "crossref_page_or_article_number": "101503",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=1603.04824",
+    "https://export.arxiv.org/pdf/1603.04824",
+    "https://export.arxiv.org/e-print/1603.04824",
+    "https://api.crossref.org/works/10.1103/PhysRevD.93.101503"
+   ],
+   "verified": true,
+   "note": "",
+   "part": "A"
+  },
+  {
+   "key": "AndradeESilvaJacobson2023",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Rodrigo Andrade e Silva",
+    "Ted Jacobson"
+   ],
+   "title": "Causal diamonds in (2+1)-dimensional quantum gravity",
+   "journal": "Phys. Rev. D",
+   "volume": "107",
+   "pages": "024033",
+   "year": 2023,
+   "arxiv_id": "2203.10084",
+   "arxiv_abs_url": "https://arxiv.org/abs/2203.10084",
+   "arxiv_version_checked": "2203.10084v3",
+   "arxiv_title": "Causal diamonds in 2+1 dimensional quantum gravity",
+   "arxiv_authors": [
+    "Rodrigo Andrade e Silva",
+    "Ted Jacobson"
+   ],
+   "arxiv_journal_ref": null,
+   "doi": "10.1103/PhysRevD.107.024033",
+   "crossref_title": "Causal diamonds in ( 2+1 )-dimensional quantum gravity",
+   "crossref_authors": [
+    "Rodrigo Andrade e Silva",
+    "Ted Jacobson"
+   ],
+   "crossref_container": "Physical Review D",
+   "crossref_volume": "107",
+   "crossref_page_or_article_number": "024033",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=2203.10084",
+    "https://export.arxiv.org/pdf/2203.10084",
+    "https://export.arxiv.org/e-print/2203.10084",
+    "https://inspirehep.net/api/arxiv/2203.10084",
+    "https://api.crossref.org/works/10.1103/PhysRevD.107.024033"
+   ],
+   "verified": true,
+   "note": "Published title \"Causal diamonds in (2+1)-dimensional quantum gravity\"; the arXiv title is \"Causal diamonds in 2+1 dimensional quantum gravity\". The arXiv record itself carries no journal-ref or DOI; the journal data come from INSPIRE and Crossref.",
+   "part": "A"
+  },
+  {
+   "key": "CollierEberhardtZhang2023",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Scott Collier",
+    "Lorenz Eberhardt",
+    "Mengyang Zhang"
+   ],
+   "title": "Solving 3d gravity with Virasoro TQFT",
+   "journal": "SciPost Phys.",
+   "volume": "15",
+   "pages": "151",
+   "year": 2023,
+   "arxiv_id": "2304.13650",
+   "arxiv_abs_url": "https://arxiv.org/abs/2304.13650",
+   "arxiv_version_checked": "2304.13650v3",
+   "arxiv_title": "Solving 3d Gravity with Virasoro TQFT",
+   "arxiv_authors": [
+    "Scott Collier",
+    "Lorenz Eberhardt",
+    "Mengyang Zhang"
+   ],
+   "arxiv_journal_ref": "SciPost Phys. 15, 151 (2023)",
+   "doi": "10.21468/SciPostPhys.15.4.151",
+   "crossref_title": "Solving 3d gravity with Virasoro TQFT",
+   "crossref_authors": [
+    "Scott Collier",
+    "Lorenz Eberhardt",
+    "Mengyang Zhang"
+   ],
+   "crossref_container": "SciPost Physics",
+   "crossref_volume": "15",
+   "crossref_page_or_article_number": "151",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=2304.13650",
+    "https://api.crossref.org/works/10.21468/SciPostPhys.15.4.151"
+   ],
+   "verified": true,
+   "note": "",
+   "part": "A"
+  },
+  {
+   "key": "MaloneyWitten2010",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Alexander Maloney",
+    "Edward Witten"
+   ],
+   "title": "Quantum gravity partition functions in three dimensions",
+   "journal": "JHEP",
+   "volume": "02",
+   "pages": "029",
+   "year": 2010,
+   "arxiv_id": "0712.0155",
+   "arxiv_abs_url": "https://arxiv.org/abs/0712.0155",
+   "arxiv_version_checked": "0712.0155v1",
+   "arxiv_title": "Quantum Gravity Partition Functions in Three Dimensions",
+   "arxiv_authors": [
+    "Alexander Maloney",
+    "Edward Witten"
+   ],
+   "arxiv_journal_ref": "JHEP 1002:029,2010",
+   "doi": "10.1007/JHEP02(2010)029",
+   "crossref_title": "Quantum gravity partition functions in three dimensions",
+   "crossref_authors": [
+    "Alexander Maloney",
+    "Edward Witten"
+   ],
+   "crossref_container": "Journal of High Energy Physics",
+   "crossref_volume": "2010",
+   "crossref_page_or_article_number": "29",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=0712.0155",
+    "https://api.crossref.org/works/10.1007/JHEP02(2010)029"
+   ],
+   "verified": true,
+   "note": "",
+   "part": "A"
+  },
+  {
+   "key": "DonnellyFreidel2016",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": true,
+   "authors": [
+    "William Donnelly",
+    "Laurent Freidel"
+   ],
+   "title": "Local subsystems in gauge theory and gravity",
+   "journal": "JHEP",
+   "volume": "09",
+   "pages": "102",
+   "year": 2016,
+   "arxiv_id": "1601.04744",
+   "arxiv_abs_url": "https://arxiv.org/abs/1601.04744",
+   "arxiv_version_checked": "1601.04744v2",
+   "arxiv_title": "Local subsystems in gauge theory and gravity",
+   "arxiv_authors": [
+    "William Donnelly",
+    "Laurent Freidel"
+   ],
+   "arxiv_journal_ref": "JHEP 09 (2016) 102",
+   "doi": "10.1007/JHEP09(2016)102",
+   "crossref_title": "Local subsystems in gauge theory and gravity",
+   "crossref_authors": [
+    "William Donnelly",
+    "Laurent Freidel"
+   ],
+   "crossref_container": "Journal of High Energy Physics",
+   "crossref_volume": "2016",
+   "crossref_page_or_article_number": "102",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=1601.04744",
+    "https://api.crossref.org/works/10.1007/JHEP09(2016)102"
+   ],
+   "verified": true,
+   "note": "Key already present in manuscript/refs.bib; reused.",
+   "part": "A"
+  },
+  {
+   "key": "CalabreseCardy2004",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Pasquale Calabrese",
+    "John Cardy"
+   ],
+   "title": "Entanglement entropy and quantum field theory",
+   "journal": "J. Stat. Mech.",
+   "volume": "2004 (06)",
+   "pages": "P06002",
+   "year": 2004,
+   "arxiv_id": "hep-th/0405152",
+   "arxiv_abs_url": "https://arxiv.org/abs/hep-th/0405152",
+   "arxiv_version_checked": "hep-th/0405152v3",
+   "arxiv_title": "Entanglement Entropy and Quantum Field Theory",
+   "arxiv_authors": [
+    "Pasquale Calabrese",
+    "John Cardy"
+   ],
+   "arxiv_journal_ref": "J.Stat.Mech.0406:P06002,2004",
+   "doi": "10.1088/1742-5468/2004/06/P06002",
+   "crossref_title": "Entanglement entropy and quantum field theory",
+   "crossref_authors": [
+    "Pasquale Calabrese",
+    "John Cardy"
+   ],
+   "crossref_container": "Journal of Statistical Mechanics: Theory and Experiment",
+   "crossref_volume": "2004",
+   "crossref_page_or_article_number": "P06002",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=hep-th/0405152",
+    "https://export.arxiv.org/pdf/hep-th/0405152",
+    "https://export.arxiv.org/e-print/hep-th/0405152",
+    "https://api.crossref.org/works/10.1088/1742-5468/2004/06/P06002"
+   ],
+   "verified": true,
+   "note": "arXiv v3 (2008) carries a \"Note added\" stating that the multi-interval result, their eq. (3.32), is incorrect in general. The single-interval results are not affected.",
+   "part": "A"
+  },
+  {
+   "key": "Peschel2003",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Ingo Peschel"
+   ],
+   "title": "Calculation of reduced density matrices from correlation functions",
+   "journal": "J. Phys. A: Math. Gen.",
+   "volume": "36",
+   "pages": "L205-L208",
+   "year": 2003,
+   "arxiv_id": "cond-mat/0212631",
+   "arxiv_abs_url": "https://arxiv.org/abs/cond-mat/0212631",
+   "arxiv_version_checked": "cond-mat/0212631v1",
+   "arxiv_title": "Calculation of reduced density matrices from correlation functions",
+   "arxiv_authors": [
+    "Ingo Peschel"
+   ],
+   "arxiv_journal_ref": "J.Phys.A: Math.Gen. 36, L205 (2003)",
+   "doi": "10.1088/0305-4470/36/14/101",
+   "crossref_title": "Calculation of reduced density matrices from correlation functions",
+   "crossref_authors": [
+    "Ingo Peschel"
+   ],
+   "crossref_container": "Journal of Physics A: Mathematical and General",
+   "crossref_volume": "36",
+   "crossref_page_or_article_number": "L205-L208",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=cond-mat/0212631",
+    "https://api.crossref.org/works/10.1088/0305-4470/36/14/101"
+   ],
+   "verified": true,
+   "note": "",
+   "part": "A"
+  },
+  {
+   "key": "EislerPeschel2017",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Viktor Eisler",
+    "Ingo Peschel"
+   ],
+   "title": "Analytical results for the entanglement Hamiltonian of a free-fermion chain",
+   "journal": "J. Phys. A: Math. Theor.",
+   "volume": "50",
+   "pages": "284003",
+   "year": 2017,
+   "arxiv_id": "1703.08126",
+   "arxiv_abs_url": "https://arxiv.org/abs/1703.08126",
+   "arxiv_version_checked": "1703.08126v2",
+   "arxiv_title": "Analytical results for the entanglement Hamiltonian of a free-fermion chain",
+   "arxiv_authors": [
+    "Viktor Eisler",
+    "Ingo Peschel"
+   ],
+   "arxiv_journal_ref": "J. Phys. A: Math. Theor. 50 284003 (2017)",
+   "doi": "10.1088/1751-8121/aa76b5",
+   "crossref_title": "Analytical results for the entanglement Hamiltonian of a free-fermion chain*",
+   "crossref_authors": [
+    "Viktor Eisler",
+    "Ingo Peschel"
+   ],
+   "crossref_container": "Journal of Physics A: Mathematical and Theoretical",
+   "crossref_volume": "50",
+   "crossref_page_or_article_number": "284003",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=1703.08126",
+    "https://api.crossref.org/works/10.1088/1751-8121/aa76b5"
+   ],
+   "verified": true,
+   "note": "The Crossref title carries a trailing asterisk (a footnote marker), omitted here.",
+   "part": "A"
+  },
+  {
+   "key": "YaoQi2010",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Hong Yao",
+    "Xiao-Liang Qi"
+   ],
+   "title": "Entanglement entropy and entanglement spectrum of the Kitaev model",
+   "journal": "Phys. Rev. Lett.",
+   "volume": "105",
+   "pages": "080501",
+   "year": 2010,
+   "arxiv_id": "1001.1165",
+   "arxiv_abs_url": "https://arxiv.org/abs/1001.1165",
+   "arxiv_version_checked": "1001.1165v2",
+   "arxiv_title": "Entanglement entropy and entanglement spectrum of the Kitaev model",
+   "arxiv_authors": [
+    "Hong Yao",
+    "Xiao-Liang Qi"
+   ],
+   "arxiv_journal_ref": "Phys. Rev. Lett., 105, 080501 (2010)",
+   "doi": "10.1103/PhysRevLett.105.080501",
+   "crossref_title": "Entanglement Entropy and Entanglement Spectrum of the Kitaev Model",
+   "crossref_authors": [
+    "Hong Yao",
+    "Xiao-Liang Qi"
+   ],
+   "crossref_container": "Physical Review Letters",
+   "crossref_volume": "105",
+   "crossref_page_or_article_number": "080501",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=1001.1165",
+    "https://api.crossref.org/works/10.1103/PhysRevLett.105.080501"
+   ],
+   "verified": true,
+   "note": "arXiv id 1001.1165 found in addition to the data supplied. The abstract states \"we propose a new quantity to characterize topologically ordered states--the capacity of entanglement\", which supports citing it as the source of the term. de Boer et al. cite it as the original introduction, together with J. Schliemann, Phys. Rev. B 83, 115322 (2011).",
+   "part": "A"
+  },
+  {
+   "key": "deBoerJK2019",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Jan de Boer",
+    "Jarkko Järvelä",
+    "Esko Keski-Vakkuri"
+   ],
+   "title": "Aspects of capacity of entanglement",
+   "journal": "Phys. Rev. D",
+   "volume": "99",
+   "pages": "066012",
+   "year": 2019,
+   "arxiv_id": "1807.07357",
+   "arxiv_abs_url": "https://arxiv.org/abs/1807.07357",
+   "arxiv_version_checked": "1807.07357v2",
+   "arxiv_title": "Aspects of capacity of entanglement",
+   "arxiv_authors": [
+    "Jan de Boer",
+    "Jarkko Järvelä",
+    "Esko Keski-Vakkuri"
+   ],
+   "arxiv_journal_ref": "Phys. Rev. D 99, 066012 (2019)",
+   "doi": "10.1103/PhysRevD.99.066012",
+   "crossref_title": "Aspects of capacity of entanglement",
+   "crossref_authors": [
+    "Jan de Boer",
+    "Jarkko Järvelä",
+    "Esko Keski-Vakkuri"
+   ],
+   "crossref_container": "Physical Review D",
+   "crossref_volume": "99",
+   "crossref_page_or_article_number": "066012",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=1807.07357",
+    "https://export.arxiv.org/pdf/1807.07357",
+    "https://export.arxiv.org/e-print/1807.07357",
+    "https://api.crossref.org/works/10.1103/PhysRevD.99.066012"
+   ],
+   "verified": true,
+   "note": "",
+   "part": "A"
+  },
+  {
+   "key": "HolzheyLarsenWilczek1994",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Christoph Holzhey",
+    "Finn Larsen",
+    "Frank Wilczek"
+   ],
+   "title": "Geometric and renormalized entropy in conformal field theory",
+   "journal": "Nucl. Phys. B",
+   "volume": "424",
+   "pages": "443-467",
+   "year": 1994,
+   "arxiv_id": "hep-th/9403108",
+   "arxiv_abs_url": "https://arxiv.org/abs/hep-th/9403108",
+   "arxiv_version_checked": "hep-th/9403108v1",
+   "arxiv_title": "Geometric and Renormalized Entropy in Conformal Field Theory",
+   "arxiv_authors": [
+    "C. Holzhey",
+    "F. Larsen",
+    "F. Wilczek"
+   ],
+   "arxiv_journal_ref": "Nucl.Phys. B424 (1994) 443-467",
+   "doi": "10.1016/0550-3213(94)90402-2",
+   "crossref_title": "Geometric and renormalized entropy in conformal field theory",
+   "crossref_authors": [
+    "Christoph Holzhey",
+    "Finn Larsen",
+    "Frank Wilczek"
+   ],
+   "crossref_container": "Nuclear Physics B",
+   "crossref_volume": "424",
+   "crossref_page_or_article_number": "443-467",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=hep-th/9403108",
+    "https://api.crossref.org/works/10.1016/0550-3213(94)90402-2"
+   ],
+   "verified": true,
+   "note": "",
+   "part": "A"
+  },
+  {
+   "key": "Bousso1999",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": true,
+   "authors": [
+    "Raphael Bousso"
+   ],
+   "title": "A covariant entropy conjecture",
+   "journal": "JHEP",
+   "volume": "07",
+   "pages": "004",
+   "year": 1999,
+   "arxiv_id": "hep-th/9905177",
+   "arxiv_abs_url": "https://arxiv.org/abs/hep-th/9905177",
+   "arxiv_version_checked": "hep-th/9905177v3",
+   "arxiv_title": "A Covariant Entropy Conjecture",
+   "arxiv_authors": [
+    "Raphael Bousso"
+   ],
+   "arxiv_journal_ref": "JHEP 9907:004,1999",
+   "doi": "10.1088/1126-6708/1999/07/004",
+   "crossref_title": "A covariant entropy conjecture",
+   "crossref_authors": [
+    "Raphael Bousso"
+   ],
+   "crossref_container": "Journal of High Energy Physics",
+   "crossref_volume": "1999",
+   "crossref_page_or_article_number": "004-004",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=hep-th/9905177",
+    "https://api.crossref.org/works/10.1088/1126-6708/1999/07/004"
+   ],
+   "verified": true,
+   "note": "Key already present in manuscript/refs.bib; reused.",
+   "part": "A"
+  },
+  {
+   "key": "Sen2012",
+   "suggested_key": "Sen2013",
+   "key_in_manuscript_refs_bib": true,
+   "authors": [
+    "Ashoke Sen"
+   ],
+   "title": "Logarithmic corrections to Schwarzschild and other non-extremal black hole entropy in different dimensions",
+   "journal": "JHEP",
+   "volume": "04",
+   "pages": "156",
+   "year": 2013,
+   "arxiv_id": "1205.0971",
+   "arxiv_abs_url": "https://arxiv.org/abs/1205.0971",
+   "arxiv_version_checked": "1205.0971v2",
+   "arxiv_title": "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions",
+   "arxiv_authors": [
+    "Ashoke Sen"
+   ],
+   "arxiv_journal_ref": "JHEP04(2013)156",
+   "doi": "10.1007/JHEP04(2013)156",
+   "crossref_title": "Logarithmic corrections to Schwarzschild and other non-extremal black hole entropy in different dimensions",
+   "crossref_authors": [
+    "Ashoke Sen"
+   ],
+   "crossref_container": "Journal of High Energy Physics",
+   "crossref_volume": "2013",
+   "crossref_page_or_article_number": "156",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=1205.0971",
+    "https://api.crossref.org/works/10.1007/JHEP04(2013)156"
+   ],
+   "verified": true,
+   "note": "Key already present in manuscript/refs.bib; reused.",
+   "part": "A"
+  },
+  {
+   "key": "Chandrasekaran2026",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": true,
+   "authors": [
+    "Venkatesa Chandrasekaran"
+   ],
+   "title": "An algebraic quantization of gravity from the null cone",
+   "journal": null,
+   "volume": null,
+   "pages": null,
+   "year": 2026,
+   "arxiv_id": "2611.34924",
+   "arxiv_abs_url": "https://arxiv.org/abs/2611.34924",
+   "arxiv_version_checked": "2611.34924v1",
+   "arxiv_title": "An algebraic quantization of gravity from the null cone",
+   "arxiv_authors": [
+    "Venkatesa Chandrasekaran"
+   ],
+   "arxiv_journal_ref": null,
+   "doi": null,
+   "crossref_title": null,
+   "crossref_authors": null,
+   "crossref_container": null,
+   "crossref_volume": null,
+   "crossref_page_or_article_number": null,
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=2611.34924",
+    "https://inspirehep.net/api/arxiv/2611.34924"
+   ],
+   "verified": true,
+   "note": "Entry copied verbatim from manuscript/refs.bib. Source paper. arXiv record verified (v1, submitted 2026-11-25, hep-th). No journal reference.",
+   "part": "A (copied from manuscript/refs.bib)"
+  },
+  {
+   "key": "CFL2023",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": true,
+   "authors": [
+    "Luca Ciambelli",
+    "Laurent Freidel",
+    "Robert G. Leigh"
+   ],
+   "title": "Null Raychaudhuri: canonical structure and the dressing time",
+   "journal": "JHEP",
+   "volume": "01",
+   "pages": "166",
+   "year": 2024,
+   "arxiv_id": "2309.03932",
+   "arxiv_abs_url": "https://arxiv.org/abs/2309.03932",
+   "arxiv_version_checked": "2309.03932v3",
+   "arxiv_title": "Null Raychaudhuri: Canonical Structure and the Dressing Time",
+   "arxiv_authors": [
+    "Luca Ciambelli",
+    "Laurent Freidel",
+    "Robert G. Leigh"
+   ],
+   "arxiv_journal_ref": null,
+   "doi": "10.1007/JHEP01(2024)166",
+   "crossref_title": "Null Raychaudhuri: canonical structure and the dressing time",
+   "crossref_authors": [
+    "Luca Ciambelli",
+    "Laurent Freidel",
+    "Robert G. Leigh"
+   ],
+   "crossref_container": "Journal of High Energy Physics",
+   "crossref_volume": "2024",
+   "crossref_page_or_article_number": "166",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=2309.03932",
+    "https://export.arxiv.org/pdf/2309.03932",
+    "https://export.arxiv.org/e-print/2309.03932",
+    "https://inspirehep.net/api/arxiv/2309.03932",
+    "https://api.crossref.org/works/10.1007/JHEP01(2024)166"
+   ],
+   "verified": true,
+   "note": "Entry copied verbatim from manuscript/refs.bib. The arXiv record carries no journal-ref or DOI; journal data from INSPIRE and Crossref.",
+   "part": "A (copied from manuscript/refs.bib)"
+  },
+  {
+   "key": "CFL2024",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": true,
+   "authors": [
+    "Luca Ciambelli",
+    "Laurent Freidel",
+    "Robert G. Leigh"
+   ],
+   "title": "Quantum null geometry and gravity",
+   "journal": "JHEP",
+   "volume": "12",
+   "pages": "028",
+   "year": 2024,
+   "arxiv_id": "2407.11132",
+   "arxiv_abs_url": "https://arxiv.org/abs/2407.11132",
+   "arxiv_version_checked": "2407.11132v2",
+   "arxiv_title": "Quantum Null Geometry and Gravity",
+   "arxiv_authors": [
+    "Luca Ciambelli",
+    "Laurent Freidel",
+    "Robert G. Leigh"
+   ],
+   "arxiv_journal_ref": null,
+   "doi": "10.1007/JHEP12(2024)028",
+   "crossref_title": "Quantum null geometry and gravity",
+   "crossref_authors": [
+    "Luca Ciambelli",
+    "Laurent Freidel",
+    "Robert G. Leigh"
+   ],
+   "crossref_container": "Journal of High Energy Physics",
+   "crossref_volume": "2024",
+   "crossref_page_or_article_number": "28",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=2407.11132",
+    "https://export.arxiv.org/pdf/2407.11132",
+    "https://export.arxiv.org/e-print/2407.11132",
+    "https://inspirehep.net/api/arxiv/2407.11132",
+    "https://api.crossref.org/works/10.1007/JHEP12(2024)028"
+   ],
+   "verified": true,
+   "note": "Entry copied verbatim from manuscript/refs.bib.",
+   "part": "A (copied from manuscript/refs.bib)"
+  },
+  {
+   "key": "CarlipTeitelboim1995",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": true,
+   "authors": [
+    "S. Carlip",
+    "C. Teitelboim"
+   ],
+   "title": "The off-shell black hole",
+   "journal": "Class. Quant. Grav.",
+   "volume": "12",
+   "pages": "1699-1704",
+   "year": 1995,
+   "arxiv_id": "gr-qc/9312002",
+   "arxiv_abs_url": "https://arxiv.org/abs/gr-qc/9312002",
+   "arxiv_version_checked": "gr-qc/9312002v3",
+   "arxiv_title": "The Off-Shell Black Hole",
+   "arxiv_authors": [
+    "S. Carlip",
+    "C. Teitelboim"
+   ],
+   "arxiv_journal_ref": "Class.Quant.Grav.12:1699-1704,1995",
+   "doi": "10.1088/0264-9381/12/7/011",
+   "crossref_title": "The off-shell black hole",
+   "crossref_authors": [
+    "Steven Carlip",
+    "Claudio Teitelboim"
+   ],
+   "crossref_container": "Classical and Quantum Gravity",
+   "crossref_volume": "12",
+   "crossref_page_or_article_number": "1699-1704",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=gr-qc/9312002",
+    "https://api.crossref.org/works/10.1088/0264-9381/12/7/011"
+   ],
+   "verified": true,
+   "note": "Entry copied verbatim from manuscript/refs.bib.",
+   "part": "A (copied from manuscript/refs.bib)"
+  },
+  {
+   "key": "BekensteinMukhanov1995",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": true,
+   "authors": [
+    "J. D. Bekenstein",
+    "V. F. Mukhanov"
+   ],
+   "title": "Spectroscopy of the quantum black hole",
+   "journal": "Phys. Lett. B",
+   "volume": "360",
+   "pages": "7-12",
+   "year": 1995,
+   "arxiv_id": "gr-qc/9505012",
+   "arxiv_abs_url": "https://arxiv.org/abs/gr-qc/9505012",
+   "arxiv_version_checked": "gr-qc/9505012v1",
+   "arxiv_title": "Spectroscopy of the quantum black hole",
+   "arxiv_authors": [
+    "Jacob D. Bekenstein",
+    "V. F. Mukhanov"
+   ],
+   "arxiv_journal_ref": "Phys.Lett. B360 (1995) 7-12",
+   "doi": "10.1016/0370-2693(95)01148-J",
+   "crossref_title": "Spectroscopy of the quantum black hole",
+   "crossref_authors": [
+    "Jacob D. Bekenstein",
+    "V.F. Mukhanov"
+   ],
+   "crossref_container": "Physics Letters B",
+   "crossref_volume": "360",
+   "crossref_page_or_article_number": "7-12",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=gr-qc/9505012",
+    "https://api.crossref.org/works/10.1016/0370-2693(95)01148-J"
+   ],
+   "verified": true,
+   "note": "Entry copied verbatim from manuscript/refs.bib.",
+   "part": "A (copied from manuscript/refs.bib)"
+  },
+  {
+   "key": "SusskindUglum1994",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": true,
+   "authors": [
+    "L. Susskind",
+    "J. Uglum"
+   ],
+   "title": "Black hole entropy in canonical quantum gravity and superstring theory",
+   "journal": "Phys. Rev. D",
+   "volume": "50",
+   "pages": "2700-2711",
+   "year": 1994,
+   "arxiv_id": "hep-th/9401070",
+   "arxiv_abs_url": "https://arxiv.org/abs/hep-th/9401070",
+   "arxiv_version_checked": "hep-th/9401070v3",
+   "arxiv_title": "Black Hole Entropy in Canonical Quantum Gravity and Superstring Theory",
+   "arxiv_authors": [
+    "L. Susskind",
+    "J. Uglum"
+   ],
+   "arxiv_journal_ref": "Phys.Rev.D50:2700-2711,1994",
+   "doi": "10.1103/PhysRevD.50.2700",
+   "crossref_title": "Black hole entropy in canonical quantum gravity and superstring theory",
+   "crossref_authors": [
+    "Leonard Susskind",
+    "John Uglum"
+   ],
+   "crossref_container": "Physical Review D",
+   "crossref_volume": "50",
+   "crossref_page_or_article_number": "2700-2711",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=hep-th/9401070",
+    "https://api.crossref.org/works/10.1103/PhysRevD.50.2700"
+   ],
+   "verified": true,
+   "note": "Entry copied verbatim from manuscript/refs.bib.",
+   "part": "A (copied from manuscript/refs.bib)"
+  },
+  {
+   "key": "Jacobson1995",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": true,
+   "authors": [
+    "T. Jacobson"
+   ],
+   "title": "Thermodynamics of spacetime: the Einstein equation of state",
+   "journal": "Phys. Rev. Lett.",
+   "volume": "75",
+   "pages": "1260-1263",
+   "year": 1995,
+   "arxiv_id": "gr-qc/9504004",
+   "arxiv_abs_url": "https://arxiv.org/abs/gr-qc/9504004",
+   "arxiv_version_checked": "gr-qc/9504004v2",
+   "arxiv_title": "Thermodynamics of Spacetime: The Einstein Equation of State",
+   "arxiv_authors": [
+    "Ted Jacobson"
+   ],
+   "arxiv_journal_ref": "Phys.Rev.Lett.75:1260-1263,1995",
+   "doi": "10.1103/PhysRevLett.75.1260",
+   "crossref_title": "Thermodynamics of Spacetime: The Einstein Equation of State",
+   "crossref_authors": [
+    "Ted Jacobson"
+   ],
+   "crossref_container": "Physical Review Letters",
+   "crossref_volume": "75",
+   "crossref_page_or_article_number": "1260-1263",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=gr-qc/9504004",
+    "https://api.crossref.org/works/10.1103/PhysRevLett.75.1260"
+   ],
+   "verified": true,
+   "note": "Entry copied verbatim from manuscript/refs.bib.",
+   "part": "A (copied from manuscript/refs.bib)"
+  },
+  {
+   "key": "GhoshPerez2011",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": true,
+   "authors": [
+    "A. Ghosh",
+    "A. Perez"
+   ],
+   "title": "Black hole entropy and isolated horizons thermodynamics",
+   "journal": "Phys. Rev. Lett.",
+   "volume": "107",
+   "pages": "241301",
+   "year": 2011,
+   "arxiv_id": "1107.1320",
+   "arxiv_abs_url": "https://arxiv.org/abs/1107.1320",
+   "arxiv_version_checked": "1107.1320v3",
+   "arxiv_title": "Black hole entropy and isolated horizons thermodynamics",
+   "arxiv_authors": [
+    "Amit Ghosh",
+    "Alejandro Perez"
+   ],
+   "arxiv_journal_ref": null,
+   "doi": "10.1103/PhysRevLett.107.241301",
+   "crossref_title": "Black Hole Entropy and Isolated Horizons Thermodynamics",
+   "crossref_authors": [
+    "Amit Ghosh",
+    "Alejandro Perez"
+   ],
+   "crossref_container": "Physical Review Letters",
+   "crossref_volume": "107",
+   "crossref_page_or_article_number": "241301",
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=1107.1320",
+    "https://api.crossref.org/works/10.1103/PhysRevLett.107.241301"
+   ],
+   "verified": true,
+   "note": "Entry copied verbatim from manuscript/refs.bib.",
+   "part": "A (copied from manuscript/refs.bib)"
+  },
+  {
+   "key": "SlepianPollak1961",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": true,
+   "authors": [
+    "D. Slepian",
+    "H. O. Pollak"
+   ],
+   "title": "Prolate spheroidal wave functions, Fourier analysis and uncertainty I",
+   "journal": "Bell Syst. Tech. J.",
+   "volume": "40",
+   "pages": "43-63",
+   "year": 1961,
+   "arxiv_id": null,
+   "arxiv_abs_url": null,
+   "arxiv_version_checked": null,
+   "arxiv_title": null,
+   "arxiv_authors": null,
+   "arxiv_journal_ref": null,
+   "doi": "10.1002/j.1538-7305.1961.tb03976.x",
+   "crossref_title": "Prolate Spheroidal Wave Functions, Fourier Analysis and Uncertainty - I",
+   "crossref_authors": [
+    "D. Slepian",
+    "H. O. Pollak"
+   ],
+   "crossref_container": "Bell System Technical Journal",
+   "crossref_volume": "40",
+   "crossref_page_or_article_number": "43-63",
+   "urls_checked": [
+    "https://api.crossref.org/works/10.1002/j.1538-7305.1961.tb03976.x"
+   ],
+   "verified": true,
+   "note": "Entry copied verbatim from manuscript/refs.bib.",
+   "part": "A (copied from manuscript/refs.bib)"
+  },
+  {
+   "key": "Landau1975",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": true,
+   "authors": [
+    "H. J. Landau"
+   ],
+   "title": "On Szegő's eigenvalue distribution theorem and non-Hermitian kernels",
+   "journal": "J. Analyse Math.",
+   "volume": "28",
+   "pages": "335-357",
+   "year": 1975,
+   "arxiv_id": null,
+   "arxiv_abs_url": null,
+   "arxiv_version_checked": null,
+   "arxiv_title": null,
+   "arxiv_authors": null,
+   "arxiv_journal_ref": null,
+   "doi": "10.1007/BF02786820",
+   "crossref_title": "On Szegö’s eingenvalue distribution theorem and non-Hermitian kernels",
+   "crossref_authors": [
+    "H. J. Landau"
+   ],
+   "crossref_container": "Journal d'Analyse Mathématique",
+   "crossref_volume": "28",
+   "crossref_page_or_article_number": "335-357",
+   "urls_checked": [
+    "https://api.crossref.org/works/10.1007/BF02786820"
+   ],
+   "verified": true,
+   "note": "Entry copied verbatim from manuscript/refs.bib. The Crossref title record contains a misprint (\"eingenvalue\"); the entry keeps the spelling of manuscript/refs.bib.",
+   "part": "A (copied from manuscript/refs.bib)"
+  },
+  {
+   "key": "Bekenstein1973",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": true,
+   "authors": [
+    "J. D. Bekenstein"
+   ],
+   "title": "Black holes and entropy",
+   "journal": "Phys. Rev. D",
+   "volume": "7",
+   "pages": "2333-2346",
+   "year": 1973,
+   "arxiv_id": null,
+   "arxiv_abs_url": null,
+   "arxiv_version_checked": null,
+   "arxiv_title": null,
+   "arxiv_authors": null,
+   "arxiv_journal_ref": null,
+   "doi": "10.1103/PhysRevD.7.2333",
+   "crossref_title": "Black Holes and Entropy",
+   "crossref_authors": [
+    "Jacob D. Bekenstein"
+   ],
+   "crossref_container": "Physical Review D",
+   "crossref_volume": "7",
+   "crossref_page_or_article_number": "2333-2346",
+   "urls_checked": [
+    "https://api.crossref.org/works/10.1103/PhysRevD.7.2333"
+   ],
+   "verified": true,
+   "note": "Entry copied verbatim from manuscript/refs.bib.",
+   "part": "A (copied from manuscript/refs.bib)"
+  },
+  {
+   "key": "Hawking1975",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": true,
+   "authors": [
+    "S. W. Hawking"
+   ],
+   "title": "Particle creation by black holes",
+   "journal": "Commun. Math. Phys.",
+   "volume": "43",
+   "pages": "199-220",
+   "year": 1975,
+   "arxiv_id": null,
+   "arxiv_abs_url": null,
+   "arxiv_version_checked": null,
+   "arxiv_title": null,
+   "arxiv_authors": null,
+   "arxiv_journal_ref": null,
+   "doi": "10.1007/BF02345020",
+   "crossref_title": "Particle creation by black holes",
+   "crossref_authors": [
+    "S. W. Hawking"
+   ],
+   "crossref_container": "Communications In Mathematical Physics",
+   "crossref_volume": "43",
+   "crossref_page_or_article_number": "199-220",
+   "urls_checked": [
+    "https://api.crossref.org/works/10.1007/BF02345020"
+   ],
+   "verified": true,
+   "note": "Entry copied verbatim from manuscript/refs.bib.",
+   "part": "A (copied from manuscript/refs.bib)"
+  },
+  {
+   "key": "CiambelliKlinger2026",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Luca Ciambelli",
+    "Marc S. Klinger"
+   ],
+   "title": "Quantization of gravity on null hypersurfaces",
+   "journal": null,
+   "volume": null,
+   "pages": null,
+   "year": 2026,
+   "arxiv_id": "2607.07785",
+   "arxiv_abs_url": "https://arxiv.org/abs/2607.07785",
+   "arxiv_version_checked": "2607.07785v1",
+   "arxiv_title": "Quantization of Gravity on Null Hypersurfaces",
+   "arxiv_authors": [
+    "Luca Ciambelli",
+    "Marc S. Klinger"
+   ],
+   "arxiv_journal_ref": null,
+   "doi": null,
+   "crossref_title": null,
+   "crossref_authors": null,
+   "crossref_container": null,
+   "crossref_volume": null,
+   "crossref_page_or_article_number": null,
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=2607.07785",
+    "https://inspirehep.net/api/arxiv/2607.07785"
+   ],
+   "verified": true,
+   "note": "Record in literature/chandrasekaran_2611.34924/src/cobordism_extra.bib matches the arXiv record (authors, title, identifier, hep-th). arXiv v1 submitted 2026-07-08. No journal reference on arXiv or INSPIRE.",
+   "part": "B14 (cited by the source paper)"
+  },
+  {
+   "key": "Subregion260107915",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Venkatesa Chandrasekaran",
+    "Éanna É. Flanagan"
+   ],
+   "title": "Subregion algebras in classical and quantum gravity",
+   "journal": null,
+   "volume": null,
+   "pages": null,
+   "year": 2026,
+   "arxiv_id": "2601.07915",
+   "arxiv_abs_url": "https://arxiv.org/abs/2601.07915",
+   "arxiv_version_checked": "2601.07915v1",
+   "arxiv_title": "Subregion algebras in classical and quantum gravity",
+   "arxiv_authors": [
+    "Venkatesa Chandrasekaran",
+    "Éanna É. Flanagan"
+   ],
+   "arxiv_journal_ref": null,
+   "doi": null,
+   "crossref_title": null,
+   "crossref_authors": null,
+   "crossref_container": null,
+   "crossref_volume": null,
+   "crossref_page_or_article_number": null,
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=2601.07915",
+    "https://inspirehep.net/api/arxiv/2601.07915"
+   ],
+   "verified": true,
+   "note": "Record in literature/chandrasekaran_2611.34924/src/references.bib matches the arXiv record (authors, title, identifier). arXiv v1 submitted 2026-01-12, hep-th. No journal reference on arXiv or INSPIRE.",
+   "part": "B14 (cited by the source paper)"
+  },
+  {
+   "key": "McNamaraWang2026",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Jacob McNamara",
+    "Zhencheng Wang"
+   ],
+   "title": "Wormholes as red herrings: reflection positivity and the reconstruction of unitary quantum field theories",
+   "journal": null,
+   "volume": null,
+   "pages": null,
+   "year": 2026,
+   "arxiv_id": "2607.01322",
+   "arxiv_abs_url": "https://arxiv.org/abs/2607.01322",
+   "arxiv_version_checked": "2607.01322v1",
+   "arxiv_title": "Wormholes as red herrings: reflection positivity and the reconstruction of unitary quantum field theories",
+   "arxiv_authors": [
+    "Jacob McNamara",
+    "Zhencheng Wang"
+   ],
+   "arxiv_journal_ref": null,
+   "doi": null,
+   "crossref_title": null,
+   "crossref_authors": null,
+   "crossref_container": null,
+   "crossref_volume": null,
+   "crossref_page_or_article_number": null,
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=2607.01322",
+    "https://inspirehep.net/api/arxiv/2607.01322"
+   ],
+   "verified": true,
+   "note": "Record in cobordism_extra.bib matches the arXiv record. arXiv v1 submitted 2026-07-01, hep-th. No journal reference on arXiv or INSPIRE.",
+   "part": "B14 (cited by the source paper)"
+  },
+  {
+   "key": "Hartman2025CTV",
+   "suggested_key": null,
+   "key_in_manuscript_refs_bib": false,
+   "authors": [
+    "Thomas Hartman"
+   ],
+   "title": "Conformal Turaev-Viro theory",
+   "journal": null,
+   "volume": null,
+   "pages": null,
+   "year": 2025,
+   "arxiv_id": "2507.11652",
+   "arxiv_abs_url": "https://arxiv.org/abs/2507.11652",
+   "arxiv_version_checked": "2507.11652v1",
+   "arxiv_title": "Conformal Turaev-Viro Theory",
+   "arxiv_authors": [
+    "Thomas Hartman"
+   ],
+   "arxiv_journal_ref": null,
+   "doi": null,
+   "crossref_title": null,
+   "crossref_authors": null,
+   "crossref_container": null,
+   "crossref_volume": null,
+   "crossref_page_or_article_number": null,
+   "urls_checked": [
+    "https://export.arxiv.org/api/query?id_list=2507.11652",
+    "https://inspirehep.net/api/arxiv/2507.11652"
+   ],
+   "verified": true,
+   "note": "Record in cobordism_extra.bib matches the arXiv record. arXiv v1 submitted 2025-07-15, hep-th. No journal reference on arXiv or INSPIRE.",
+   "part": "B14 (cited by the source paper)"
+  }
+ ],
+ "part_b_statement_checks": [
+  {
+   "id": "B1",
+   "paper_key": "Witten2021",
+   "arxiv_version_read": "2112.12828v5",
+   "statement": "Crossed product of a type III_1 factor by its modular automorphism group is a type II_infinity factor; trace of the form Tr a = int dX e^X <Psi|a(X)|Psi>.",
+   "supported": true,
+   "evidence": [
+    "Sec. 3.2: \"an important fact is that the crossed product of such a factor by its modular automorphism group R_Psi (for any Psi) is a factor of Type II_infinity\"",
+    "eq. (3.36): Tr a^ = <Psi^| a^ K^{-1} |Psi^>, with Psi^ = Psi (x) g(X)^{1/2}",
+    "eq. (3.34): K = Delta e^{-X} g(h^_Psi + X) = e^{-(h^_Psi + X)} g(h^_Psi + X), K~ = e^X / g(X), where Delta_Psi = e^{-h^}",
+    "eq. (3.39): Tr a^ = <Psi^| a^ e^X/g(X) |Psi^> = int_{-inf}^{inf} dX e^X <Psi| a^ |Psi>",
+    "eq. (3.40): X -> X + c gives Tr -> e^c Tr; eq. (3.47): S(rho) -> S(rho) + c",
+    "eq. (2.3): U = H_R'/N with H_R' = H_R - <H_R>; eq. (3.2): H_R'/N = U + h^/(beta N); eq. (3.4): H_L'/N = U; eq. (3.11): X = beta N U; eq. (3.12): A_R = A_{r,0} x| A_{h^ + X}",
+    "eq. (3.10): beta N U + <S> = h_l + A/4G"
+   ],
+   "caveat": "The sign is e^{+X} and the algebra is generated by A and h^_Psi + X. X = beta N U = beta (H_L - <H_L>), the subtracted ADM energy of the left side in units of 1/beta; h^ + X = beta (H_R - <H_R>). The relation to the area, X = h_l + A/4G - <S>, is formal: Witten states that h_l, h_r and A/4G are not separately well defined. The trace is not defined on all elements (the X integral diverges for elements of the original algebra A). All formulas are to be read as formal power series in 1/N. Equation numbers are those of arXiv v5."
+  },
+  {
+   "id": "B2",
+   "paper_key": "CLPW2022",
+   "arxiv_version_read": "2206.10780v5",
+   "statement": "Static patch algebra is type II_1; a maximum entropy state exists; entropy defined up to an additive constant.",
+   "supported": true,
+   "evidence": [
+    "Abstract: \"The algebra is a von Neumann algebra of Type II_1. There is a natural notion of entropy for a state of such an algebra. There is a maximum entropy state, which corresponds to empty de Sitter space\"",
+    "Abstract: \"An arbitrary additive constant is present because of the renormalization that is involved in defining entropy for a Type II_1 algebra.\"",
+    "Sec. 2.4: \"the trace that we have defined is normalized so that Tr 1 = 1\""
+   ],
+   "caveat": "Inside the type II_1 algebra the trace can be normalized by Tr 1 = 1, so the entropy is fixed: the maximum entropy state has S = 0 and every other state has S < 0. The additive constant arises in the comparison with S_gen = A/4G_N + S_out. The type II_1 property depends on the observer model: the observer energy is bounded below and the algebra is the projected algebra Pi A_cr Pi."
+  },
+  {
+   "id": "B3",
+   "paper_key": "KudlerFlamLS2023",
+   "arxiv_version_read": "2309.15897v6",
+   "statement": "Which operator is in the algebra, and at which cut is the generalized entropy evaluated.",
+   "supported": true,
+   "evidence": [
+    "eq. (4.56): X := delta^2 Q_- / (4 G_N beta), the gravitational charge to which the fields are dressed",
+    "eqs. (1.6)-(1.8), (4.28)-(4.29): delta^2 Q_U = delta^2 A_U - int dOmega U delta^2 theta; delta^2 Q_(+-) = lim_{U -> +-inf} delta^2 Q_U; delta^2 Q_- /(4 G_N beta) = delta^2 M_R (perturbed ADM mass)",
+    "Sec. 4.2: \"the individual perturbed charges delta^2 Q_+ and delta^2 Q_- are not elements of phase space P and similarly ... are not elements of A\" before the extension",
+    "after eq. (4.57): the finite-U charge \"is only well-defined as a quadratic form\"; its stress-tensor term \"has divergent fluctuations ... unless U -> +infinity\"",
+    "eq. (4.67): S_vN(rho) ~ S_gen,B + S(rho_f) + C, with S_gen,B the generalized entropy at the bifurcation surface B (U = 0), eq. (4.59), A_B = A + delta^2 A_B, eq. (4.60)",
+    "Sec. 4.4: \"We caution the reader that any such decomposition is necessarily heuristic because it involves decomposing the well-defined expression S_vN.(rho) into the sum of divergent quantities.\""
+   ],
+   "caveat": "The operator in the algebra is the asymptotic charge (perturbed ADM mass, equal to the perturbed horizon area in the asymptotic stationary region), not the area of the bifurcation surface. The construction is on the past horizon H^-, and the charge is the limit U -> -infinity of the affine parameter on H^-; the paper describes the data as specified at asymptotically early times. The entropy of classical-quantum (semiclassical) states is interpreted as the generalized entropy of the bifurcation surface plus a fluctuation term S(rho_f) and a state-independent constant; the authors call this identification heuristic. For Kerr the dressing uses mass and angular momentum; for Schwarzschild-de Sitter the perturbed areas of both horizons."
+  },
+  {
+   "id": "B4",
+   "paper_key": "FaulknerSperanza2024",
+   "arxiv_version_read": "2405.00847v2",
+   "statement": "Crossed-product algebras for arbitrary cuts of a horizon, with boosts acting generator by generator.",
+   "supported": true,
+   "evidence": [
+    "Abstract: \"We derive the generalized second law (GSL) for arbitrary cuts of Killing horizons from the perspective of crossed-product gravitational algebras, making use of a recent proposal by one of us for the construction of local gravitational algebras.\"",
+    "Abstract: \"This construction relies on the existence of a state whose modular flow is geometric on the horizon.\"",
+    "eq. (3.11): h_{C_lambda} = 2 pi int dv int dy^A sqrt(q) T_vv (v - lambda(y^A)), with zeta_lambda^a = xi^a - kappa lambda l^a; \"This is Wall's expression for the horizon-cut modular Hamiltonian\"",
+    "Introduction: \"by performing the crossed product separately at two different cuts of a horizon\""
+   ],
+   "caveat": "Restricted to Killing horizons with linearized perturbations. The flow is geometric only on the horizon; away from it the generator acts nonlocally. The GSL is obtained in the semiclassical limit; the authors state they are unable to determine whether it holds after subleading corrections. The relative normalization of the traces at different cuts is not canonical; they fix it by requiring agreement on functions of the asymptotic charge."
+  },
+  {
+   "id": "B5",
+   "paper_key": "CasiniTesteTorroba2017",
+   "arxiv_version_read": "1703.10656v4",
+   "statement": "Local vacuum modular Hamiltonian for a region bounded by an arbitrary cut of a null plane.",
+   "supported": true,
+   "evidence": [
+    "eq. (1.5), repeated as eq. (3.6): H_gamma = 2 pi int d^{d-2}x_perp int_{gamma(x_perp)}^{infinity} d lambda (lambda - gamma(x_perp)) T_{lambda lambda}(lambda, x_perp)",
+    "eq. (1.7), full modular Hamiltonian H^_gamma = H_gamma - H_{gamma bar}: H^_gamma = 2 pi int d^{d-2}x_perp int_{-infinity}^{infinity} d lambda (lambda - gamma(x_perp)) T_{lambda lambda}(lambda, x_perp)",
+    "after eq. (1.5): \"it is in fact of the form of the Rindler result on each null generator of the surface individually\""
+   ],
+   "caveat": "The paper writes lambda for the affine null coordinate and x_perp for the transverse coordinates (the request used u and y). The one-sided operator (1.5) integrates from the cut to infinity; the two-sided operator (1.7) integrates over the whole line. Eq. (3.6) holds \"up to an additive constant\". The expression is local only on the null plane; on other Cauchy surfaces it is nonlocal unless gamma is a plane."
+  },
+  {
+   "id": "B6",
+   "paper_key": "CFL2024, CFL2023",
+   "arxiv_version_read": "2407.11132v2, 2309.03932v3",
+   "statement": "Central charge per null ray, divergence of the total, embadons; Raychaudhuri constraint, bracket of Omega and mu, classical central term.",
+   "supported": true,
+   "evidence": [
+    "2407.11132 abstract: \"quantizing gravity on a null hypersurface leads to the emergence of a CFT associated with each null ray\"",
+    "2407.11132 abstract: \"the total central charge diverges in a perturbative analysis due to the infinite number of null generators. This divergence is resolved if there is a discrete spectrum for the area form operator.\"",
+    "2407.11132 abstract: \"We introduce the concept of `embadons' to denote these localized geometric units of area, the fundamental building blocks of geometry at a mesoscopic quantum gravity scale.\"",
+    "2407.11132 eq. (56): c = 4 + c_mat; eq. (117): c = c_0 + c_2 + c_mat = 2 + 2 + c_mat; spin-0 sector is a beta-gamma CFT with c_0 = 2 per null generator (text after eqs. (67) and (111)); spin-2 sector c_2 = 2 per null generator (eq. (114))",
+    "2407.11132 eq. (55): total central charge c N with N the number of null rays; Sec. 3.1: the factor delta^(2)(0) \"plays the role of N and indicates that we have N -> infinity, leading to an infinite central charge\"",
+    "2407.11132 introduction: \"the central charge vanishes classically, diverges in QFT, and we postulate that it is finite in quantum gravity\"",
+    "2407.11132 eq. (168): Omega^(x) = sum_{i=1}^{N} Omega^_i(v) delta^(2)(z - z_i); total central charge c N with N the number of embadons (text after eq. (177))",
+    "2309.03932 eq. (9): mu := kappa + theta/2",
+    "2309.03932 eq. (76): C = d_v^2 Omega - mu d_v Omega + Omega (sigma^2 + 8 pi G T_vv^mat) = 0, sigma^2 := sigma_a^b sigma_b^a",
+    "2309.03932 eq. (105): {Omega_1, mu_2} = 8 pi G delta^(3)(x_1 - x_2); eq. (74): Omega^can = (1/8 pi G) int_N eps_N^(0) ( (1/2) Omega sigma^{ab} ^ delta q_ab - delta mu ^ delta Omega )",
+    "2309.03932 eq. (131): {M'_f, M'_g} = - M'_{(f d_v g - g d_v f)}, no central term"
+   ],
+   "caveat": "The values c_0 = 2 and c_2 = 2 are perturbative in G; c_2 is computed for non-expanding backgrounds, and the text notes that the perturbative graviton is a complex scalar (two polarizations). The authors leave the non-perturbative value of c to future work. Finiteness through embadons is a postulate and a model (area form supported on N punctures), not a derivation, and no numerical area spectrum is given. In 2309.03932 the classical constraint algebra closes without a central term, and only when spin-0 and spin-2 parts are combined; the paper says only that it expects anomalies at the quantum level. mu = kappa + theta/2 is the four-dimensional form; footnote 4 gives mu = kappa + ((d-3)/(d-2)) theta in spacetime dimension d."
+  },
+  {
+   "id": "B7",
+   "paper_key": "Carlip2018, Carlip1999",
+   "arxiv_version_read": "1702.04439v3, hep-th/9812013v3",
+   "statement": "Horizon algebra, central charge and Cardy-type formula (2017); values of c and L_0 (1998).",
+   "supported": "partly; one point of the request is corrected",
+   "evidence": [
+    "1702.04439 abstract: \"Near the horizon, the obvious symmetries of a black hole spacetime---the horizon-preserving diffeomorphisms---are enhanced to a larger symmetry group with a BMS_3 algebra.\"",
+    "1702.04439 eq. (7.1): i{L_m, L_n} = (m-n) L_{m+n}; i{M_m, M_n} = 0; i{L_m, M_n} = M_{m+n} + c_LM m(m^2-1) delta_{m+n,0}",
+    "1702.04439 eq. (7.6): c_LM = 1/(4G)",
+    "1702.04439 eq. (7.2): S ~ 2 pi h_L sqrt( c_LM / (2 h_M) ), the BMS_3 analogue of the Cardy formula (his ref. [19])",
+    "1702.04439 eq. (7.7): h_M = 1/(8G); eq. (7.9): h_L = phi_+ /(8 pi G); eq. (7.10): S = phi_+ /(4G)",
+    "hep-th/9812013 eq. (3.11): c = (3A / 2 pi G) (beta / T); eq. (3.9): J[xi_p] = (A / 16 pi G)(T / beta) delta_{p0}; eq. (4.1): log rho(L_0) ~ 2 pi sqrt(c_eff L_0 / 6); eq. (4.2): log rho ~ A/4G"
+   ],
+   "caveat": "CORRECTION for 1702.04439: the central charge c_LM = 1/(4G) does not depend on the dilaton or the area. The horizon value of the dilaton phi_+ (essentially the transverse area) enters through the zero mode h_L = phi_+/(8 pi G). The only central term is the off-diagonal one in {L, M}. The 1998 values in the request are confirmed. In the 1998 paper T is an arbitrary period that drops out, the central term is n(n^2 - T^2/beta^2) before a shift of L_0, and the result assumes c_eff = c."
+  },
+  {
+   "id": "B8",
+   "paper_key": "AfsharEtAl2016",
+   "arxiv_version_read": "1603.04824v1",
+   "statement": "Near-horizon algebra of two u(1) currents with level k = l/(4G); S = 2 pi (J_0^+ + J_0^-).",
+   "supported": "partly; the level is corrected",
+   "evidence": [
+    "eq. (10): [J_n^(+-), J_m^(+-)] = +- (1/2) k n delta_{n+m,0}, [J_n^+, J_m^-] = 0; text: \"The algebra (10) consists of two u(1) current algebras with levels +-k/2.\"",
+    "text after eq. (4): \"The coupling constant is given by k = l/(4G_N)\"",
+    "eq. (15): S = 2 pi (J_0^+ + J_0^-) = A/(4 G_N)",
+    "eq. (20): [L_n, L_m] = (n-m) L_{n+m} + (1/2) k n^3 delta_{n+m,0}; concluding remarks: S = 2 pi sqrt(k L_0^+) + 2 pi sqrt(k L_0^-)"
+   ],
+   "caveat": "CORRECTION: k = l/(4G_N) is the Chern-Simons coupling; the levels of the two current algebras are +k/2 and -k/2, of opposite sign. Equation numbers are those of arXiv v1 (the only arXiv version); the published numbering was not checked. The arXiv text gives the BTZ zero modes as J_0^(+-) = (r_+ +- r_-)/(2 l), which reproduces A/4G_N in eq. (15) only with an additional factor k; I could not resolve this normalization against the published version."
+  },
+  {
+   "id": "B9",
+   "paper_key": "PeningtonWitten2023, Kolchmeyer2023",
+   "arxiv_version_read": "2301.07257v3, 2303.04701v2",
+   "statement": "JT gravity with matter: boundary algebra is a type II_infinity factor; trace from the Euclidean disc; sinh density of states; entropy up to a constant; pure JT algebra commutative.",
+   "supported": true,
+   "evidence": [
+    "2301.07257 abstract: \"In the absence of matter, this algebra is commutative, generated by the ADM Hamiltonian. After coupling to a bulk quantum field theory, it becomes a highly noncommutative algebra of Type II_infinity with a trivial center.\"",
+    "2301.07257 abstract: \"density matrices and entropies on the boundary algebra are uniquely defined up to, respectively, a rescaling or shift\"",
+    "2301.07257 Sec. 3.2: \"We define Tr a = lim_{beta -> 0} <Psi_TFD(beta)| a |Psi_TFD(beta)>\"; eq. (3.20): <Psi_TFD(beta)| a |Psi_TFD(beta)> = Tr[e^{-beta H_R} a]; Sec. 3.3: \"The Euclidean path integral on a disc can be used to define a trace on the algebra A_0.\"",
+    "2303.04701 abstract: \"We prove that the commutant of this algebra is the analogously defined left boundary algebra and that both algebras are type II_infinity factors.\"",
+    "2303.04701 eq. (6.2): tr a = lim_{beta -> 0} <beta| a |beta>; text: \"The partition function formula Z(beta) = tr e^{-beta H_R} implies a sinh density of states for H_R, given by rho(s).\"; eq. (2.51): rho(s) := (s/pi^2) sinh(2 pi s)"
+   ],
+   "caveat": "Penington-Witten do not display rho(E) proportional to sinh(2 pi sqrt(2E)) as a density of states; it follows from Tr e^{-beta H} = Z(beta) on the disc. The factor sinh(2 pi sqrt(2E)) appears in their eq. (4.3) in another role. In Kolchmeyer's conventions the energy is s^2/(4 phi_b) and the measure is rho(s) ds, which equals a multiple of sinh(2 pi sqrt(2E)) dE for phi_b = 1/2. Kolchmeyer notes that the uniqueness of the sinh density rests on stated assumptions about the trace. In pure JT gravity the commutative algebra does not by itself fix a trace or an entropy."
+  },
+  {
+   "id": "B10",
+   "paper_key": "HarlowJafferis2018",
+   "arxiv_version_read": "1804.01081v2",
+   "statement": "Two-sided Hilbert space is L^2 of the renormalized geodesic length; Liouville-type Hamiltonian; continuous spectrum.",
+   "supported": true,
+   "evidence": [
+    "eq. (2.29): L := L_bare - 2 log(2 Phi|_{dM})",
+    "eq. (2.34): omega = dL ^ dP; eq. (2.35): H = P^2/(2 phi_b) + (2/phi_b) e^{-L}",
+    "Sec. 3: \"we can construct the Hilbert space out of L^2-normalizable functions of L\"; eq. (3.3): -(1/(2 phi_b)) Psi_E'' + (2/phi_b) e^{-L} Psi_E = E Psi_E, solutions for E > 0 given by K_{2 i sqrt(2 E phi_b)}(4 e^{-L/2}), eq. (3.4)",
+    "Sec. 4: \"since the spectrum of H is continuous, the trace in Z_tot is not well-defined\""
+   ],
+   "caveat": "With phi_b = 1 the Hamiltonian is H = P^2/2 + 2 e^{-L}, as recalled in the request. H is the total two-sided Hamiltonian H_L + H_R, and the spectrum is E > 0 with delta-function normalized eigenstates."
+  },
+  {
+   "id": "B11",
+   "paper_key": "AndradeESilvaJacobson2023",
+   "arxiv_version_read": "2203.10084v3",
+   "statement": "Reduced phase space of the causal diamond in 2+1 gravity and what is said about its quantization.",
+   "supported": "phase space confirmed; no finiteness claim found",
+   "evidence": [
+    "Abstract: \"we find that the phase space is the cotangent bundle of Diff^+(S^1)/PSL(2,R)\"",
+    "Abstract: \"the quantum theory can be realized by wavefunctions on some coadjoint orbit of the Virasoro group, with labels in irreducible unitary representations of the corresponding little group\"",
+    "Abstract: \"the twist of the diamond boundary loop is quantized in integer or half-integer multiples of the ratio of the Planck length to the boundary length\"",
+    "Introduction: the system \"has an infinite-dimensional reduced phase space of 'boundary gravitons'\""
+   ],
+   "caveat": "The paper does not state that the number of states is finite, and the word entropy does not occur in the arXiv source (tex and bbl files). The Hilbert space is a space of wavefunctions on the infinite-dimensional manifold Diff^+(S^1)/PSL(2,R); the quantization is not unique (a choice of orbit and of little-group representation). The discrete result concerns the twist: the spectrum of P_0 is (s+n) hbar, n integer, with s = 0 or 1/2 when time reversal is represented anti-unitarily. Setting: pure gravity, non-positive cosmological constant, fixed boundary metric, CMC gauge. The arXiv record has no journal reference; the journal data are from INSPIRE and Crossref."
+  },
+  {
+   "id": "B12",
+   "paper_key": "CalabreseCardy2004",
+   "arxiv_version_read": "hep-th/0405152v3",
+   "statement": "<T> on the n-sheeted surface for a single interval.",
+   "supported": true,
+   "evidence": [
+    "arXiv v3 eq. (11): <T(w)>_{R_n} = (c/12){z,w} = [c(1 - (1/n)^2)/24] (v-u)^2 / ((w-u)^2 (w-v)^2), with z = ((w-u)/(w-v))^{1/n}",
+    "arXiv v3 eq. (10): T(w) = (dz/dw)^2 T(z) + (c/12){z,w}",
+    "arXiv v3 eqs. (12), (14): the same function equals <T(w) Phi_n(u) Phi_{-n}(v)> / <Phi_n(u) Phi_{-n}(v)> with Delta_n = (c/24)(1 - 1/n^2)"
+   ],
+   "caveat": "Formula confirmed. In arXiv v3 the equations are numbered consecutively and this is eq. (11). The journal version numbers by section: the Note added in v3 refers to the multi-interval result, eq. (41) of the arXiv numbering, as (3.32), and Sec. III starts at arXiv eq. (10), so this formula should be eq. (3.2) in J. Stat. Mech. That mapping is an inference; I did not read the journal PDF. T is the holomorphic component in CFT normalization, evaluated on one sheet of R_n with <T(z)> = 0 on the uniformized plane. The multi-interval formula (3.32) of the same paper is incorrect according to the authors' own Note added."
+  },
+  {
+   "id": "B13",
+   "paper_key": "deBoerJK2019",
+   "arxiv_version_read": "1807.07357v2",
+   "statement": "Capacity of entanglement of a 2d CFT interval equals the entanglement entropy at leading order, (c/3) log(l/epsilon).",
+   "supported": true,
+   "evidence": [
+    "eq. (5.116): Tr(rho_A^alpha) = c_alpha exp[-(c/12)(alpha - 1/alpha) W_A]",
+    "eq. (5.118): C_E = S_EE + c'_1 - (c'_1)^2 + c''_1 = (c/6) W_A + ..., \"for large W_A, the last three terms on the right hand side are negligible\"",
+    "eq. (5.119): W_A = 2 log(l/epsilon) for the infinite system at T = 0",
+    "Introduction: the definition \"was the original motivation to introduce this quantity in [4] (see also [5])\", where [4] is Yao and Qi, Phys. Rev. Lett. 105, 080501 (2010)"
+   ],
+   "caveat": "Equality holds for the leading logarithm; the constants differ (non-universal c_alpha terms). In arXiv v2 the two expressions for the constant terms in eq. (5.118) are printed with different signs for (c'_1)^2; this does not affect the leading term. The same section gives W_A for finite size and finite temperature."
+  },
+  {
+   "id": "B14",
+   "paper_key": "CiambelliKlinger2026, Subregion260107915, McNamaraWang2026, Hartman2025CTV",
+   "arxiv_version_read": "2607.07785v1, 2601.07915v1, 2607.01322v1, 2507.11652v1 (arXiv API records only; full texts not read)",
+   "statement": "Bib records of the source paper and their verification on arXiv.",
+   "supported": true,
+   "evidence": [
+    "cobordism_extra.bib: @article{CiambelliKlinger2026, author = {Luca Ciambelli and Marc S. Klinger}, title = {{Quantization of Gravity on Null Hypersurfaces}}, year = {2026}, eprint = {2607.07785}, archivePrefix = {arXiv}, primaryClass = {hep-th}}. arXiv API: same authors and title, v1 submitted 2026-07-08, hep-th.",
+    "references.bib: @article{Subregion260107915, author = {V. Chandrasekaran and E. E. Flanagan (with acute accents)}, title = {{Subregion algebras in classical and quantum gravity}}, year = {2026}, eprint = {2601.07915}, archivePrefix = {arXiv}}. arXiv API: Venkatesa Chandrasekaran, Eanna E. Flanagan, same title, v1 submitted 2026-01-12, hep-th.",
+    "cobordism_extra.bib: McNamaraWang2026, eprint 2607.01322; arXiv API: Jacob McNamara, Zhencheng Wang, same title, v1 submitted 2026-07-01, hep-th.",
+    "cobordism_extra.bib: Hartman2025CTV, eprint 2507.11652; arXiv API: Thomas Hartman, \"Conformal Turaev-Viro Theory\", v1 submitted 2025-07-15, hep-th."
+   ],
+   "caveat": "All four records were found on arXiv and match the source bibliography. None has a journal reference on arXiv or INSPIRE. Only the abstracts were retrieved for these four; no technical statement from them was checked."
+  }
+ ],
+ "part_b_followup": {
+  "meta": {
+   "date_checked": "2026-11-27",
+   "description": "Follow-up checks requested after the first report. Existing sections of this file were not changed.",
+   "conventions": [
+    "Quotes are verbatim prose from the arXiv v1 PDFs. Mathematical symbols are transcribed in plain text (M^_{H>u} for the hatted crossed product algebra of the horizon region beyond the cut u, x| for the crossed product, A_[CIVP] for the algebra that Ciambelli and Klinger denote by a calligraphic A with a decorated subscript). [...] marks omitted text.",
+    "Reference numbers inside quotes are those of the quoted paper. In arXiv:2607.07785: [73] is Chandrasekaran, Longo, Penington, Witten (arXiv:2206.10780); [76] is Klinger, Kudler-Flam, Satishchandran (arXiv:2601.07910); [77] is Jensen, Sorce, Speranza (arXiv:2306.01837); [130] is Ali Ahmad, Klinger, Lin (arXiv:2407.01695). In arXiv:2601.07915, [16] and [20] were not looked up.",
+    "records uses the schema of the top-level records list; these four papers belong to manuscript/refs.bib and are kept here so that the top-level list and its count stay unchanged.",
+    "Added in a second follow-up on the same date: the record, passages and statement check e for arXiv:2601.07910, and one further passage of arXiv:2601.07915 (Sec. 7.1, after eq. (7.10))."
+   ],
+   "urls_checked": [
+    "https://export.arxiv.org/pdf/2601.07915",
+    "https://export.arxiv.org/pdf/2607.07785",
+    "https://export.arxiv.org/pdf/2601.07910"
+   ]
+  },
+  "passages": {
+   "Subregion260107915": {
+    "arxiv_id": "2601.07915",
+    "version": "v1",
+    "title": "Subregion algebras in classical and quantum gravity",
+    "items": [
+     {
+      "topic": "trace formula",
+      "location": "Sec. 7.1, eqs. (7.7)-(7.8) and the text that follows",
+      "quote": "A Type II algebra has a well-defined notion of trace [16], i.e. a positive linear functional tr on operators in the algebra that satisfies tr[O_1 O_2] = tr[O_2 O_1], (7.7) for any pair of operators O_1, O_2 in M^_{H>u}. Specifically, tr[O] = int_{-infinity}^{infinity} dx e^{beta x} <Psi|O(x)|Psi>. (7.8) Note that tr(1) = infinity, so not all operators have a finite trace. This is what makes M^_{H>u} a Type II_infinity algebra. Moreover, the trace has no canonical normalization.",
+      "source": "full text v1, passages read, paper not read end to end"
+     },
+     {
+      "topic": "Type II_infinity algebra for each cut",
+      "location": "Abstract",
+      "quote": "Quantizing the extended phase space after linearizing around a black hole background, we obtain for each horizon cut a Type II_infinity von Neumann algebra equipped with a trace, whose von Neumann entropy coincides with the generalized entropy of that cut.",
+      "source": "abstract (arXiv listing), v1"
+     },
+     {
+      "topic": "Type II_infinity algebra for each cut",
+      "location": "Sec. 1.2, eq. (1.13) and the text around it",
+      "quote": "Moreover, in the minisuperspace (l = 0) reduction of the edge mode sector, one can form an intermediate crossed product by the boost automorphism, with flow parameter s, M^_{H>u} = A_{H>u} x| R_s, (1.13) which is a Type II_infinity factor for each cut u once one conditions on the corner location via the translation edge mode. This is the algebra that naturally carries a semifinite trace and a well-defined von Neumann entropy.",
+      "source": "full text v1, passages read, paper not read end to end"
+     },
+     {
+      "topic": "Type II_infinity algebra for each cut",
+      "location": "Sec. 7, opening paragraph",
+      "quote": "In this section we show that, for each cut u >= u_0 of the horizon, the crossed product algebra M^_{H>u} is a Type II_infinity factor admitting a canonical trace, and that the associated von Neumann entropy coincides (up to a state-independent constant and a small smearing in u) with the generalized entropy of the horizon at that cut.",
+      "source": "full text v1, passages read, paper not read end to end"
+     },
+     {
+      "topic": "Type II_infinity algebra for each cut",
+      "location": "Sec. 7.1, before eq. (7.7)",
+      "quote": "it is a standard result that the crossed product of the Type III_1 algebra A_{H>u} with its modular automorphism group is a type II algebra.",
+      "source": "full text v1, passages read, paper not read end to end"
+     },
+     {
+      "topic": "full algebra is not type II",
+      "location": "Sec. 1.3, after eq. (1.21)",
+      "quote": "the unconditioned algebra generated by the bulk QFT degrees of freedom together with the boost and translation edge modes (i.e. the full crossed product algebra acting on the extended Hilbert space) remains Type III_1 and does not itself come equipped with a semifinite trace.",
+      "source": "full text v1, passages read, paper not read end to end"
+     },
+     {
+      "topic": "causal diamond: trace diverging on the identity",
+      "location": "Sec. 8.3 (Causal diamonds), footnote 54",
+      "quote": "The crossed product algebra for a generic causal diamond is naturally Type II_infinity with a semifinite trace that diverges on the identity. In special situations with a preferred observer and Hamiltonian (e.g. the de Sitter static patch), one can instead pick a finite-trace corner and obtain a Type II_1 factor, as in [20]. We will not assume such extra structure here.",
+      "source": "full text v1, passages read, paper not read end to end"
+     },
+     {
+      "topic": "causal diamond: result",
+      "location": "Sec. 8.3, main text carrying footnote 54, and eq. (8.53)",
+      "quote": "So instead we have to follow the approach in Section 7.3, by considering causal diamonds for which the proper time is much smaller than both R_0 and lambda_0. [...] To that aim, we may as well just consider a causal diamond in a general non-stationary background spacetime. Then the calculations in Section 7.3 go through in exactly the same way. In particular, the result S(psi^_g; M^_{H>u~}) ~ S-bar_gen(u~; psi^_g) + const. + O(u~^2) (8.53) continues to hold for an arbitrary cut of a generic (smooth) causal diamond.",
+      "source": "full text v1, passages read, paper not read end to end"
+     },
+     {
+      "topic": "entropy formula",
+      "location": "Sec. 1.2, eqs. (1.15)-(1.17)",
+      "quote": "A Type II_infinity factor admits a canonical trace, and therefore yields a von Neumann entropy. For a state |psi^> we can associate a density matrix rho_psi^(u) in M^_{H>u} and define [16] S(psi^; M^_{H>u}) = - tr[rho_psi^(u) log rho_psi^(u)]. (1.15) In perturbative quantum gravity, this entropy coincides (up to a state-independent constant) with the generalized entropy of the horizon cut, except the cut location is itself an edge mode degree of freedom so semiclassical states generally involve quantum fluctuations in that location. Concretely, if the translation edge mode has wavefunction g(Delta u_0) and we condition on a classical cut position u_0, then the Type II_infinity entropy becomes, S(rho_psi^; M^_{H>u}) ~ S-bar_gen(u, psi^) := int_{-infinity}^{infinity} d Delta u_0 |g(Delta u_0)|^2 S_gen(u - Delta u_0; psi^), (1.16) where S_gen(u; psi^) = <A(u)>_psi^ / (4 G_N) + S_bulk(u; psi^) (1.17) is the usual generalized entropy evaluated at the cut.",
+      "source": "full text v1, passages read, paper not read end to end"
+     },
+     {
+      "topic": "entropy formula: additive constant",
+      "location": "Sec. 7.2, text between eqs. (7.15) and (7.16)",
+      "quote": "Since the trace on a Type II_infinity algebra is only defined up to an overall rescaling, the gravitational entropy obtained in this manner is only defined up to an overall (infinite state-independent) constant.",
+      "source": "full text v1, passages read, paper not read end to end"
+     },
+     {
+      "topic": "perturbative caveat",
+      "location": "Sec. 7.1, after eq. (7.1)",
+      "quote": "A further caveat is that our dressing map (and hence the generators of A_{H>u}) is defined perturbatively as a formal series in G_N. At finite G_N we therefore only control the algebra and its commutation relations order-by-order in this expansion, so identifications involving commutants or bicommutants are likewise perturbative and could receive nonperturbative corrections.",
+      "source": "full text v1, passages read, paper not read end to end"
+     },
+     {
+      "topic": "full algebra is not type II",
+      "location": "Sec. 7.1, after eq. (7.10)",
+      "quote": "As an aside, note that the full algebra is still a Type III_1 algebra, because the R_u automorphism group rescales the Type II_infinity trace by a u-dependent factor. So the full algebra has no meaningful notion of entropy, only the algebra localized to a cut does.",
+      "source": "full text v1, passages read, paper not read end to end"
+     }
+    ]
+   },
+   "CiambelliKlinger2026": {
+    "arxiv_id": "2607.07785",
+    "version": "v1",
+    "title": "Quantization of Gravity on Null Hypersurfaces",
+    "items": [
+     {
+      "topic": "type not addressed",
+      "location": "Sec. 6.3 (Algebraic Type), first sentence",
+      "quote": "One point that we have not addressed thus far is the type of the algebra A_[CIVP], or more precisely its von Neumann closure.",
+      "source": "full text v1, passages read, paper not read end to end"
+     },
+     {
+      "topic": "context: known type II results",
+      "location": "Sec. 6.3",
+      "quote": "The von Neumann algebra invariant under isometries [73] and superboosts [76] for the exterior of a black hole or a de Sitter static patch is of type II. The inclusion of superrotations and supertranslations introduces obstructions to retaining this conclusion relative to the algebra A_[CIVP].",
+      "source": "full text v1, passages read, paper not read end to end"
+     },
+     {
+      "topic": "obstruction: Unruh/Hartle-Hawking states and superrotations",
+      "location": "Sec. 6.3",
+      "quote": "This result holds in the cases described in [76] because the Unruh/Hartle-Hawking states have geometric modular flows and are left invariant under all isometries and superboosts. However, these states are not preserved by superrotations which means their inclusion into the algebra may obstruct the type change.",
+      "source": "full text v1, passages read, paper not read end to end"
+     },
+     {
+      "topic": "obstruction: existence of a state with geometric modular flow",
+      "location": "Sec. 6.3",
+      "quote": "For more general regions it is unclear whether or not there even exists a state with geometric modular flow [77].",
+      "source": "full text v1, passages read, paper not read end to end"
+     },
+     {
+      "topic": "obstruction: supertranslations are not algebra preserving",
+      "location": "Sec. 6.3",
+      "quote": "Finally, even if one could find a state with geometric modular flow which is preserved under the action of superboosts and superrotations, the algebra A_[CIVP] now includes also supertranslations which are not even algebra preserving. As such, one would require a generalization of the proof described in [130] to address this case.",
+      "source": "full text v1, passages read, paper not read end to end"
+     },
+     {
+      "topic": "alternative argument for type II",
+      "location": "Sec. 6.3",
+      "quote": "Having made these comments, there exists an alternative argument that the von Neumann closure of A_[CIVP] may be of type II. [...] This argument is appealing, but requires more careful analysis. For instance, this would hold only if we can extend the two null sheets to infinity, which in general fails due to caustics.",
+      "source": "full text v1, passages read, paper not read end to end"
+     },
+     {
+      "topic": "type left to future work; trace and entropy are plans",
+      "location": "Sec. 6.3, last sentences",
+      "quote": "We leave the question of determining the type of A_[CIVP] to future work. We plan to explore the possibility of having a trace on the quantum CIVP, and thus being able to construct entropy for subregions, in the spirit of [73].",
+      "source": "full text v1, passages read, paper not read end to end"
+     }
+    ]
+   },
+   "KlingerKFS2026": {
+    "arxiv_id": "2601.07910",
+    "version": "v1",
+    "title": "Generalized Entropy is von Neumann Entropy II: The complete symmetry group and edge modes",
+    "items": [
+     {
+      "topic": "abstract",
+      "location": "Abstract",
+      "quote": "We consider the algebra of observables of perturbative quantum gravity in the exterior of a stationary black hole or the static patch of de Sitter spacetime. It was previously argued that the backreaction of gravitons on the spacetime perturbs the area of the horizon at second-order which gives rise to a non-trivial constraint on the algebra of physical observables in the subregion. The corresponding \"dressed\" algebra including fluctuations of the total horizon area admits a well-defined trace and is Type II. In this paper we show that, at the same perturbative order at which the horizon area (and angular momentum) fluctuates, gravitational backreaction also perturbs the horizon area in an angle-dependent way. These fluctuations are encoded in horizon charges -- i.e., \"edge modes\" -- which are related to an infinite dimensional \"boost supertranslation\" symmetry of the horizon. Together, these charges impose an infinite family of nontrivial constraints on the gravitational algebra. We construct the full algebra of observables which satisfies these constraints. We argue that the resulting algebra is Type II and its trace is shown to take a universal form. The entropy of any \"semiclassical state\" is the generalized entropy with an additional \"edge mode\" contribution as well as a state-independent constant. For any black hole spacetime, the algebra has no maximum entropy state and is Type II$_{\\infty}$. In de Sitter, the static patch is defined relative to the worldline of a localized \"observer\". We show that a consistent quantization of the static-patch algebra requires a more realistic model of the observer, in which higher multipole moments perturb the \"shape\" of the cosmological horizon. We argue that a proper account of the observer's rotational kinetic energy and (non-gravitational) binding energy implies that the algebra is of Type II$_{1}$ and thereby admits a maximum entropy state.",
+      "source": "abstract (arXiv listing), v1"
+     },
+     {
+      "topic": "one charge for each angular function",
+      "location": "Sec. 1, eqs. (1.12)-(1.14)",
+      "quote": "This flux causes the black hole to change its \"shape\" in a non-spherically symmetric way relative to the background, spherical cross-sections. This is encoded in non-trivial charges [32] delta^2 Q_U(f) = delta^2 A_U(f) - int_{S_U} dOmega f(x^A) U delta^2 theta (1.13) where delta^2 A_U(f) is the integral of the area element on the cross-section weighted by f [...] delta^2 Q_L(f) - delta^2 Q_R(f) = -F(f) (1.14) [...] Just like the constant boosts and rotations, (1.14) imposes a constraint on the graviton algebra for each choice of f. Thus, at the same order in perturbation theory where the fluctuations of the area and angular momentum of the black hole are relevant, there are an infinite set of additional non-vanishing charges which impose non-trivial constraints.",
+      "source": "full text v1, passages read, paper not read end to end"
+     },
+     {
+      "topic": "finite-dimensional truncations are not subalgebras",
+      "location": "Sec. 1, after eq. (1.14)",
+      "quote": "Furthermore, we show that the subspace of states for which the higher-harmonic boost supertranslation charges do not fluctuate consists only of the vacuum. Consequently, the algebras A(R; R) or A(R; G_isom.) cannot be realized as subalgebras of A(R; G). As such, we cannot deduce the type of the full algebra by quantizing any finite dimensional subgroup.",
+      "source": "full text v1, passages read, paper not read end to end"
+     },
+     {
+      "topic": "trace and type of the full algebra",
+      "location": "Sec. 1, eq. (1.16) and surrounding text",
+      "quote": "As we explain in section 4, the major difference as compared to the finite dimensional case is that there is no invariant Haar measure on an infinite dimensional group. However, a measure mu_G can be chosen to be quasi-invariant under a \"sufficiently large\" subset of the group [...] We provide such a construction for the case where mu_G is an infinite dimensional Gaussian measure. Additionally, on this Hilbert space we propose a construction of an improper state |e_{mu_G}> associated to the neutral element e_G of the group, possessing a wavefunction delta_{mu_G}(g, e_G), which is the delta function with respect the measure mu_G. With this vector in hand we argue that tau(a) = <e_{mu_G}, omega| e^{X/2} a e^{X/2} |e_{mu_G}, omega> (G = H_isom. x| S). (1.16) is a trace on the full dressed algebra A_dress.(R; G). Consequently, the algebra of gravitational fluctuations of R is Type II_infinity.",
+      "source": "full text v1, passages read, paper not read end to end"
+     },
+     {
+      "topic": "trace and type of the full algebra",
+      "location": "Sec. 4.2, eq. (4.45)",
+      "quote": "Following the arguments of sec. 3 and sec. 4.1 it directly follows that the algebra A_dress.(R) on F (x) H_G is a Type II_infinity algebra with trace tau(a) = <omega, 0_R, e_H, e_gamma| e^{X/2} a e^{X/2} |omega, 0_R, e_H, e_gamma> (4.45)",
+      "source": "full text v1, passages read, paper not read end to end"
+     },
+     {
+      "topic": "status of the type II claim",
+      "location": "Sec. 1, before eq. (1.16)",
+      "quote": "As opposed to crossed products with respect to (locally) compact groups, the crossed product with respect to an infinite dimensional (non locally compact) group is not well studied even in the mathematical literature. Therefore, our goal in these sections will be to identify the necessary physical and mathematical properties so that the algebra is Type II and argue that these properties are satisfied.",
+      "source": "full text v1, passages read, paper not read end to end"
+     },
+     {
+      "topic": "choice of measure",
+      "location": "Sec. 4.1, eqs. (4.1)-(4.3)",
+      "quote": "Since S is infinite dimensional, there exist many inequivalent choices of measure and none of them are a priori preferred due to the nonexistence of an invariant Haar measure. [...] As a concrete example, we might consider S[f] := - int_{S^2} dOmega f D^2 f (4.1) [...] the normalization Z = [det(-D^2)]^{-1/2} is formally infinite and must be regulated.",
+      "source": "full text v1, passages read, paper not read end to end"
+     },
+     {
+      "topic": "entropy formula with the edge mode term",
+      "location": "Sec. 1, eq. (1.18); repeated as eq. (4.46)",
+      "quote": "For such semiclassical states, the von Neumann entropy of the corresponding density matrix is S_v.N.(rho_{Phi^_alpha}) ~ S_gen. + S(rho_alpha) + C (1.18) where S(rho_alpha) is an entropy associated to the fluctuation of the charges. For gauge fields with compact large gauge groups, we show that S(rho_alpha) directly matches the \"edge mode\" contributions to the entanglement entropy that have been previously computed by other methods (see, e.g., [47]). [...] Notably, in this construction, it is not necessary to introduce a UV cutoff to factorize the Hilbert space, as is frequently done in the discussion of edge modes. The Hilbert space of the theory remains non-factorizable and the edge mode contribution to the entanglement remains well-defined.",
+      "source": "full text v1, passages read, paper not read end to end"
+     },
+     {
+      "topic": "definition of the edge mode term",
+      "location": "Sec. 3.4, eqs. (3.53)-(3.54)",
+      "quote": "S_vN(rho) := - tau(rho log rho) = <beta X> + S(rho_alpha) + log(beta) (3.53) where rho_alpha = |alpha~(X, delta^2 Q)|^2 is the \"classical\" density matrix on H_{R x H} and S(rho_alpha) is the entropy of this density matrix S(rho_alpha) := - tau(rho_alpha log rho_alpha). (3.54)",
+      "source": "full text v1, passages read, paper not read end to end"
+     },
+     {
+      "topic": "edge mode term for a compact group and its divergence",
+      "location": "Sec. 3.4, eq. (3.62) and the text that follows",
+      "quote": "Then, for a compact group G, the entropy of charge fluctuations can be split into the sum of a Shannon entropy for the distribution p_alpha and a term which depends only on the dimension of the various representations of G: S(rho_alpha) = - sum_R p_alpha(R) log p_alpha(R) + 2 sum_R log d_R. (3.62) We note that, when G is a compact but infinite group, the second term in (3.62) is infinite due to the infinite number of irreducible representations appearing in the sum. This should be understood as a divergent contribution to the entropy arising from the fact that the tracial weight on the group algebra (e.g. the weight with vector representative |e>) is not normalizable. This term can be absorbed into the state independent constant which appears in the generalized entropy (3.56).",
+      "source": "full text v1, passages read, paper not read end to end"
+     }
+    ]
+   }
+  },
+  "records": [
+   {
+    "key": "Solodukhin1999",
+    "suggested_key": null,
+    "key_in_manuscript_refs_bib": true,
+    "authors": [
+     "Sergey N. Solodukhin"
+    ],
+    "title": "Conformal description of horizon's states",
+    "journal": "Phys. Lett. B",
+    "volume": "454",
+    "pages": "213-222",
+    "year": 1999,
+    "arxiv_id": "hep-th/9812056",
+    "arxiv_abs_url": "https://arxiv.org/abs/hep-th/9812056",
+    "arxiv_version_checked": "hep-th/9812056v4",
+    "arxiv_title": "Conformal description of horizon's states",
+    "arxiv_authors": [
+     "Sergey N. Solodukhin"
+    ],
+    "arxiv_journal_ref": "Phys.Lett. B454 (1999) 213-222",
+    "doi": "10.1016/S0370-2693(99)00398-6",
+    "crossref_title": "Conformal description of horizon's states",
+    "crossref_authors": [
+     "Sergey N. Solodukhin"
+    ],
+    "crossref_container": "Physics Letters B",
+    "crossref_volume": "454",
+    "crossref_page_or_article_number": "213-222",
+    "urls_checked": [
+     "https://export.arxiv.org/api/query?id_list=hep-th/9812056",
+     "https://export.arxiv.org/pdf/hep-th/9812056",
+     "https://inspirehep.net/api/arxiv/hep-th/9812056",
+     "https://api.crossref.org/works/10.1016/S0370-2693(99)00398-6"
+    ],
+    "verified": true,
+    "note": "Entry appended to manuscript/refs.bib on 2026-11-27. Page range 213-222 added to the data supplied."
+   },
+   {
+    "key": "SSS2019",
+    "suggested_key": "SaadShenkerStanford2019",
+    "key_in_manuscript_refs_bib": true,
+    "authors": [
+     "Phil Saad",
+     "Stephen H. Shenker",
+     "Douglas Stanford"
+    ],
+    "title": "JT gravity as a matrix integral",
+    "journal": null,
+    "volume": null,
+    "pages": null,
+    "year": 2019,
+    "arxiv_id": "1903.11115",
+    "arxiv_abs_url": "https://arxiv.org/abs/1903.11115",
+    "arxiv_version_checked": "1903.11115v1",
+    "arxiv_title": "JT gravity as a matrix integral",
+    "arxiv_authors": [
+     "Phil Saad",
+     "Stephen H. Shenker",
+     "Douglas Stanford"
+    ],
+    "arxiv_journal_ref": null,
+    "doi": null,
+    "crossref_title": null,
+    "crossref_authors": null,
+    "crossref_container": null,
+    "crossref_volume": null,
+    "crossref_page_or_article_number": null,
+    "urls_checked": [
+     "https://export.arxiv.org/api/query?id_list=1903.11115",
+     "https://export.arxiv.org/pdf/1903.11115",
+     "https://inspirehep.net/api/arxiv/1903.11115"
+    ],
+    "verified": true,
+    "note": "NOT appended: manuscript/refs.bib already holds this paper under the key SSS2019 (@misc, arXiv id only), and a second entry under SaadShenkerStanford2019 would list the paper twice. arXiv record verified; no journal reference on arXiv or INSPIRE, and a Crossref bibliographic search returned no matching article."
+   },
+   {
+    "key": "PSSY2019",
+    "suggested_key": null,
+    "key_in_manuscript_refs_bib": true,
+    "authors": [
+     "Geoff Penington",
+     "Stephen H. Shenker",
+     "Douglas Stanford",
+     "Zhenbin Yang"
+    ],
+    "title": "Replica wormholes and the black hole interior",
+    "journal": "JHEP",
+    "volume": "03",
+    "pages": "205",
+    "year": 2022,
+    "arxiv_id": "1911.11977",
+    "arxiv_abs_url": "https://arxiv.org/abs/1911.11977",
+    "arxiv_version_checked": "1911.11977v2",
+    "arxiv_title": "Replica wormholes and the black hole interior",
+    "arxiv_authors": [
+     "Geoff Penington",
+     "Stephen H. Shenker",
+     "Douglas Stanford",
+     "Zhenbin Yang"
+    ],
+    "arxiv_journal_ref": null,
+    "doi": "10.1007/JHEP03(2022)205",
+    "crossref_title": "Replica wormholes and the black hole interior",
+    "crossref_authors": [
+     "Geoff Penington",
+     "Stephen H. Shenker",
+     "Douglas Stanford",
+     "Zhenbin Yang"
+    ],
+    "crossref_container": "Journal of High Energy Physics",
+    "crossref_volume": "2022",
+    "crossref_page_or_article_number": "205",
+    "urls_checked": [
+     "https://export.arxiv.org/api/query?id_list=1911.11977",
+     "https://export.arxiv.org/pdf/1911.11977",
+     "https://inspirehep.net/api/arxiv/1911.11977",
+     "https://api.crossref.org/works/10.1007/JHEP03(2022)205"
+    ],
+    "verified": true,
+    "note": "Entry appended to manuscript/refs.bib on 2026-11-27. The arXiv record has no journal-ref or DOI; journal data from INSPIRE and Crossref."
+   },
+   {
+    "key": "IliesiuEtAl2024",
+    "suggested_key": null,
+    "key_in_manuscript_refs_bib": true,
+    "authors": [
+     "Luca V. Iliesiu",
+     "Adam Levine",
+     "Henry W. Lin",
+     "Henry Maxfield",
+     "Márk Mezei"
+    ],
+    "title": "On the non-perturbative bulk Hilbert space of JT gravity",
+    "journal": "JHEP",
+    "volume": "10",
+    "pages": "220",
+    "year": 2024,
+    "arxiv_id": "2403.08696",
+    "arxiv_abs_url": "https://arxiv.org/abs/2403.08696",
+    "arxiv_version_checked": "2403.08696v3",
+    "arxiv_title": "On the non-perturbative bulk Hilbert space of JT gravity",
+    "arxiv_authors": [
+     "Luca V. Iliesiu",
+     "Adam Levine",
+     "Henry W. Lin",
+     "Henry Maxfield",
+     "Márk Mezei"
+    ],
+    "arxiv_journal_ref": null,
+    "doi": "10.1007/JHEP10(2024)220",
+    "crossref_title": "On the non-perturbative bulk Hilbert space of JT gravity",
+    "crossref_authors": [
+     "Luca V. Iliesiu",
+     "Adam Levine",
+     "Henry W. Lin",
+     "Henry Maxfield",
+     "Márk Mezei"
+    ],
+    "crossref_container": "Journal of High Energy Physics",
+    "crossref_volume": "2024",
+    "crossref_page_or_article_number": "220",
+    "urls_checked": [
+     "https://export.arxiv.org/api/query?id_list=2403.08696",
+     "https://export.arxiv.org/pdf/2403.08696",
+     "https://inspirehep.net/api/arxiv/2403.08696",
+     "https://api.crossref.org/works/10.1007/JHEP10(2024)220"
+    ],
+    "verified": true,
+    "note": "Entry appended to manuscript/refs.bib on 2026-11-27. The request listed this as arXiv only; it is published as JHEP 10 (2024) 220 (INSPIRE and Crossref)."
+   },
+   {
+    "key": "KlingerKFS2026",
+    "suggested_key": null,
+    "key_in_manuscript_refs_bib": true,
+    "authors": [
+     "Marc S. Klinger",
+     "Jonah Kudler-Flam",
+     "Gautam Satishchandran"
+    ],
+    "title": "Generalized black hole entropy is von Neumann entropy. II. The complete symmetry group and edge modes",
+    "journal": "Phys. Rev. D",
+    "volume": "114",
+    "pages": "065010",
+    "year": 2026,
+    "arxiv_id": "2601.07910",
+    "arxiv_abs_url": "https://arxiv.org/abs/2601.07910",
+    "arxiv_version_checked": "2601.07910v1",
+    "arxiv_title": "Generalized Entropy is von Neumann Entropy II: The complete symmetry group and edge modes",
+    "arxiv_authors": [
+     "Marc S. Klinger",
+     "Jonah Kudler-Flam",
+     "Gautam Satishchandran"
+    ],
+    "arxiv_journal_ref": null,
+    "doi": "10.1103/tb6y-lsfv",
+    "crossref_title": "Generalized black hole entropy is von Neumann entropy. II. The complete symmetry group and edge modes",
+    "crossref_authors": [
+     "Marc S. Klinger",
+     "Jonah Kudler-Flam",
+     "Gautam Satishchandran"
+    ],
+    "crossref_container": "Physical Review D",
+    "crossref_volume": "114",
+    "crossref_page_or_article_number": "065010",
+    "urls_checked": [
+     "https://export.arxiv.org/api/query?id_list=2601.07910",
+     "https://export.arxiv.org/pdf/2601.07910",
+     "https://inspirehep.net/api/arxiv/2601.07910",
+     "https://api.crossref.org/works/10.1103/tb6y-lsfv"
+    ],
+    "verified": true,
+    "note": "Entry appended to manuscript/refs.bib on 2026-11-27. TITLE DIFFERS between versions: the published title (Crossref, INSPIRE) is \"Generalized black hole entropy is von Neumann entropy. II. The complete symmetry group and edge modes\"; the arXiv title is \"Generalized Entropy is von Neumann Entropy II: The complete symmetry group and edge modes\". The BibTeX entry uses the published title. The arXiv record has no journal-ref or DOI; Phys. Rev. D 114, 065010 (published 2026-09-08) is from INSPIRE and Crossref. arXiv v1 submitted 2026-01-12, hep-th."
+   }
+  ],
+  "statement_checks": [
+   {
+    "id": "a",
+    "paper_key": "Solodukhin1999",
+    "arxiv_version_read": "hep-th/9812056v4",
+    "statement": "Classical central charge proportional to the horizon area from a Liouville-type stress tensor with an improvement term near the horizon.",
+    "supported": true,
+    "evidence": [
+     "eq. (3.3): W = - int_{M^2} [ (1/2)(grad phi)^2 + (1/4) q Phi_h phi R + U(phi) ], introduced as \"the form similar to that of the Liouville theory (1.4)\"",
+     "eq. (3.6): T_ab = (1/2) d_a phi d_b phi - (1/4) gamma_ab (grad phi)^2 + (1/4) q Phi_h (gamma_ab box phi - nabla_a nabla_b phi) - (1/2) gamma_ab U(phi) = 0; the third term is the improvement term",
+     "eq. (3.15): i{L_k, L_n} = (k-n) L_{n+k} + (c/12) k (k^2 + (L/(2 pi beta_H))^2) delta_{n+k,0}, \"with the central charge c = 3 pi q^2 Phi_h^2\"",
+     "eq. (3.16): c = 3 q^2 S_BH, with S_BH = pi Phi_h^2 and Phi_h = r_h G^{-1/2}; \"is proportional to the Bekenstein-Hawking entropy\"",
+     "Sec. 6.1: \"the central charge c = 3 pi q^2 Phi_h^2 of the Virasoro algebra considered in this paper is classical. It appears before quantization on the level of the Poisson bracket.\"",
+     "eq. (4.4): L_0 = Phi_h^2 / (2 pi q^2); eq. (4.5): S_conf = pi Phi_h^2 = S_BH; d dimensions: eq. (5.11) c = 6 q^2 ((d-3)/(d-2)) S_BH^(d)"
+    ],
+    "caveat": "The coefficient contains an arbitrary constant q: Sec. 6.1 says \"both the central charge c and L_0 (5.10) depend on an arbitrary parameter q and do not have an absolute meaning. Only the combination cL_0 ... has the absolute meaning\". The derivation is for spherically symmetric metrics reduced to the r-t plane, with the potential term dropped near the horizon. One copy of the Virasoro algebra appears.",
+    "source": "full text v4, passages read, paper not read end to end"
+   },
+   {
+    "id": "b",
+    "paper_key": "SSS2019",
+    "arxiv_version_read": "1903.11115v1",
+    "statement": "JT gravity is identified with a double-scaled matrix integral whose leading density of states is the disk density, with e^{S_0} as the genus expansion parameter.",
+    "supported": true,
+    "evidence": [
+     "Abstract: \"We show that the partition functions correspond to the genus expansion of a certain matrix integral.\"",
+     "Abstract: \"The matrix integral provides a (non-unique) nonperturbative completion of the genus expansion, sensitive to the underlying discreteness of the matrix eigenvalues.\"",
+     "Sec. 1: \"These can be computed from a certain double-scaled matrix integral that we will discuss.\"",
+     "eq. (4): rho_0(E) = (gamma / (2 pi^2)) sinh(2 pi sqrt(2 gamma E)); \"Below, we will often set our units of energy so that gamma = 1/2.\"",
+     "eq. (43), Sec. 2.4: rho_0^total(E) = (e^{S_0} / (2 pi)^2) sinh(2 pi sqrt(E)), E > 0",
+     "Sec. 1: \"the density of eigenvalues remains finite. We refer to this density as e^{S_0}. The loop equations commute with this limit, and they lead to an expansion of correlation functions in powers of e^{-2S_0}.\"",
+     "Sec. 1: \"different topologies will be weighted by (e^{S_0})^chi\"; eq. (45): <R(E_1)...R(E_n)>_conn = sum_g R_{g,n} / (e^{S_0})^{2g+n-2}; Sec. 2.4: \"the 1/L expansion will be replaced by an e^{-S_0} expansion\""
+    ],
+    "caveat": "The abstract does not use the words \"double-scaled\" and does not display the density; both are in the main text. Normalization: eq. (4) with gamma = 1 gives (1/(2 pi^2)) sinh(2 pi sqrt(2E)); with the authors' usual gamma = 1/2 it is sinh(2 pi sqrt(E)) / (4 pi^2), and the total density carries the factor e^{S_0}. In the double-scaled limit the matrix size L goes to infinity; e^{S_0} is the eigenvalue density near the edge and replaces L as the expansion parameter, it is not literally the matrix size. The completion is called non-unique.",
+    "source": "full text v1, passages read, paper not read end to end"
+   },
+   {
+    "id": "c",
+    "paper_key": "PSSY2019",
+    "arxiv_version_read": "1911.11977v2",
+    "statement": "Overlaps of k black hole microstates receive wormhole corrections of relative size e^{-S}, and the number of independent states is min(k, e^{S}).",
+    "supported": true,
+    "evidence": [
+     "Sec. 1: \"We find that <psi_i|psi_j> = 0 for i != j, but that |<psi_i|psi_j>|^2 ~ e^{-S} due to a wormhole contribution.\"",
+     "eq. (2.16): <psi_i|psi_j> = delta_ij, |<psi_i|psi_j>|^2 = delta_ij + Z_2/Z_1^2 (gravity path integral)",
+     "eq. (2.17): <psi_i|psi_j> = delta_ij + e^{-S_0/2} R_ij, \"where R_ij is a random variable with mean zero\"",
+     "eq. (2.8): rho_R = (1/k) sum_{i,j=1}^{k} |j><i|_R <psi_i|psi_j>_B, so rho_R is the matrix of overlaps divided by k",
+     "eq. (2.38), microcanonical: D(lambda) = (k e^S / (2 pi lambda)) sqrt{[lambda - (k^{-1/2} - e^{-S/2})^2][(k^{-1/2} + e^{-S/2})^2 - lambda]} + delta(lambda)(k - e^S) theta(k - e^S)",
+     "Sec. 2.5.1: \"After the Page time, the smooth part of the distribution contains only e^S eigenvalues. The remaining k - e^S are exactly zero.\"; \"m = min(k, e^S), and n = max(k, e^S)\""
+    ],
+    "caveat": "The paper does not use the term Gram matrix; the statement about the rank is made for the density matrix rho_R of eq. (2.8), whose entries are the overlaps. The correction to an individual overlap amplitude is of order e^{-S_0/2}; e^{-S} is the size of the squared overlap. The rank statement is for the microcanonical ensemble in the planar approximation, in the model of JT gravity with end-of-the-world branes; in the canonical ensemble the transition is smoothed. The authors interpret (2.16) as requiring an ensemble average.",
+    "source": "full text v2, passages read, paper not read end to end"
+   },
+   {
+    "id": "d",
+    "paper_key": "IliesiuEtAl2024",
+    "arxiv_version_read": "2403.08696v3",
+    "statement": "(i) geodesic-length states are overcomplete and null states exist non-perturbatively; (ii) the dimension of the non-perturbative Hilbert space in an energy window is e^{S}.",
+    "supported": true,
+    "evidence": [
+     "Abstract: \"The states are wavefunctions of the length and matter state, but with a non-trivial and highly degenerate inner product. We explicitly identify the null states, and discuss their importance for defining operators non-perturbatively.\"",
+     "eq. (1.3): <psi|psi> = e^{-S_0} sum_i | int dl phi_{E_i}(l) psi(l) |^2; eq. (2.11): <l'|l> = e^{-S_0} sum_{i=0}^{infinity} phi_{E_i}(l) phi_{E_i}(l'), with E_i the discrete non-perturbative spectrum",
+     "Sec. 1: \"The modified norm (1.3) is highly degenerate.\"; \"if psi^(E_i) = 0 for all i, then we have a null state\"",
+     "Sec. 3, eq. (3.4): \"there are many 'null states' |chi> having zero inner product with every state, whose wavefunction vanishes at all these discrete energies but can otherwise be nonzero\"",
+     "Sec. 3: \"Another way to express the existence of null states is by the overcompleteness of the |l> basis. The modified inner product means that int dl |l><l| is no longer equal to the identity, but will instead be badly divergent\"",
+     "Sec. 1 (perturbative theory): \"This operator has a continuous spectrum (the positive reals E > 0), so there is an infinite-dimensional space of states in any window of energies\"",
+     "Sec. 5.2: \"N proportional to e^{S_0} is the dimension of the Hilbert space once we truncate the energy spectrum\"",
+     "Appendix D, eq. (D.16): d(E_max) := int_0^{E_max} dE e^{S_0} rho_disk(E), which \"simply counts the number of eigenenergies in the interval [0, E_max]\"; eq. (D.18): d_eff = d(E_max), \"which is precisely the expected result\"; eq. (D.22): Rank rho_{l,E_max} = d(E_max)"
+    ],
+    "caveat": "The dimension count is made with an energy cutoff [0, E_max] and smeared length states, not for a narrow microcanonical window as such; the number of states is e^{S_0} times the integral of the disk density over the window. d_eff is defined as [Tr rho^2]^{-1} and is a lower bound on the rank; the rank itself is obtained by a replica-trick limit. The spectrum E_i is that of a member of the matrix ensemble, or the inner product is treated as a random variable. Journal reference: JHEP 10 (2024) 220.",
+    "source": "full text v3, passages read, paper not read end to end"
+   },
+   {
+    "id": "e",
+    "paper_key": "KlingerKFS2026",
+    "arxiv_version_read": "2601.07910v1",
+    "statement": "Whether one charge per angular direction is adjoined, the type of the algebra and its trace, and the entropy formula with an edge mode term.",
+    "supported": true,
+    "evidence": [
+     "Abstract: \"gravitational backreaction also perturbs the horizon area in an angle-dependent way. These fluctuations are encoded in horizon charges -- i.e., \"edge modes\" -- which are related to an infinite dimensional \"boost supertranslation\" symmetry of the horizon.\"",
+     "Abstract: \"We argue that the resulting algebra is Type II and its trace is shown to take a universal form. The entropy of any \"semiclassical state\" is the generalized entropy with an additional \"edge mode\" contribution as well as a state-independent constant. For any black hole spacetime, the algebra has no maximum entropy state and is Type II_infinity.\"",
+     "Full text, eqs. (1.13)-(1.14): one charge delta^2 Q(f) and one constraint \"for each choice of f\", f a function on the horizon cross-section; group G = H_isom. x| S with S the boost supertranslations",
+     "Full text, eqs. (1.16), (4.45): tau(a) = <e, omega| e^{X/2} a e^{X/2} |e, omega>, with |e> an improper neutral-element state defined with respect to a Gaussian quasi-invariant measure on the group",
+     "Full text, eqs. (1.18), (4.46): S_vN ~ S_gen + S(rho_alpha) + C; eq. (3.54): S(rho_alpha) := -tau(rho_alpha log rho_alpha) for the classical density matrix of the charges; eq. (3.62) for a compact group"
+    ],
+    "caveat": "The Type II property of the full algebra is argued, not proved: the authors say the crossed product by an infinite dimensional group \"is not well studied even in the mathematical literature\" and that they \"identify the necessary physical and mathematical properties\". The construction depends on a choice of Gaussian measure on the supertranslation group (\"many inequivalent choices of measure and none of them are a priori preferred\"), with a zeta-regulated normalization. The edge mode term S(rho_alpha) is the entropy of the wavefunction of the charges and is state dependent; I found no formula giving it as a function of a number of modes or of a cutoff, and the authors state that no UV cutoff is introduced. For a compact but infinite group the representation-dimension term of eq. (3.62) is infinite and is absorbed into the state-independent constant. Setting: linearized gravitons with second-order charges on a stationary black hole or de Sitter static patch; for de Sitter the abstract argues for Type II_1 with a more realistic observer model.",
+    "source": "abstract (arXiv listing) and full text v1, passages read, paper not read end to end"
+   }
+  ]
+ }
+}

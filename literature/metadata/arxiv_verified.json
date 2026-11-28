@@ -1,0 +1,357 @@
+[
+ {
+  "id": "2209.10454v1",
+  "title": "Large N algebras and generalized entropy",
+  "authors": [
+   "Venkatesa Chandrasekaran",
+   "Geoff Penington",
+   "Edward Witten"
+  ],
+  "published": "2022-09-21",
+  "journal": "",
+  "doi": "10.1007/JHEP04(2023)009"
+ },
+ {
+  "id": "1903.11115v1",
+  "title": "JT gravity as a matrix integral",
+  "authors": [
+   "Phil Saad",
+   "Stephen H. Shenker",
+   "Douglas Stanford"
+  ],
+  "published": "2019-03-26",
+  "journal": "",
+  "doi": ""
+ },
+ {
+  "id": "gr-qc/9310026v2",
+  "title": "Dimensional Reduction in Quantum Gravity",
+  "authors": [
+   "G. 't Hooft"
+  ],
+  "published": "1993-10-19",
+  "journal": "",
+  "doi": ""
+ },
+ {
+  "id": "1706.05061v2",
+  "title": "Local phase space and edge modes for diffeomorphism-invariant theories",
+  "authors": [
+   "Antony J. Speranza"
+  ],
+  "published": "2017-06-15",
+  "journal": "",
+  "doi": "10.1007/JHEP02(2018)021"
+ },
+ {
+  "id": "1911.12333v2",
+  "title": "Replica Wormholes and the Entropy of Hawking Radiation",
+  "authors": [
+   "Ahmed Almheiri",
+   "Thomas Hartman",
+   "Juan Maldacena",
+   "Edgar Shaghoulian",
+   "Amirhossein Tajdini"
+  ],
+  "published": "2019-11-27",
+  "journal": "",
+  "doi": "10.1007/JHEP05(2020)013"
+ },
+ {
+  "id": "2002.08950v1",
+  "title": "Transcending the ensemble: baby universes, spacetime wormholes, and the order and disorder of black hole information",
+  "authors": [
+   "Donald Marolf",
+   "Henry Maxfield"
+  ],
+  "published": "2020-02-20",
+  "journal": "",
+  "doi": "10.1007/JHEP08(2020)044"
+ },
+ {
+  "id": "1811.05382v3",
+  "title": "Flat entanglement spectra in fixed-area states of quantum gravity",
+  "authors": [
+   "Xi Dong",
+   "Daniel Harlow",
+   "Donald Marolf"
+  ],
+  "published": "2018-11-13",
+  "journal": "",
+  "doi": "10.1007/JHEP10(2019)240"
+ },
+ {
+  "id": "0804.2182v3",
+  "title": "Relative entropy and the Bekenstein bound",
+  "authors": [
+   "H. Casini"
+  ],
+  "published": "2008-04-14",
+  "journal": "Class.Quant.Grav.25:205021,2008",
+  "doi": "10.1088/0264-9381/25/20/205021"
+ },
+ {
+  "id": "1601.04744v2",
+  "title": "Local subsystems in gauge theory and gravity",
+  "authors": [
+   "William Donnelly",
+   "Laurent Freidel"
+  ],
+  "published": "2016-01-18",
+  "journal": "JHEP 09 (2016) 102",
+  "doi": "10.1007/JHEP09(2016)102"
+ },
+ {
+  "id": "gr-qc/0703134v1",
+  "title": "The symplectic 2-form and Poisson bracket of null canonical gravity",
+  "authors": [
+   "Michael P. Reisenberger"
+  ],
+  "published": "2007-03-27",
+  "journal": "",
+  "doi": ""
+ },
+ {
+  "id": "2611.34924v1",
+  "title": "An algebraic quantization of gravity from the null cone",
+  "authors": [
+   "Venkatesa Chandrasekaran"
+  ],
+  "published": "2026-11-25",
+  "journal": "",
+  "doi": ""
+ },
+ {
+  "id": "0712.2541v4",
+  "title": "The Poisson bracket on free null initial data for gravity",
+  "authors": [
+   "Michael P. Reisenberger"
+  ],
+  "published": "2007-12-15",
+  "journal": "Phys.Rev.Lett.101:211101,2008",
+  "doi": "10.1103/PhysRevLett.101.211101"
+ },
+ {
+  "id": "hep-th/9905177v3",
+  "title": "A Covariant Entropy Conjecture",
+  "authors": [
+   "Raphael Bousso"
+  ],
+  "published": "1999-05-24",
+  "journal": "JHEP 9907:004,1999",
+  "doi": "10.1088/1126-6708/1999/07/004"
+ },
+ {
+  "id": "2310.02189v3",
+  "title": "Algebras and Hilbert spaces from gravitational path integrals: Understanding Ryu-Takayanagi/HRT as entropy without AdS/CFT",
+  "authors": [
+   "Eugenia Colafranceschi",
+   "Xi Dong",
+   "Donald Marolf",
+   "Zhencheng Wang"
+  ],
+  "published": "2023-10-03",
+  "journal": "J. High Energ. Phys. 2024, 63 (2024)",
+  "doi": "10.1007/JHEP10(2024)063"
+ },
+ {
+  "id": "1205.0971v2",
+  "title": "Logarithmic Corrections to Schwarzschild and Other Non-extremal Black Hole Entropy in Different Dimensions",
+  "authors": [
+   "Ashoke Sen"
+  ],
+  "published": "2012-05-04",
+  "journal": "JHEP04(2013)156",
+  "doi": "10.1007/JHEP04(2013)156"
+ },
+ {
+  "id": "2306.01837v3",
+  "title": "Generalized entropy for general subregions in quantum gravity",
+  "authors": [
+   "Kristan Jensen",
+   "Jonathan Sorce",
+   "Antony Speranza"
+  ],
+  "published": "2023-06-02",
+  "journal": "J. High Energ. Phys. 2023, 20 (2023)",
+  "doi": "10.1007/JHEP12(2023)020"
+ },
+ {
+  "id": "2309.03932v3",
+  "title": "Null Raychaudhuri: Canonical Structure and the Dressing Time",
+  "authors": [
+   "Luca Ciambelli",
+   "Laurent Freidel",
+   "Robert G. Leigh"
+  ],
+  "published": "2023-09-07",
+  "journal": "",
+  "doi": ""
+ },
+ {
+  "id": "1404.5635v2",
+  "title": "Proof of a Quantum Bousso Bound",
+  "authors": [
+   "Raphael Bousso",
+   "Horacio Casini",
+   "Zachary Fisher",
+   "Juan Maldacena"
+  ],
+  "published": "2014-04-22",
+  "journal": "Phys. Rev. D 90, 044002 (2014)",
+  "doi": "10.1103/PhysRevD.90.044002"
+ },
+ {
+  "id": "1406.4545v1",
+  "title": "Entropy on a null surface for interacting quantum field theories and the Bousso bound",
+  "authors": [
+   "Raphael Bousso",
+   "Horacio Casini",
+   "Zachary Fisher",
+   "Juan Maldacena"
+  ],
+  "published": "2014-06-17",
+  "journal": "Phys. Rev. D 91, 084030 (2015)",
+  "doi": "10.1103/PhysRevD.91.084030"
+ },
+ {
+  "id": "1902.06062v3",
+  "title": "A C*-algebraic approach to interacting quantum field theories",
+  "authors": [
+   "Detlev Buchholz",
+   "Klaus Fredenhagen"
+  ],
+  "published": "2019-02-16",
+  "journal": "",
+  "doi": "10.1007/s00220-020-03700-9"
+ },
+ {
+  "id": "1609.00026v1",
+  "title": "Lectures on Gravity and Entanglement",
+  "authors": [
+   "Mark Van Raamsdonk"
+  ],
+  "published": "2016-08-31",
+  "journal": "",
+  "doi": "10.1142/9789813149441_0005"
+ },
+ {
+  "id": "2407.11132v2",
+  "title": "Quantum Null Geometry and Gravity",
+  "authors": [
+   "Luca Ciambelli",
+   "Laurent Freidel",
+   "Robert G. Leigh"
+  ],
+  "published": "2024-07-15",
+  "journal": "",
+  "doi": "10.1007/JHEP12(2024)028"
+ },
+ {
+  "id": "1706.00479v1",
+  "title": "Fock representation of gravitational boundary modes and the discreteness of the area spectrum",
+  "authors": [
+   "Wolfgang Wieland"
+  ],
+  "published": "2017-06-01",
+  "journal": "Ann. Henri Poincar\u00e9 18 (2017), 3695",
+  "doi": "10.1007/s00023-017-0598-6"
+ },
+ {
+  "id": "gr-qc/9403003v1",
+  "title": "Geometrodynamics of Schwarzschild Black Holes",
+  "authors": [
+   "Karel V. Kucha\u0159"
+  ],
+  "published": "1994-03-01",
+  "journal": "Phys.Rev.D50:3961-3981,1994",
+  "doi": "10.1103/PhysRevD.50.3961"
+ },
+ {
+  "id": "hep-th/9306069v2",
+  "title": "The Stretched Horizon and Black Hole Complementarity",
+  "authors": [
+   "L. Susskind",
+   "L. Thorlacius",
+   "J. Uglum"
+  ],
+  "published": "1993-06-16",
+  "journal": "Phys.Rev.D48:3743-3761,1993",
+  "doi": "10.1103/PhysRevD.48.3743"
+ },
+ {
+  "id": "gr-qc/9303006v3",
+  "title": "General Laws of Black-Hole Dynamics",
+  "authors": [
+   "Sean A. Hayward"
+  ],
+  "published": "1993-03-02",
+  "journal": "",
+  "doi": "10.1103/PhysRevD.49.6467"
+ },
+ {
+  "id": "2112.12828v5",
+  "title": "Gravity and the Crossed Product",
+  "authors": [
+   "Edward Witten"
+  ],
+  "published": "2021-12-23",
+  "journal": "",
+  "doi": "10.1007/JHEP10(2022)008"
+ },
+ {
+  "id": "1105.3445v6",
+  "title": "A proof of the generalized second law for rapidly changing fields and arbitrary horizon slices",
+  "authors": [
+   "Aron C. Wall"
+  ],
+  "published": "2011-05-17",
+  "journal": "Phys. Rev. D 85, 104049 (2012)",
+  "doi": "10.1103/PhysRevD.85.104049"
+ },
+ {
+  "id": "1211.3880v1",
+  "title": "The symplectic 2-form for gravity in terms of free null initial data",
+  "authors": [
+   "Michael P. Reisenberger"
+  ],
+  "published": "2012-11-16",
+  "journal": "",
+  "doi": "10.1088/0264-9381/30/15/155022"
+ },
+ {
+  "id": "1804.01081v2",
+  "title": "The Factorization Problem in Jackiw-Teitelboim Gravity",
+  "authors": [
+   "Daniel Harlow",
+   "Daniel Jafferis"
+  ],
+  "published": "2018-04-03",
+  "journal": "",
+  "doi": ""
+ },
+ {
+  "id": "gr-qc/9312002v3",
+  "title": "The Off-Shell Black Hole",
+  "authors": [
+   "S. Carlip",
+   "C. Teitelboim"
+  ],
+  "published": "1993-12-01",
+  "journal": "Class.Quant.Grav.12:1699-1704,1995",
+  "doi": "10.1088/0264-9381/12/7/011"
+ },
+ {
+  "id": "2206.10780v5",
+  "title": "An Algebra of Observables for de Sitter Space",
+  "authors": [
+   "Venkatesa Chandrasekaran",
+   "Roberto Longo",
+   "Geoff Penington",
+   "Edward Witten"
+  ],
+  "published": "2022-06-22",
+  "journal": "",
+  "doi": "10.1007/JHEP02(2023)082"
+ }
+]

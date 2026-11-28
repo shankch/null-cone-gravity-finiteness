@@ -1,0 +1,23 @@
+check: zero_point(K) equals e0~(N) from the normal-mode routine
+   N=  4  zero_point(K)=1.023708   (1/2) sum nu~=1.023708
+   N= 16  zero_point(K)=15.411224   (1/2) sum nu~=15.411224
+
+(i) Wick ordering in the vacuum of the unweighted null energy Int (x')^2 dv
+   N=16: <X>_ref = 17.0106, lowest value of X = 15.4112, lowest value of X_ren = -1.5994
+
+(iii) pointwise subtraction: residual g~(N) = e0~[K] - (1/4 pi) Int dv e0~[F_v]
+   v-nodes= 80  N=  2  e0~[K]=   0.25619  (1/4pi)Int e0~[F_v]=   0.24228  g~=  0.01391  g~/N= 0.0070  g~/e0~= 0.054
+   v-nodes= 80  N=  4  e0~[K]=   1.02371  (1/4pi)Int e0~[F_v]=   0.99367  g~=  0.03004  g~/N= 0.0075  g~/e0~= 0.029
+   v-nodes= 80  N=  8  e0~[K]=   3.99667  (1/4pi)Int e0~[F_v]=   3.93292  g~=  0.06375  g~/N= 0.0080  g~/e0~= 0.016
+   v-nodes= 80  N= 16  e0~[K]=  15.41122  (1/4pi)Int e0~[F_v]=  15.27773  g~=  0.13349  g~/N= 0.0083  g~/e0~= 0.009
+   v-nodes= 80  N= 32  e0~[K]=  59.52250  (1/4pi)Int e0~[F_v]=  59.24562  g~=  0.27688  g~/N= 0.0087  g~/e0~= 0.005
+   v-nodes= 80  N= 64  e0~[K]= 231.82102  (1/4pi)Int e0~[F_v]= 231.25268  g~=  0.56835  g~/N= 0.0089  g~/e0~= 0.002
+   v-nodes=160  N=  2  e0~[K]=   0.25619  (1/4pi)Int e0~[F_v]=   0.24228  g~=  0.01391  g~/N= 0.0070  g~/e0~= 0.054
+   v-nodes=160  N=  4  e0~[K]=   1.02371  (1/4pi)Int e0~[F_v]=   0.99367  g~=  0.03004  g~/N= 0.0075  g~/e0~= 0.029
+   v-nodes=160  N=  8  e0~[K]=   3.99667  (1/4pi)Int e0~[F_v]=   3.93292  g~=  0.06375  g~/N= 0.0080  g~/e0~= 0.016
+   v-nodes=160  N= 16  e0~[K]=  15.41122  (1/4pi)Int e0~[F_v]=  15.27773  g~=  0.13349  g~/N= 0.0083  g~/e0~= 0.009
+   v-nodes=160  N= 32  e0~[K]=  59.52250  (1/4pi)Int e0~[F_v]=  59.24579  g~=  0.27671  g~/N= 0.0086  g~/e0~= 0.005
+   v-nodes=160  N= 64  e0~[K]= 231.82102  (1/4pi)Int e0~[F_v]= 231.25240  g~=  0.56862  g~/N= 0.0089  g~/e0~= 0.002
+   fit over N = 8..64 (160 v-nodes): g~(N) ~ 0.0072 * N^1.052
+   The residual is positive and grows with N.  The pointwise subtraction keeps positivity,
+   and the linear lower bound (32 pi^2/s) D_J g~(N) still grows without bound in J and in N.

@@ -1,0 +1,144 @@
+{
+ "checks": [
+  {
+   "name": "A1.1 delta_g q = -(g q' + b g')",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A1.2 delta_g p = -((g p)' + a g'')",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A1.3 delta_g T_b = -(g T_b' + 2 g' T_b) - 2ab g'''",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A2.1 untwisted: {H[f],H[g]} = -H[[f,g]] exactly, corner charge included",
+   "ok": true,
+   "detail": "max defect 0"
+  },
+  {
+   "name": "A2.2 twisted: {H[f],H[g]} = -H[[f,g]] + a b int (g f''' - f g''')",
+   "ok": true,
+   "detail": "max defect 0"
+  },
+  {
+   "name": "A2.3 the Gelfand-Fuchs term is nonzero on the test fields",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "A2.4 [f,g]'(1) = 0 for f(1) = g(1) = 0 (no area-proportional corner cocycle)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B1 clock formula u_* = rho_S int e^Xi dv agrees with the Raychaudhuri ODE",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B2.1 rho_free - rho_S = (1/4) int (U-u) rho |z_u|^2 du (exact)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B2.2 a_free - a_S = 8 pi G E_c (rho_free + rho_S)/(2 rho_S) (exact)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B3 delta u_* -> rho_S int (1-v)(v/4)|z_v|^2 dv as the amplitude -> 0",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "central_density_coefficient": "-2ab g'''",
+ "classical_central_charge": "c/(24 pi) = 2ab  =>  c = 48 pi a b = 6 b / G  (divide by hbar for the quantum normalization)",
+ "B1": [
+  {
+   "amp": 0.0,
+   "u_area_gauge": 1.615,
+   "u_ode": 1.6149999999999998,
+   "rel_diff": 1.3748891945822373e-16
+  },
+  {
+   "amp": 0.3,
+   "u_area_gauge": 1.6269016825128562,
+   "u_ode": 1.626901682512975,
+   "rel_diff": 7.301846504418028e-14
+  },
+  {
+   "amp": 0.8,
+   "u_area_gauge": 1.705296003001858,
+   "u_ode": 1.7052960030023565,
+   "rel_diff": 2.923188333163568e-13
+  },
+  {
+   "amp": 1.5,
+   "u_area_gauge": 2.010490404069767,
+   "u_ode": 2.0104904040704223,
+   "rel_diff": 3.260277554230658e-13
+  }
+ ],
+ "B2": [
+  {
+   "amp": 0.3,
+   "rho_free_minus_rho_S": 0.011901682512974965,
+   "duhamel": 0.011901682512856079,
+   "area_density_excess": 0.04060737059075459,
+   "8piG_Ec_times_factor": 0.040607370590348905
+  },
+  {
+   "amp": 0.8,
+   "rho_free_minus_rho_S": 0.09029600300235652,
+   "duhamel": 0.09029600300186902,
+   "area_density_excess": 0.3151597783662141,
+   "8piG_Ec_times_factor": 0.3151597783645013
+  },
+  {
+   "amp": 1.5,
+   "rho_free_minus_rho_S": 0.39549040407042235,
+   "duhamel": 0.39549040407006114,
+   "area_density_excess": 1.5010800335512222,
+   "8piG_Ec_times_factor": 1.5010800335491103
+  }
+ ],
+ "B3": [
+  {
+   "amp": 0.2,
+   "delta_u": 0.005259800781784119,
+   "linear": 0.005236192726633171,
+   "ratio": 1.0045086299117427
+  },
+  {
+   "amp": 0.1,
+   "delta_u": 0.0013105183022090738,
+   "linear": 0.0013090481816582925,
+   "ratio": 1.0011230454091606
+  },
+  {
+   "amp": 0.05,
+   "delta_u": 0.00032735384418591806,
+   "linear": 0.00032726204541457313,
+   "ratio": 1.0002805054011952
+  },
+  {
+   "amp": 0.025,
+   "delta_u": 8.182124746913821e-05,
+   "linear": 8.181551135364328e-05,
+   "ratio": 1.0000701103666043
+  }
+ ],
+ "weights": {
+  "clock_shift_at_fixed_area": "v (1 - v)",
+  "area_deficit_at_fixed_affine_length (vector field (1-v)/v)": "v (1 - v)",
+  "killing_boost_energy_about_corner": "v^2 (1 - v)",
+  "conformal_killing_energy_of_diamond": "v^3 (1 - v)",
+  "common_behaviour_at_corner": "(1 - v) [1 + O(1 - v)]"
+ },
+ "summary": "11/11 checks passed"
+}

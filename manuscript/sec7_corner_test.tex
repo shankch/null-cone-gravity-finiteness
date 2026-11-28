@@ -1,0 +1,259 @@
+\section{A test: joint restriction of the corner pair}
+\label{sec:joint}
+
+Section~\ref{sec:edge} showed that the clock leaves the variable conjugate to the area density free. A natural repair restricts that variable as well. This Section tests the repair in a cell model of the corner sector. We ask three questions. Does the count of states become finite? How does it depend on the angular resolution? What determines the coefficient of the area?
+
+Most of the tools are standard facts of Fourier analysis and of statistical mechanics, and we cite them. The application to the corner pair and to the clock region is ours.
+
+\subsection{The corner cell model}
+
+Divide $S$ into $n$ cells $S_1,\dots,S_n$ of equal measure $4\pi/n$ with respect to $\bm\epsilon_0$. Define
+\begin{equation}
+\mathscr K_i=\int_{S_i}\mathscr K(y)\,\bm\epsilon_0=\frac{\text{area of }S_i}{8\pi\GN},\qquad
+\mu_i=\frac{n}{4\pi}\int_{S_i}(\lambda-\gamma)\,\bm\epsilon_0 .
+\label{eq:cells}
+\end{equation}
+By \eqref{eq:corner} and \src{A.28} these are $n$ canonical pairs. At the formal level of \eqref{eq:uncertainty} they obey $[\widehat{\mathscr K}_j,\hat\mu_i]=i\hbar\,\delta_{ij}$. The model keeps these pairs and drops all other variables. Its Hilbert space is $L^2(\mathbb R_+^n,\dd^n\mathscr K)$, and $\widehat{\mathscr K}_i$ acts by multiplication. The half line expresses that areas are nonnegative.
+
+Let $\mathcal F$ be the Fourier transform on $L^2(\mathbb R^n)$,
+\[
+(\mathcal F\psi)(\mu)=(2\pi\hbar)^{-n/2}\int e^{-i\mu\cdot\mathscr K/\hbar}\psi(\mathscr K)\,\dd^n\mathscr K .
+\]
+Functions on $\mathbb R_+^n$ are extended by zero. A restriction of the $\mu_i$ to a set $\mathsf W\subset\mathbb R^n$ is represented by $\mathcal F^*\one_{\mathsf W}\mathcal F$. On the half space this operator is a positive contraction, an effect in the sense of generalized measurements. It fails to be a projection because $\hat\mu_i$ has no self adjoint realization on the half line.
+
+Three quantities set the scales. The width of the window on each $\mu_i$ is $\Lambda$. The clock bound $\ell$ defines $\cA_\ell=4\pi\ell^2/(1-\epsilon)^2$, the area of the round corner whose clock reads $\ell$. The corresponding dimensionless area is $s_*=\cA_\ell/4\GN\hbar$, as in Section~\ref{sec:setup}. We write
+\begin{equation}
+t_i=\frac{\Lambda\,\mathscr K_i}{2\pi\hbar},\qquad x_*=\frac{\Lambda}{4\pi^2}\,s_* .
+\label{eq:xdef}
+\end{equation}
+The number $t_i$ is the area of cell $i$ in units of $16\pi^2\GN\hbar/\Lambda$. In this Section $n$ always denotes the number of cells. We consider two regions of areas. The first bounds the total area by $\cA_\ell$:
+\begin{equation}
+\mathsf R_{\rm area}=\Big\{t\in\mathbb R_+^n:\ \sum_it_i\le x_*\Big\}.
+\label{eq:Rarea}
+\end{equation}
+The second imposes the corner clock. For a density that is constant on each cell, \eqref{eq:capped} gives $\hat{\bar u}_*(0)=(1-\epsilon)\,\cA\big/\sqrt{4\pi/n}\,\sum_i(8\pi\GN\mathscr K_i)^{1/2}$. The condition $\hat{\bar u}_*(0)\le\ell$ reads
+\begin{equation}
+\mathsf R_{\rm clock}=\Big\{t\in\mathbb R_+^n:\ \sum_it_i\le\sqrt{x_*/n}\,\sum_i\sqrt{t_i}\Big\}.
+\label{eq:Rclock}
+\end{equation}
+The region $\mathsf R_{\rm clock}$ contains the box $[0,x_*/n]^n$. By the Cauchy-Schwarz inequality it is contained in $\mathsf R_{\rm area}$. In the scaled variables $nt_i/x_*$ the two inclusions are \lean{QG.unit_box_subset_clock_region} and \lean{QG.clock_region_total_le}. The full clock is bounded below by the corner clock \eqref{eq:clockbound}, so shear can only tighten the restriction.
+
+\paragraph{Assumptions of the model.}
+The model makes three assumptions. It treats $(\mathscr K_i,\mu_i)$ as a linear canonical chart. It imposes the window on each cell separately. It keeps the width $\Lambda$ of the window on the cell average $\mu_i$ independent of $n$. The third assumption corresponds to a pointwise window on the field $\lambda-\gamma$, since an average of values in an interval lies in the interval. A window of fixed width on the integrated variable $\int_{S_i}(\lambda-\gamma)\bm\epsilon_0$ would correspond to a width proportional to $n$. The traces computed below would then grow or decay exponentially with $n$, and the bounds that are uniform in $n$ would be lost. Section~\ref{sec:edge} used the modes of $f_S$ at fixed total area as coordinates. The traces computed below are Liouville volumes, which are the same in every canonical chart. The operators and their individual eigenvalues depend on the chart.
+
+\subsection{A window on the conjugate variable}
+
+\begin{theorem}[Joint restriction]
+\label{thm:joint}
+Let $\mathsf R\subset\mathbb R_+^n$ and $\mathsf W\subset\mathbb R^n$ be bounded measurable sets of positive measure, and let
+\[
+T=\one_{\mathsf R}(\widehat{\mathscr K})\,\mathcal F^*\one_{\mathsf W}\mathcal F\,\one_{\mathsf R}(\widehat{\mathscr K}) .
+\]
+\begin{enumerate}
+\item[(a)] No nonzero vector of $L^2(\mathsf R)$ has a Fourier transform that vanishes outside $\mathsf W$.
+\item[(b)] $T$ is positive and of trace class, $\|T\|<1$, and $\Tr T=|\mathsf R|\,|\mathsf W|/(2\pi\hbar)^n$.
+\item[(c)] Let $\xi_0\ge\xi_1\ge\dots$ be the eigenvalues of $T$. For $0<\vartheta<1$ let $\mathcal N_\vartheta(T)$ be the number of eigenvalues that are at least $\vartheta$. It equals the largest dimension of a subspace $\mathcal L\subset L^2(\mathsf R)$ with $\|\one_{\mathsf W}\mathcal F\psi\|^2\ge\vartheta\|\psi\|^2$ for all $\psi\in\mathcal L$. Moreover $\mathcal N_\vartheta(T)\le\Tr T/\vartheta$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(a) A vector $\psi\in L^2(\mathsf R)$ is integrable with compact support, so $\mathcal F\psi$ extends to an entire function on $\mathbb C^n$. The complement of the bounded set $\mathsf W$ contains an open set. A real analytic function that vanishes on an open set vanishes identically. (b) $T=A^*A$ with $A=\one_{\mathsf W}\mathcal F\one_{\mathsf R}$. The kernel of $A$ is $(2\pi\hbar)^{-n/2}\one_{\mathsf W}(\mu)e^{-i\mu\cdot\mathscr K/\hbar}\one_{\mathsf R}(\mathscr K)$, which is square integrable with norm squared $|\mathsf R||\mathsf W|/(2\pi\hbar)^n$. Hence $A$ is Hilbert-Schmidt and $\Tr T$ has the stated value. $T$ is compact, so its norm is an eigenvalue. An eigenvector with eigenvalue one would satisfy $\|\one_{\mathsf W}\mathcal F\psi\|=\|\psi\|$ and contradict (a). (c) The first statement is the min-max principle for the compact operator $T$. The second follows from $\vartheta\,\mathcal N_\vartheta\le\sum_j\xi_j=\Tr T$. The finite form of this inequality is \lean{QG.card_mul_le_sum}.
+\end{proof}
+
+We call $\|\one_{\mathsf W}\mathcal F\psi\|^2/\|\psi\|^2$ the concentration of $\psi$ in the window. Part (a) holds for every bounded region of areas. It expresses the incompatibility of a bounded area with a bounded window, and the specific form of the clock plays no role in it. A count of states therefore needs a threshold $\vartheta$. Part (b) identifies $\Tr T$ with the Liouville volume of $\mathsf R\times\mathsf W$ in units of $(2\pi\hbar)^n$. The trace weights every eigenvalue by its size. It equals the number of states only when most eigenvalues are close to zero or one.
+
+This is the structure of time and band limiting \cite{SlepianPollak1961,LandauPollak1962}. For one cell and $\mathsf R=[0,x_*]$ the kernel of $T$ in the variable $t$ is $\sin\pi(t-t')/\pi(t-t')$ on $[0,x_*]$. About $x_*$ of its eigenvalues are close to one \cite{LandauPollak1962}. Our numerical values are $\xi_0=0.783,\ 0.981,\ 0.99994$ for $x_*=1,2,4$, and $\mathcal N_{1/2}=x_*$ for $x_*=1,2,4,8,16,32$. For a fixed number of cells and large regions the number of eigenvalues above any threshold is asymptotic to $\Tr T$ \cite{Landau1975}. The regime of interest below has many cells with few units of area each, and it lies outside that theorem.
+
+\subsection{The Liouville volume and the angular resolution}
+
+\begin{corollary}
+\label{cor:resolution}
+Let $\mathsf W$ be a product of $n$ intervals of length $\Lambda$.
+\begin{enumerate}
+\item[(i)] For $\mathsf R_{\rm area}$ the trace is $\Tr T=x_*^n/n!\le e^{x_*}$. Hence $\mathcal N_\vartheta(T)\le e^{x_*}/\vartheta$ for every $n$, and $\mathcal N_\vartheta(T)=0$ when $n\ge e^2x_*$ and $n>\ln(1/\vartheta)$.
+\item[(ii)] For $\mathsf R_{\rm clock}$ the trace is $\Tr T=(x_*/n)^n\,V_n$, where $V_n$ is the volume of $\{\tau\in\mathbb R_+^n:\sum_i\tau_i\le\sum_i\sqrt{\tau_i}\}$. It satisfies $1\le V_n\le v_*^n$ and $V_n^{1/n}\to v_*$ with
+\[
+v_*=\min_{\beta>0}I(\beta)=2.2164,\qquad I(\beta)=\int_0^\infty e^{-\beta(\tau-\sqrt\tau)}\dd\tau=\frac1\beta+\frac{e^{\beta/4}}{2}\sqrt{\frac\pi\beta}\Big[1+\operatorname{erf}\Big(\frac{\sqrt\beta}{2}\Big)\Big].
+\]
+Hence $\Tr T\le(v_*x_*/n)^n\le\exp(v_*x_*/e)$ for every $n$, with $v_*/e=0.8154$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+The centres of the intervals are removed by a unitary multiplication operator, which commutes with $\one_{\mathsf R}$. (i) The simplex \eqref{eq:Rarea} has volume $x_*^n/n!$ in the variables $t$, and $|\mathsf W|/(2\pi\hbar)^n$ becomes one. The bound by $e^{x_*}$ is \lean{QG.trace_count_le_exp}. From $n!\ge(n/e)^n$ we get $x_*^n/n!\le(ex_*/n)^n\le e^{-n}$ for $n\ge e^2x_*$, and Theorem~\ref{thm:joint}(c) applies. (ii) The substitution $t_i=(x_*/n)\tau_i$ gives the volume. The lower bound on $V_n$ holds because the region contains the unit box. For the upper bound put $g(\tau)=\tau-\sqrt\tau$. The indicator of $\{\sum_ig(\tau_i)\le0\}$ is at most $\exp[-\beta\sum_ig(\tau_i)]$ for every $\beta>0$, and integration gives $V_n\le I(\beta)^n$. At the minimizer $\beta_*$ the probability density $e^{-\beta_*g}/v_*$ gives $g$ mean zero and finite variance. Then $V_n/v_*^n$ is the expectation of $\exp[\beta_*\sum_ig(\tau_i)]$ on the event $\sum_ig(\tau_i)\le0$. The central limit theorem bounds the expectation below by $C_1e^{-C_2\sqrt n}$ with positive constants $C_1,C_2$. The last inequality in (ii) is \lean{QG.pow_div_le_exp_div_e}.
+\end{proof}
+
+The Liouville volume is finite at every angular resolution. It obeys a bound that is uniform in the resolution and exponential in the area. The exponent is $(\Lambda/4\pi^2)s_*$ for the area bound and $0.8154\,(\Lambda/4\pi^2)s_*$ for the clock. The maximum over $n$ approaches these exponents: $\max_n\ln(x_*^n/n!)=x_*-\tfrac12\ln(2\pi x_*)+o(1)$, attained near $n=x_*$. At higher resolution the volume falls below every threshold. A window of width $\Lambda$ on $\mu_i$ forces a spread of order $2\pi\hbar/\Lambda$ in $\mathscr K_i$. Each resolved cell therefore costs area, and a bounded total area supports a bounded number of cells. This is the corner counterpart of the zero-point focusing of Theorem~\ref{thm:uv} and of the self-limiting mode number of Proposition~\ref{prop:golden}.
+
+We computed the spectrum of $T$ on $\mathsf R_{\rm area}$ for two and three cells by a Nystr\"om discretization. For $n=2$, $x_*=12$ the trace is $72$, and $66$ eigenvalues exceed $1/2$. For $n=3$, $x_*=8$ the trace is $85.3$, and $80$ eigenvalues exceed $1/2$. The volumes $V_n$ were computed by quadrature for $n=2$, where $V_2=1.6187$, and by Monte Carlo with an exponentially tilted density for $3\le n\le128$. The values of $V_n^{1/n}$ are $1.774$, $2.052$, and $2.162$ at $n=8,32,128$. For $x_*=40$ the maximum of the trace is $e^{37.2}$ at $n=40$ with the area bound and $e^{30.1}$ at $n=32$ with the clock (Figure~\ref{fig:joint}).
+
+\subsection{States of fixed concentration}
+
+The trace is close to a count of states for few cells with many units of area each. Near its maximum over $n$ each cell holds about one unit, and the trace then exceeds the count by a large factor. The next proposition makes this precise. Let $\mathcal G_1(\beta)$ be the operator on $L^2(\mathbb R_+)$ with kernel $e^{-\beta t/2}\,\frac{\sin\pi(t-t')}{\pi(t-t')}\,e^{-\beta t'/2}$, and let $\xi_0(\beta)$ be its largest eigenvalue.
+
+\begin{proposition}[Concentration count]
+\label{prop:concentration}
+Let $\mathsf W$ be a product of $n$ intervals of length $\Lambda$, and let $T$ be the operator of Theorem~\ref{thm:joint} for $\mathsf R_{\rm area}$ or $\mathsf R_{\rm clock}$.
+\begin{enumerate}
+\item[(a)] For every $\beta>0$ and every $j$, $\xi_j(T)\le e^{\beta x_*}\,\xi_j\big(\mathcal G_1(\beta)^{\otimes n}\big)$. In particular
+\[
+\|T\|\le\big[e^{\beta x_*/n}\,\xi_0(\beta)\big]^n,\qquad
+\mathcal N_\vartheta(T)\le\vartheta^{-p}\,e^{p\beta x_*}\big[\Tr\mathcal G_1(\beta)^p\big]^n\quad(p\ge1).
+\]
+\item[(b)] $\big(1-\xi_0(\beta)\big)/\beta\to\infty$ as $\beta\to0$.
+\item[(c)] For every $\vartheta\in(0,1)$, $\max_n\mathcal N_\vartheta(T)=\exp[o(x_*)]$ as $x_*\to\infty$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(a) Remove the centres of the intervals as in the proof of Corollary~\ref{cor:resolution}. Let $\Pi=\mathcal F^*\one_{\mathsf W}\mathcal F$ on $L^2(\mathbb R^n)$. On $\mathbb R_+^n$ the indicator of $\mathsf R_{\rm area}$ is at most $e^{\beta x_*}e^{-\beta\sum_it_i}$, and $\mathsf R_{\rm clock}\subset\mathsf R_{\rm area}$. Hence $\Pi\one_{\mathsf R}\Pi\le e^{\beta x_*}\,\Pi\,e^{-\beta\sum_i\hat t_i}\one_{\mathbb R_+^n}\Pi$. The operators $\Pi\one_{\mathsf R}\Pi$ and $T$ have the same nonzero eigenvalues. So do $\Pi e^{-\beta\sum_i\hat t_i}\one_{\mathbb R_+^n}\Pi$ and $\mathcal G_1(\beta)^{\otimes n}$. The min-max principle gives the inequality. The first consequence is the case $j=0$. The second follows from $\vartheta^p\mathcal N_\vartheta\le\sum_j\xi_j(T)^p$.
+
+(b) Let $\mathcal P$ be the space of square integrable functions on $\mathbb R$ whose Fourier transform vanishes outside the window. Then $1-\xi_0(\beta)$ is the infimum over unit vectors $f\in\mathcal P$ of $\int_{t<0}|f|^2\dd t+\int_{t>0}(1-e^{-\beta t})|f|^2\dd t$. Suppose that the ratio stays below $M$ along a sequence $\beta_k\to0$. Choose unit vectors $f_k\in\mathcal P$ on which the expression is at most $M\beta_k$. Then $\int_{t<0}|f_k|^2\to0$. For $L\le1/\beta_k$ we have $1-e^{-\beta_kt}\ge\beta_kL/2$ on $t\ge L$, so $\int_{t\ge L}|f_k|^2\le4M/L$. The unit ball of $\mathcal P$ is uniformly bounded and equicontinuous. A subsequence converges weakly in the closed subspace $\mathcal P$ and locally uniformly, to some $f\in\mathcal P$ with $\int_0^L|f|^2\ge1-4M/L$ and $f=0$ on the negative half line. A function in $\mathcal P$ is entire, so $f=0$. This contradicts the lower bound for $L>4M$.
+
+(c) Put $c_a=\inf_{\beta>0}e^{\beta a}\xi_0(\beta)$. By (b) there is $\beta$ with $1-\xi_0(\beta)>2a\beta$, and then $e^{\beta a}\xi_0(\beta)<e^{\beta a}(1-2a\beta)<1$. Hence $c_a<1$, and $c_a$ is nondecreasing in $a$. Fix $\delta\in(0,1)$. For $n\ge\delta x_*$, part (a) gives $\|T\|\le c_{x_*/n}^{\,n}\le c_{1/\delta}^{\,\delta x_*}$, which is below $\vartheta$ for large $x_*$. Then $\mathcal N_\vartheta(T)=0$. For $n<\delta x_*$, Corollary~\ref{cor:resolution} gives $\ln\mathcal N_\vartheta(T)\le n\ln(ex_*/n)+\ln(1/\vartheta)\le\delta x_*\ln(e/\delta)+\ln(1/\vartheta)$, because $n\ln(ex_*/n)$ increases with $n$ for $n<x_*$. Since $\delta$ is arbitrary, the claim follows.
+\end{proof}
+
+The number of states with a fixed concentration in the window thus grows more slowly than every exponential of the area. The area law of the window model concerns the Liouville volume only.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{rcccc}
+\toprule
+$x_*$ & lower bound & upper bound & upper bound$/x_*$ & $x_*+\ln2$\\
+\midrule
+$40$ & $12.5$ & $32.5$ & $0.81$ & $40.7$\\
+$80$ & $24.2$ & $60.3$ & $0.75$ & $80.7$\\
+$160$ & $45.8$ & $113.1$ & $0.71$ & $160.7$\\
+$1280$ & & $827.9$ & $0.65$ & $1280.7$\\
+\bottomrule
+\end{tabular}
+\caption{Bounds on $\max_n\ln\mathcal N_{1/2}(T)$ in the window model. The lower bound uses product boxes. The upper bound uses Proposition~\ref{prop:concentration}(a) on a grid of $\beta$ and $p$. The last column is the bound from the trace.}
+\label{tab:bracket}
+\end{table}
+
+\paragraph{Numerical values.}
+We computed the spectrum of $\mathcal G_1(\beta)$ in the Fourier variable, where its kernel is $[\beta+2\pi i(w-w')]^{-1}$ on $[-\tfrac12,\tfrac12]$. The ratio $(1-\xi_0)/\beta$ is $0.478$, $0.820$, $1.114$, and $1.352$ at $\beta=1,\tfrac14,\tfrac1{16},\tfrac1{64}$. Its growth is slow. At one cell per unit, $n=x_*$, the norm bound gives $\|T\|\le e^{-0.0097\,n}$, so no state has concentration at least $1/2$ once $x_*\ge72$. For $x_*=40$ the count $\mathcal N_{1/2}$ vanishes for $n\ge44$.
+
+A lower bound follows from the box $[0,x_*/n]^n\subset\mathsf R_{\rm clock}$. The compression of $T$ to the box is a tensor product of one-cell operators, and the min-max principle gives $\mathcal N_\vartheta(T)\ge\#\{(j_1,\dots,j_n):\prod_i\xi_{j_i}\ge\vartheta\}$, with the one-cell eigenvalues at $x_*/n$ units. Its maximum over $n$ is attained with three to five units of area per cell. Table~\ref{tab:bracket} lists the two bounds. The ratio of the lower bound to $x_*$ decreases from $0.33$ at $x_*=10$ to $0.29$ at $x_*=160$. The approach to the limit of part (c) is slow, and we did not determine the asymptotic form.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.66\textwidth]{figures/fig5_joint_restriction.pdf}
+\caption{The corner cell model at $x_*=(\Lambda/4\pi^2)s_*=40$, as a function of the number $n$ of angular cells. Circles show the logarithm of the trace with the area bound, $x_*^n/n!$. Squares show the logarithm of the trace with the corner clock, $(x_*/n)^nV_n$. Triangles show the logarithm of the exact number of configurations with integer areas $\mathsf m_i\ge0$ and the corner clock. The shaded band lies between the lower bound and the upper bound on $\ln\mathcal N_{1/2}(T)$ in the window model. The upper edge is the bound for the area region, which also holds for the clock region. The band ends at $n=44$, where $\mathcal N_{1/2}$ vanishes.}
+\label{fig:joint}
+\end{figure}
+
+\subsection{A compact conjugate variable}
+
+Suppose that $\mu_i$ is an angle of period $\Lambda$. Then $\widehat{\mathscr K}_i$ has an equally spaced spectrum with spacing $2\pi\hbar/\Lambda$ and an offset. We take the offset to be zero, so that the areas of the cells are integer multiples $\mathsf m_i\ge0$ of $16\pi^2\GN\hbar/\Lambda$. An equally spaced area spectrum for black holes was studied by Bekenstein and Mukhanov \cite{BekensteinMukhanov1995}. All operators now commute, and the count is an honest number of states. Let $P_n(x_*)$ be the number of nonzero $\mathsf m\in\{0,1,2,\dots\}^n$ with $\sum_i\mathsf m_i\le\sqrt{x_*/n}\,\sum_i\sqrt{\mathsf m_i}$.
+
+\begin{proposition}
+\label{prop:integer}
+The number $P_n(x_*)$ has the following properties.
+\begin{enumerate}
+\item[(i)] $P_n(x_*)=0$ for $n>x_*$.
+\item[(ii)] $P_n(x_*)\ge2^n-1$ for $n\le x_*$.
+\item[(iii)] $P_n(x_*)\le\binom{\lfloor x_*\rfloor+n}{n}\le4^{\lfloor x_*\rfloor}$ for $n\le x_*$.
+\item[(iv)] For every $n$,
+\[
+\ln\big(1+P_n(x_*)\big)\le n\,\inf_{\beta>0}\ln\sum_{\mathsf m\ge0}e^{-\beta(\mathsf m-\sqrt{x_*\mathsf m/n})} .
+\]
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) For $n>x_*$ the factor $\sqrt{x_*/n}$ is below one. A factor below one admits only the zero configuration, by \lean{QG.integer_cells_excluded}. (ii) The $2^n-1$ nonzero configurations with all $\mathsf m_i\in\{0,1\}$ satisfy $\sum_i\mathsf m_i=\sum_i\sqrt{\mathsf m_i}$, which is \lean{QG.zero_one_cells_saturate}. (iii) The clock condition implies $\sum_i\mathsf m_i\le x_*$. The number of configurations with this property is the binomial coefficient. The last bound uses \lean{QG.choose_le_four_pow}. (iv) is the Chernoff bound of Corollary~\ref{cor:resolution} for a sum over integers.
+\end{proof}
+
+The supremum of the bound (iv) over $n$ is $0.8165\,x_*$, attained at $n=0.73\,x_*$. Exact enumeration gives $\max_n\ln P_n=30.4$ at $x_*=40$ and $36.9$ at $x_*=48$. The ratio to $x_*$ increases from $0.69$ to $0.77$ over $8\le x_*\le48$. By (ii) and (iv) the largest count is exponential in the area, with an exponent between $0.69$ and $0.82$ times $(\Lambda/4\pi^2)s_*$. No state of nonzero area exists beyond one cell per unit.
+
+A variant excludes cells of zero area and requires $\mathsf m_i\ge1$. The Chernoff supremum is then $0.6355\,x_*$ at $n=0.49\,x_*$. Exact enumeration gives ratios $0.55$ and $0.58$ at $x_*=24$ and $40$.
+
+\subsection{The weight $e^{-\hat s}$}
+
+The source weights states by $e^{-\hat s}$. We examined that weight in the restricted corner sector. In the cell model $\hat s=\widehat{\cA}/4\GN\hbar=\sum_i\hat t_i/\zeta$ with
+\[
+\zeta=\frac{\Lambda}{4\pi^2}.
+\]
+
+\begin{proposition}[The weight $e^{-\hat s}$]
+\label{prop:weight}
+(a) Window model. Let $\mathsf W$ be a product of $n$ intervals of length $\Lambda$. The operator $\mathcal G_n=e^{-\hat s/2}\,\mathcal F^*\one_{\mathsf W}\mathcal F\,e^{-\hat s/2}$ on $L^2(\mathbb R_+^n)$ is positive and of trace class, with
+\[
+\Tr\mathcal G_n=\zeta^{\,n},\qquad \frac{\Tr\big(\hat s^{1/2}\mathcal G_n\,\hat s^{1/2}\big)}{\Tr\mathcal G_n}=n .
+\]
+The state $\mathcal G_n/\zeta^n$ is a product over cells, and its entropy is $n\,h(\zeta)$ for a function $h$ of $\zeta$ alone.
+
+(b) Integer model with $\mathsf m_i\ge1$. For $\alpha>0$ the trace of $e^{-\alpha\hat s}$ is $\zeta_{\mathbb Z}(\alpha)^n$ with $\zeta_{\mathbb Z}(\alpha)=(e^{\alpha/\zeta}-1)^{-1}$. Every density matrix $\rho$ with finite $\langle\hat s\rangle_\rho$ satisfies
+\begin{equation}
+S(\rho)\ \le\ \alpha\,\langle\hat s\rangle_\rho+n\ln\zeta_{\mathbb Z}(\alpha)\qquad\text{for every }\alpha>0,
+\label{eq:gibbscell}
+\end{equation}
+with equality for $\rho=e^{-\alpha\hat s}/\zeta_{\mathbb Z}(\alpha)^{n}$. At $\alpha=1$ the constant vanishes for $1/\zeta=\ln2$, that is for the unit of area $4\ln2\,\GN\hbar$. If cells of zero area are admitted, the one-cell sum is $(1-e^{-\alpha/\zeta})^{-1}$, which exceeds one for every $\zeta$.
+\end{proposition}
+
+\begin{proof}
+(a) $\mathcal G_n=A^*A$ with $A=\one_{\mathsf W}\mathcal Fe^{-\hat s/2}$. The kernel of $A$ has norm squared
+\[
+\Big(\frac{\Lambda}{2\pi\hbar}\Big)^n\int_{\mathbb R_+^n}e^{-2\pi\sum_i\mathscr K_i/\hbar}\,\dd^n\mathscr K=\zeta^n .
+\]
+The diagonal of the kernel of $\mathcal G_n$ is $(\Lambda/2\pi\hbar)^ne^{-s}$. This is an exponential density in each $\mathscr K_i$ with mean $\hbar/2\pi$, which gives $\langle\hat s\rangle=n$. The kernel is a product over cells. In the variable $t$ the one-cell operator is $\mathcal G_1(1/\zeta)$. (b) The trace is a product of geometric series. The inequality is the Gibbs variational principle. The value $\zeta_{\mathbb Z}(1)=1$ at $1/\zeta=\ln2$ is \lean{QG.integer_weight_fixed_point}.
+\end{proof}
+
+We computed $h$ from the spectrum of $\mathcal G_1(1/\zeta)$: $h=0.81,\ 1.31,\ 1.87,\ 2.49$ at $\zeta=0.5,1,2,4$. The difference $h(\zeta)-1-\ln\zeta$ decreases from $0.31$ at $\zeta=1$ to $0.03$ at $\zeta=16$. The value $h(\zeta)=1$ is reached at $\zeta=0.66$.
+
+The proposition has three consequences.
+
+First, the trace of the weight $e^{-\hat s}$ over the restricted corner sector is $\zeta^n$ in the window model and $\zeta_{\mathbb Z}(1)^n$ in the integer model. It tends to zero or to infinity with the resolution unless the base equals one. Suppose that the number of cells grows in proportion to the area. The factor is then the exponential of a constant times the area. It shifts the coefficient of the area, as matter fields do in the renormalization of Newton's constant \cite{SusskindUglum1994}.
+
+Second, the coefficient of $\langle\hat s\rangle$ in \eqref{eq:gibbscell} is $\alpha$, and the value $\alpha=1$ is an input. It is the weight of the source: $\hat s=2\pi\widehat{\mathscr K}/\hbar$, where $\mathscr K=\cA/8\pi\GN$ is the boost charge of the corner and $2\pi/\hbar$ is the inverse Unruh temperature for the boost \cite{CarlipTeitelboim1995,Jacobson1995}. The width $\Lambda$ enters through the additive term. The bound $S\le\langle\widehat{\cA}\rangle/4\GN\hbar$ holds for all states when $\zeta_{\mathbb Z}(1)\le1$, and it is saturated when $\zeta_{\mathbb Z}(1)=1$.
+
+Third, in the state of part (a) the mean area of a cell is $4\GN\hbar$ for every $\Lambda$. The mean area is then fixed by the number of cells, and the entropy per unit of $\langle\hat s\rangle$ is $h(\zeta)$.
+
+\subsection{What fixes the coefficient}
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{llc}
+\toprule
+Quantity & Exponent, or condition & $\Lambda$\\
+\midrule
+Liouville volume, area bound & exponent $\zeta\,s_*$ equal to $s_*$ & $39.5$\\
+Liouville volume, corner clock & exponent $0.8154\,\zeta\,s_*$ equal to $s_*$ & $48.4$\\
+Count, integer areas $\mathsf m_i\ge0$, corner clock & exponent at most $0.8165\,\zeta\,s_*$ & at least $48.4$\\
+Count, integer areas $\mathsf m_i\ge1$, corner clock & exponent at most $0.6355\,\zeta\,s_*$ & at least $62.1$\\
+Weight $e^{-\hat s}$, window model & $\Tr\mathcal G_n$ independent of $n$: $\zeta=1$ & $39.5$\\
+Weight $e^{-\hat s}$, window model & entropy equal to $\langle\hat s\rangle$: $h(\zeta)=1$ & $26.1$\\
+Weight $e^{-\hat s}$, integer areas $\mathsf m_i\ge1$ & $\zeta_{\mathbb Z}(1)=1$ & $57.0$\\
+\bottomrule
+\end{tabular}
+\caption{Width $\Lambda$ of the window, or period of the conjugate variable, singled out by seven conditions in the corner cell model. The first four rows ask for the exponent $s_*=\cA_\ell/4\GN\hbar$. The values $39.5$ and $57.0$ are $4\pi^2$ and $4\pi^2/\ln2$. The count of states at fixed concentration in the window model has no exponential growth and gives no condition.}
+\label{tab:lambda}
+\end{table}
+
+Table~\ref{tab:lambda} answers the third question. Wherever an exponent proportional to the area appears, it is proportional to $\Lambda$ as well. The conditions single out values of $\Lambda$ from $26$ upward, and the cell model does not select one of them.
+
+The pattern is known from other approaches. In the integer model with $\mathsf m_i\ge1$, the configurations with a given total, summed over the number of cells, are the compositions of that total. A total of $N$ units has $2^{N-1}$ compositions. This is the degeneracy of the level $N$ in Ref.~\cite{BekensteinMukhanov1995}, and the condition $\zeta_{\mathbb Z}(1)=1$ reproduces their area unit $4\ln2\,\GN\hbar$. In loop quantum gravity the Barbero-Immirzi parameter is the corresponding free parameter. The condition that fixes it in the counting of Refs.~\cite{DomagalaLewandowski2004,Meissner2004} sets a one-puncture sum with the weight $e^{-\hat s}$ equal to one. That sum runs over spins and carries a degeneracy factor. An entropy that is the sum of an area term and a term proportional to the number of punctures is the result of Ref.~\cite{GhoshPerez2011} for punctures at the Unruh temperature. Proposition~\ref{prop:weight}(b) is a simple instance of that structure. The corner pair of the source thus leads to the same open parameter.
+
+\subsection{A window from positivity of mass in the spherical sector}
+
+One case offers a window with a physical origin. Take spherical symmetry and hold the frame rapidity $\gamma$ fixed, so that the pair is $(\mathscr K,\lambda)$ with one cell. By Proposition~\ref{prop:lambda} and the thought experiment of Section~\ref{sec:thought}, $2\rhoS^2e^{\lambda}=1-2m/r$ for a corner of area radius $r$ in the Schwarzschild geometry of mass $m$. A nonnegative mass and an untrapped cap require $0\le2m<\epsilon r$. The variable $\lambda+\ln(2\rhoS^2)$ then lies in an interval of length $|\ln(1-\epsilon)|$, for every $r$. The dependence of the centre of the interval on $\mathscr K$ is removed by a unitary multiplication operator. Theorem~\ref{thm:joint} gives
+\begin{equation}
+\Tr T=\frac{|\ln(1-\epsilon)|}{4\pi^2}\,s_* ,
+\label{eq:swave}
+\end{equation}
+which is $0.0027\,s_*$ for $\epsilon=0.1$. With one cell and a large value of the trace, the trace is close to the number of states of concentration near one \cite{LandauPollak1962}. The spherical corner mode thus has a finite count that is proportional to the area and depends on the cap. It contributes $\ln s_*$ to the logarithm of the count. An extension of this window to the other modes would require the constraints on $\lambda(y)$ for nonspherical data, which we did not derive.
+
+\subsection{Outcome of the test}
+
+\begin{itemize}
+\item A window of width $\Lambda$ on the conjugate variable makes the Liouville volume of the restricted corner sector finite at every angular resolution. The volume is at most $\exp[(\Lambda/4\pi^2)s_*]$, uniformly in the resolution (Corollary~\ref{cor:resolution}).
+\item An exact window selects the zero space. The number of states with concentration at least $\vartheta$ is at most $\vartheta^{-1}\exp[(\Lambda/4\pi^2)s_*]$. It vanishes beyond about one cell per unit $16\pi^2\GN\hbar/\Lambda$ of area, and its maximum over resolutions grows more slowly than every exponential of the area (Theorem~\ref{thm:joint}, Proposition~\ref{prop:concentration}).
+\item A compact conjugate variable gives an exponential count of states, with an exponent between $0.69$ and $0.82$ times $(\Lambda/4\pi^2)s_*$ for integer areas $\mathsf m_i\ge0$. No state of nonzero area exists beyond one cell per unit (Proposition~\ref{prop:integer}).
+\item Every exponent that is proportional to the area is proportional to $\Lambda$. The model does not determine $\Lambda$ (Table~\ref{tab:lambda}).
+\item These statements assume a width of the window on cell averages that is independent of the resolution.
+\end{itemize}
+
+The test gives no evidence for a count of states with a coefficient $1/4$ fixed by the kinematics of the corner. Both options of requirement R2 in Section~\ref{sec:discussion} remain open.

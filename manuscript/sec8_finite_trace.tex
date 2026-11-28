@@ -1,0 +1,248 @@
+\section{A crossed product reading of the framework: a finite trace}
+\label{sec:finitetrace}
+
+Section~\ref{sec:joint} left one number free. The cell model of that Section contained the corner pair and no field near the corner. This Section adds the field, in the representation of the free-fall vacuum. It works out the first option of requirement R2 in Section~\ref{sec:discussion}. The outcome is a statement that is compatible with the framework of the source under the assumptions (A1) to (A5) below. A sector of bounded free area has a finite trace. The exponent of the trace is the bound on the free area in units of $4\GN\hbar$.
+
+The mechanism is known. It is the crossed product construction of Refs.~\cite{Witten2021,CLPW2022,CPW2022,JSS2023,KudlerFlamLS2023,FaulknerSperanza2024}. Chandrasekaran and Flanagan obtained an algebra of type $\mathrm{II}_\infty$ with a trace for cuts of a horizon in perturbative quantum gravity, and they extended the construction to causal diamonds \cite{Subregion260107915}. Ciambelli and Klinger quantized two intersecting null hypersurfaces with crossed products by the corner symmetries \cite{CiambelliKlinger2026}. Their Section~6.3 leaves the type of the algebra to future work. The source cites Ref.~\cite{Subregion260107915} for the weight $e^{-\hat s}$ of a state. It then aims at a count of states in a representation of type I.
+
+This Section applies the known mechanism to the variables of the source. The individual steps are elementary. Proposition~\ref{prop:firstlaw} follows from two integrations of the Raychaudhuri equation, and its linear form is the physical process version of the first law \cite{Jacobson1995,Wall2011}. A variational first law for causal diamonds is given in Ref.~\cite{JacobsonVisser2019}. The trace for $n$ cells is an elementary integral. We read Refs.~\cite{Subregion260107915,CiambelliKlinger2026} through their abstracts and the passages recorded in the repository. Overlap with parts that we did not read is possible, and we make no claim of priority.
+
+\subsection{The clock measures a free area}
+
+Let $u$ be the affine parameter of a generator, with $u=0$ and $\varrho=\epsilon\rhoS$ at the cap. We normalize it by $\partial_u\varrho=1$ at the cap. The clock $u_*$ of Eq.~\eqref{eq:clock} is then the value of $u$ at the corner. With $|\partial z|^2=(\partial z^1)^2+e^{2z^1}(\partial z^2)^2$ the vacuum Raychaudhuri equation \src{3.25f} reads
+\begin{equation}
+\partial_u^2\varrho=-\tfrac14\,\varrho\,|\partial_uz|^2=-4\pi\GN\,\varrho\,T_{uu},\qquad T_{uu}=\frac{|\partial_uz|^2}{16\pi\GN}.
+\label{eq:ftray}
+\end{equation}
+The quantity $T_{uu}$ is the effective energy flux of the shear. We define the free radius $\varrho_{\mathrm f}(y)=\epsilon\rhoS(y)+u_*(y)$. It is the radius that the generator would reach at the affine distance $u_*(y)$ from the same cap in the absence of shear. The free area is $\cA_{\mathrm f}=\int_S\varrho_{\mathrm f}^2\,\bm\epsilon_0$.
+
+\begin{proposition}[First law of the free area]
+\label{prop:firstlaw}
+Consider a solution of Eq.~\eqref{eq:ftray} with the cap conditions above and with $\varrho>0$ and $\partial_u\varrho>0$ between the cap and the corner. The following holds on each generator.
+\begin{enumerate}
+\item[(a)] $\displaystyle\varrho_{\mathrm f}-\rhoS=\frac14\int_0^{u_*}(u_*-u)\,\varrho\,|\partial_uz|^2\,\dd u=\rhoS\int_\epsilon^1\big(e^{\Xi_y(v)}-1\big)\dd v\ \ge0$.
+\item[(b)] Let $\mathfrak E_c=\int_0^{u_*}(u_*-u)\,(\rhoS/\varrho)\,\varrho^2\,T_{uu}\,\dd u$. Then
+\begin{equation}
+\varrho_{\mathrm f}^2-\rhoS^2=8\pi\GN\,\mathfrak E_c\;\frac{\varrho_{\mathrm f}+\rhoS}{2\rhoS} .
+\label{eq:ftfirstlaw}
+\end{equation}
+\item[(c)] If $u_*(y)\le\ell$ for every $y$, then $\cA_{\mathrm f}\le4\pi\ell^2/(1-\epsilon)^2=\cA_\ell$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(a) Two integrations of Eq.~\eqref{eq:ftray} give $\varrho(u)=\epsilon\rhoS+u-\tfrac14\int_0^u(u-u')\varrho|\partial_{u'}z|^2\dd u'$. At $u=u_*$ the left hand side is $\rhoS$. The second equality follows from Eq.~\eqref{eq:clock}. (b) Part (a) reads $\varrho_{\mathrm f}-\rhoS=4\pi\GN\mathfrak E_c/\rhoS$. Multiplication by $\varrho_{\mathrm f}+\rhoS$ gives Eq.~\eqref{eq:ftfirstlaw}. (c) Part (a) gives $u_*\ge(1-\epsilon)\rhoS$, hence $\varrho_{\mathrm f}\le u_*/(1-\epsilon)$.
+\end{proof}
+
+The factorization in (b) and the inequality $\rhoS^2\le\varrho_{\mathrm f}^2$ under the hypothesis $u_*\ge(1-\epsilon)\rhoS$ are \lean{QG2.free_area_excess_factor} and \lean{QG2.free_area_ge_corner_area}. We confirmed the first equality of (a) and Eq.~\eqref{eq:ftfirstlaw} to ten digits by integration of Eq.~\eqref{eq:ftray} for one shear profile at three amplitudes.
+
+The energy $\mathfrak E_c$ is the flux of $T_{uu}$ through the cone, weighted by the vector field $\xi_c=(u_*-u)(\rhoS/\varrho)\partial_u$. This field vanishes at the corner with unit rate. To first order in the flux, Eq.~\eqref{eq:ftfirstlaw} is
+\begin{equation}
+\frac{\varrho_{\mathrm f}^2-\rhoS^2}{4\GN\hbar}=\frac{2\pi}{\hbar}\,\mathfrak E_c .
+\label{eq:ftlin}
+\end{equation}
+The left hand side is a difference of area densities in units $4\GN\hbar$. The right hand side is $2\pi/\hbar$ times an energy conjugate to a flow of unit rate at the corner.
+
+Three flows of unit rate at the corner are relevant. At first order their energies have the form
+\[
+\frac{\rhoS^2}{16\pi\GN}\int_\epsilon^1w(v)\,|\partial_vz|^2\,\dd v
+\]
+with three weights $w$. The flow $\xi_c$ of the clock has $w=v(1-v)$. The boost $(u_*-u)\partial_u$ about the corner has $w=v^2(1-v)$, and we write $\mathfrak E_K$ for its energy. The conformal Killing flow of the diamond, which is the modular flow of the vacuum of a conformal field \cite{HislopLongo1982,CasiniHuertaMyers2011}, has $w=v^3(1-v)$. The three weights agree to first order in $1-v$. Away from the corner they differ by factors of order one. In particular $\mathfrak E_c\ge\mathfrak E_K$.
+
+Part (c) shows that the pointwise bound $u_*(y)\le\ell$ gives the number $\cA_\ell$ of Section~\ref{sec:joint} as a bound on the free area. The averaged bound $\ubar\le\ell$ of the source does not bound the free area, since generators with small $\rhoS$ and large $u_*$ contribute little to $\ubar$. This Section therefore studies sectors of bounded free area. They differ from the range of $P_{\cD}$.
+
+\subsection{Three properties of a field near a corner}
+
+The construction below uses three known properties.
+
+\begin{enumerate}
+\item[(U1)] The vacuum of a quantum field theory, restricted to a wedge, is a thermal state for the boost that fixes the edge, with inverse temperature $2\pi$ in units of the rapidity \cite{BisognanoWichmann1975,Unruh1976}. On a null plane the statement holds for each generator and for an arbitrary cut \cite{Wall2011,CasiniTesteTorroba2017}.
+\item[(U2)] Let $\rho_A$ be the reduced density matrix of the vacuum on an interval of length $L$ in a conformal field theory of central charge $c$. The state $\rho_A^\beta/\Tr\rho_A^\beta$ has the energy density $\frac{c}{24\pi}(\beta^{-2}-1)[L/x(L-x)]^2$ relative to the vacuum, at the distance $x$ from an end point \cite{HolzheyLarsenWilczek1994,CalabreseCardy2004}.
+\item[(U3)] The variance of the modular Hamiltonian $-\ln\rho_A$ grows as $\frac c3\ln L$ in units of the cutoff \cite{YaoQi2010,deBoerJK2019}.
+\end{enumerate}
+
+We illustrate the three properties for free fermions on a chain at half filling, for which $c=1$ \cite{Peschel2003}. The tests reproduce known results. They are checks of our numerical setup and of the normalizations.
+
+\emph{The factor $2\pi$.} Property (U1) predicts the modular Hamiltonian $2\pi\int\frac{x(L-x)}{L}T_{00}\,\dd x$ for an interval. On the chain its matrix element between neighbouring sites is $-\pi x(L-x)/L$. We computed the modular Hamiltonian of $40$ sites with $70$ digits. The ratio of the matrix element to this value is $1.0006$ at the first bond, $1.0018$ at the second and $1.0037$ at the third. It grows to $1.07$ at the centre, where lattice corrections are known to be large \cite{EislerPeschel2017}.
+
+\emph{The energy law.} For $2000$ sites and eight values of $\beta$ between $0.5$ and $3$ we fitted the uniform component of the bond energy to the law (U2). The fitted coefficient lies between $1.002$ and $1.009$ in units of $1/24\pi$ (Figure~\ref{fig:unruh}). The bond energy also has a component that alternates from bond to bond. For $\beta\ge0.9$ it exceeds the uniform component. At $\beta=2$ the factor is $16$ at the distance $20$ and $61$ at the distance $300$. The fit removes it by an average over neighbouring bonds. The law (U2) is therefore confirmed for the uniform component only.
+
+\emph{Fluctuations.} For $2^7$ to $2^{12}$ sites the entropy and the variance of the modular Hamiltonian both have the slope $0.33333$ in $\ln L$. A further test concerns smeared energies $\int w\,T\,\dd x$ with the weights $w=x^k(1-x)^3$, where $x$ is the distance from the corner. For $k=1$ the variance grows as $(c/24\pi^2)\ln L$. The lattice slope is $0.004222$, equal to $1/24\pi^2$ to four digits. For $k=2$ and $k=3$ the variance converges, with a change below $10^{-8}$ between $2048$ and $4096$ sites. Two weights that agree to first order at the corner, and that are cut off smoothly away from it, therefore differ by an operator of finite variance. This statement does not extend to the energies of the previous subsection. The weight $v(1-v)^2$ of $\mathfrak E_c-\mathfrak E_K$ is of first order at the tip $v=0$. Its variance grows as $(c/24\pi^2)\ln L$, with the lattice slope $0.00422$. With a sharp cap at $v=0.1$ it grows as the square of $L$. The difference of $\mathfrak E_K$ and the conformal Killing energy has a weight of second order at both ends, and its variance converges.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.98\textwidth]{figures/fig6_lattice_unruh.pdf}
+\caption{Lattice illustration of the properties (U2) and (U3) for free fermions. Panel (a) concerns the state $\rho_A^\beta$ on $2000$ sites. Each circle is the fitted coefficient of the law (U2), multiplied by $1/\beta^2-1$. The line is $1/\beta^2-1$. The square marks the point $\beta=1$, where the state is the vacuum by definition. Panel (b) shows the entanglement entropy and the variance of the modular Hamiltonian as functions of the number of sites.}
+\label{fig:unruh}
+\end{figure}
+
+\subsection{The trace model}
+
+The corner is divided into $n$ cells as in Section~\ref{sec:joint}. Cell $i$ carries a von Neumann algebra $\mathcal N_i$ on a Hilbert space $\cH_i$, with a cyclic and separating unit vector $\Psi_i$ and the modular operator $e^{-\mathsf h_i}$. It also carries a real variable $\hat x_i$, which acts by multiplication on $L^2(\mathbb R)$. The cell algebra is the crossed product
+\begin{equation}
+\mathfrak A_i=\big\{a\otimes\one,\ \mathsf h_i\otimes\one+\one\otimes\hat x_i:\ a\in\mathcal N_i\big\}'',\qquad X_i=\mathsf h_i+\hat x_i ,
+\label{eq:ftcrossed}
+\end{equation}
+and $\mathfrak A=\mathfrak A_1\otimes\dots\otimes\mathfrak A_n$. The model rests on five assumptions.
+
+\begin{enumerate}
+\item[(A1)] \emph{Field algebra.} $\mathcal N_i$ is a factor of type $\mathrm{III}_1$. It stands for the radiative field on the generators of the cell. An example is a chiral free field on a half line \cite{BrunettiGuidoLongo1993,GabbianiFrohlich1993}. The modular group of $\Psi_i$ is the boost that fixes the corner, with rapidity $2\pi t$, as in (U1). This is an assumption about the neighbourhood of the corner. For a conformal field the vacuum modular flow of the whole diamond is the conformal Killing flow of the previous subsection, which agrees with the boost to first order at the corner.
+\item[(A2)] \emph{Identification.} $X_i$ represents the free area of the cell on the cone of the diamond, in units $4\GN\hbar$.
+\item[(A3)] \emph{One crossed product for each cell.} The cells are independent. Couplings through angular derivatives and the symmetries that move the generators are left out. The constructions of Refs.~\cite{Witten2021,CLPW2022,CPW2022,JSS2023} adjoin one variable to the algebra of a region. The model adjoins $n$. Reference~\cite{KlingerKFS2026} treats perturbations of the horizon area that depend on the angle, with the charges of an infinite dimensional group of boosts. It argues that the resulting algebra is of type II, and it finds an edge mode contribution to the entropy in addition to the generalized entropy. It also states that the type of the full algebra cannot be deduced from a finite dimensional subgroup. The cell model is a truncation of that kind, so its results do not determine the algebra of the full corner. We read the abstract and selected passages of that reference. We have not compared its edge mode term with the dependence on $n$ found below.
+\item[(A4)] \emph{Sector.} The sector of bounded size is defined by $X_i\ge0$ for every cell and $\sum_iX_i\le s_*$. It replaces the projection $P_{\cD}$ of the source.
+\item[(A5)] \emph{Equal constants.} Where the dependence on $n$ is discussed, the trace of every cell has the same normalization $c_0$.
+\end{enumerate}
+
+Assumption (A2) carries the physical content. Its motivation is as follows. In a regularization with finitely many modes $\mathsf h_i$ is a difference $\mathsf h_i^{\rm in}-\mathsf h_i^{\rm out}$ of the boost energies of the flux on the side of the diamond and on the complementary side, in units $\hbar/2\pi$. Equation~\eqref{eq:ftlin}, with $\mathfrak E_c$ replaced by $\mathfrak E_K$, gives the free areas of the two sides as $x_c+\mathsf h_i^{\rm in}$ and $x_c+\mathsf h_i^{\rm out}$. Here $x_c$ is the corner area of the cell in units $4\GN\hbar$. The two free areas differ by $\mathsf h_i$. With $X_i$ the free area on the side of the diamond, $\hat x_i=X_i-\mathsf h_i$ stands for the free area on the complementary side.
+
+The identification holds at first order in the flux and at leading order near the corner. Away from the corner the weights differ by factors of order one. Classically the free area is at least $x_c+\mathsf h_i^{\rm in}$, since $\mathfrak E_c\ge\mathfrak E_K$ and the factor $(\varrho_{\mathrm f}+\rhoS)/2\rhoS$ of Eq.~\eqref{eq:ftfirstlaw} is at least one. A bound on the true free area therefore implies the same bound on $X_i$. In this sense the traces computed below are upper bounds for the sector of bounded free area.
+
+\begin{theorem}[Finite trace, infinite rank]
+\label{thm:finitetrace}
+Let $\mathfrak A$ be defined by Eq.~\eqref{eq:ftcrossed} with factors $\mathcal N_i$ of type $\mathrm{III}_1$.
+\begin{enumerate}
+\item[(a)] $\mathfrak A$ is a factor of type $\mathrm{II}_\infty$. It has a faithful normal semifinite trace $\tau$, unique up to a positive constant. For every bounded Borel function $F\ge0$ on $\mathbb R^n$,
+\begin{equation}
+\tau\big(F(X_1,\dots,X_n)\big)=C\int_{\mathbb R^n}F(X)\,e^{X_1+\dots+X_n}\,\dd^nX .
+\label{eq:fttrace}
+\end{equation}
+\item[(b)] Every nonzero projection in $\mathfrak A$ has infinite rank.
+\item[(c)] The projection $P_{\mathrm f}=\prod_i\one[X_i\ge0]\cdot\one[\sum_iX_i\le s_*]$ belongs to $\mathfrak A$, and
+\begin{equation}
+\tau(P_{\mathrm f})=C\,\tau_n(s_*),\qquad \tau_n(s)=\int_0^s\frac{e^t\,t^{n-1}}{(n-1)!}\,\dd t .
+\label{eq:fttaun}
+\end{equation}
+For $n\ge2$ the trace of $\one[\sum_iX_i\le s_*]$ without the factors $\one[X_i\ge0]$ is infinite.
+\item[(d)] The operators $\hat x_i$ are affiliated with the commutant of $\mathfrak A$. They are not affiliated with $\mathfrak A$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(a) The crossed product of a factor of type $\mathrm{III}_1$ by its modular group is a factor of type $\mathrm{II}_\infty$ \cite{Takesaki1973,Connes1973}. Its trace on a function of $X_i$ is $c_i\int F(X)e^X\dd X$ \cite{Witten2021}. A tensor product of factors of type $\mathrm{II}_\infty$ is a factor of type $\mathrm{II}_\infty$ with the product trace, and $C=\prod_ic_i$. (b) A factor of type II has no minimal projection. A nonzero projection $P$ has a nonzero subprojection $P_1\ne P$, which has a nonzero subprojection $P_2\ne P_1$, and so on. The differences $P-P_1$, $P_1-P_2$, \dots\ are nonzero and mutually orthogonal. (c) The $X_i$ are affiliated with $\mathfrak A$ and commute. The set $\sum_iX_i=t$ in the positive orthant has the volume density $t^{n-1}/(n-1)!$. Without the lower cuts the set $\sum_iX_i\le s_*$ has infinite volume in the directions of constant sum. (d) The operator $\hat x_i$ commutes with $a\otimes\one$ and with $\mathsf h_i+\hat x_i$. An operator that is affiliated with a factor and with its commutant is a multiple of the identity, and $\hat x_i$ has the spectrum $\mathbb R$.
+\end{proof}
+
+The type of the algebra is a consequence of its definition. It is an input of the model, by construction. Reference~\cite{Subregion260107915} obtains a factor of type $\mathrm{II}_\infty$ for a cut after a reduction of the edge mode sector to its spherical mode and after conditioning on the location of the corner. The unconditioned algebra there remains of type $\mathrm{III}_1$. The cell model makes no statement about these steps. The theorem uses none of the assumptions beyond the type of $\mathcal N_i$. The number $1/4$ enters through (A2), which measures $X_i$ in units $4\GN\hbar$, and (A2) rests on the factor $2\pi$ of (U1) and on the boost charge $\cA/8\pi\GN$ of the corner (\lean{QG2.unruh_times_boost_charge}). The trace diverges on the identity. Reference~\cite{Subregion260107915} notes this for a generic causal diamond in its footnote~54.
+
+Part (b) is the counterpart of Theorem~\ref{thm:dichotomy}: the sector has infinitely many states. Part (c) states that the same sector has a finite size in the sense that the algebra provides. The operator $X_i$ has the spectrum $\mathbb R$, so the condition $X_i\ge0$ of (A4) is a cut and not a property of $X_i$. The corner area itself would be $X_i-\mathsf h_i^{\rm in}$. In a regularization this operator exists. Property (U3) suggests that it has no limit as an operator, since the variance of $\mathsf h_i^{\rm in}$ grows as the logarithm of the cutoff. We have not proved this in the model. Reference~\cite{KudlerFlamLS2023} finds the analogous statement for black holes, where the perturbed mass belongs to the algebra and the area of the bifurcation surface is a quadratic form only.
+
+Section~\ref{sec:joint} had a free width in the place of the factor $2\pi$. On a factor of type $\mathrm{II}_\infty$ the trace is unique up to a constant, so the density $e^X$ is not a choice. The factor $2\pi$ enters through (U1), which relates the modular flow to the boost. Property (U2) illustrates what a different factor would mean. Heuristically, a density $e^{\beta X}$ corresponds to a field state that is thermal for the boost with the factor $2\pi\beta$, and such a state has a singular energy density at the corner for every $\beta\ne1$ (\lean{QG2.energy_sign}).
+
+\subsection{The coefficient of the bound on the free area}
+
+\begin{proposition}[Coefficient]
+\label{prop:coefficient}
+\begin{enumerate}
+\item[(i)] $\tau_1(s)=e^s-1$. For $n\ge2$ and $s>0$,
+$\big(1-\frac{n-1}{s}\big)\frac{e^ss^{n-1}}{(n-1)!}\le\tau_n(s)\le\frac{e^ss^{n-1}}{(n-1)!}$.
+\item[(ii)] The normalized projection $P_{\mathrm f}/\tau(P_{\mathrm f})$ has the entropy
+\begin{equation}
+S_{\mathrm f}=\ln\tau(P_{\mathrm f})=s_*+(n-1)\ln s_*-\ln(n-1)!+\ln C+\eta ,
+\label{eq:ftSf}
+\end{equation}
+with $\ln(1-\frac{n-1}{s_*})\le\eta\le0$ for $s_*>n-1$. Hence $S_{\mathrm f}/s_*\to1$ as $s_*\to\infty$ at fixed $n$, for every $C$.
+\item[(iii)] Let $C=c_0^n$ and let $n,s_*\to\infty$ at a fixed ratio $r_n=s_*/n>0$. Then
+\begin{equation}
+\lim\frac{S_{\mathrm f}}{s_*}=1+\frac{1+\ln(c_0r_n)}{r_n} .
+\label{eq:ftres}
+\end{equation}
+The supremum of $S_{\mathrm f}$ over $n$ at fixed $s_*$ is $(1+c_0)s_*+O(\ln s_*)$.
+\item[(iv)] The box $0\le X_i\le s_*/n$ has the trace $C(e^{s_*/n}-1)^n$. With $C=c_0^n$ the logarithm of this trace is $s_*\big[1+\ln\big(c_0(1-e^{-r_n})\big)/r_n\big]$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+The substitution $t=s-w$ gives
+\[
+\tau_n(s)=\frac{e^ss^{n-1}}{(n-1)!}\,h_n(s),\qquad h_n(s)=\int_0^se^{-w}\Big(1-\frac ws\Big)^{n-1}\dd w\ \le1 .
+\]
+The inequality of Bernoulli gives $h_n(s)\ge\int_0^se^{-w}(1-(n-1)w/s)\dd w\ge1-\frac{n-1}s$ for $n\ge2$. This proves (i). Part (ii) follows since the normalized projection is the tracial state on the factor $P_{\mathrm f}\mathfrak AP_{\mathrm f}$ of type $\mathrm{II}_1$. For (iii), $\ln(1-x)\ge-2x$ on $[0,\frac12]$ gives $h_n(s)\ge(1-e^{-s/2})/(1+2/r_n)$. Hence $\ln h_n$ is bounded at fixed $r_n$, and the formula of Stirling gives Eq.~\eqref{eq:ftres}. The sum over $n$ of $c_0^ns^{n-1}/(n-1)!$ is $c_0e^{c_0s}$, with its largest term at $n-1\approx c_0s$. Part (iv) follows from Eq.~\eqref{eq:fttrace}.
+\end{proof}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.55\textwidth]{figures/fig7_coefficient.pdf}
+\caption{Coefficient of $s_*$ in the logarithm of the trace, as a function of the cell size $r_n=s_*/n$ in units $4\GN\hbar$. The three curves with markers are Eq.~\eqref{eq:ftres} for the simplex of Theorem~\ref{thm:finitetrace}(c), with $c_0=0.1$, $1$ and $10$. The dashed curve is the box of Proposition~\ref{prop:coefficient}(iv) with $c_0=1$. The horizontal line marks the value one, which corresponds to $\cA_\ell/4\GN\hbar$.}
+\label{fig:coefficient}
+\end{figure}
+
+The leading term of Eq.~\eqref{eq:ftSf} is $s_*=\cA_\ell/4\GN\hbar$. Its coefficient is one for every fixed $n$ and every $C$, in the limit of large $s_*$. No window on a conjugate variable enters. The lower cuts $X_i\ge0$ of (A4) are needed. The quantity $s_*$ is the bound on the free area, which depends on the clock bound $\ell$ and on the cap parameter $\epsilon$. It is not the corner area of a particular diamond.
+
+The dependence on $n$ is strong, and it depends on the choice of the sector. For the simplex and $c_0=1$ the correction to the coefficient is $0.33$ for cells of ten units, $0.056$ for cells of a hundred units and $0.008$ for cells of a thousand units. It decays as $\ln r_n/r_n$. The correction has either sign. It is negative for $c_0r_n<1/e$, it is unbounded below as $r_n\to0$, and its largest value over $n$ is $c_0$. Figure~\ref{fig:coefficient} shows the limit formula \eqref{eq:ftres}. At fixed $s_*$ the trace of the simplex tends to zero as $n$ grows: $\ln\tau_n(400)$ is $795$, $-4816$ and $-143813$ for $n=400$, $4000$ and $40000$. The statement that the coefficient is one therefore refers to the limit $s_*\to\infty$ taken first. For the box of part (iv), which corresponds to the pointwise bound of Proposition~\ref{prop:firstlaw}(c), the correction is $\ln(c_0(1-e^{-r_n}))/r_n$. For $c_0=1$ it is $-5\times10^{-6}$ at ten units. The term $n(1+\ln r_n)$ of the simplex is the entropy of the distribution of a fixed total among the cells. The term $n\ln c_0$ is present for every sector. The constant $c_0$ is free, and it multiplies the number of cells.
+
+Two further properties follow from Eq.~\eqref{eq:fttrace}. The state with the density $e^{-\sum_iX_i}P_{\mathrm f}/Z$ relative to $\tau$ is uniform on the simplex. It has $\langle\hat s\rangle=ns_*/(n+1)$ and the entropy $\langle\hat s\rangle+n\ln s_*-\ln n!+\ln C$. This has the form $\langle\hat s\rangle$ plus a multiple of $\ln\langle\hat s\rangle$ that the source reports \src{5.65}, \src{5.68}. In the model the multiple is the number of cells. We did not attempt to derive the value $257/90$ of the source. The clock region $\sum_iX_i\le\sqrt{s_*/n}\sum_i\sqrt{X_i}$ contains the box and lies in the simplex (\lean{QG.unit_box_subset_clock_region}, \lean{QG.clock_region_total_le}). Its trace lies between the traces of the two.
+
+In the model of Section~\ref{sec:joint} the size of the area sector at fixed $n$ is the power $(\zeta s_*)^n/n!$ with $\zeta=\Lambda/4\pi^2$. An exponential appears there after the maximization over $n$, with the free factor $\zeta$ in the exponent. In the trace model the exponential $e^{s_*}$ is present for a single cell. The free constant multiplies the number of cells.
+
+\subsection{Reparametrizations of a generator}
+
+A symmetry with a classical central charge fixes the coefficient $1/4$ in three dimensions \cite{BrownHenneaux1986,Strominger1998}. Carlip proposed related mechanisms at a horizon \cite{Carlip1999,Carlip2018}. The focusing constraint generates the reparametrizations of each generator \cite{HopfmuellerFreidel2018,CFL2023}. We ask whether this symmetry carries a classical central charge in the simplest setting.
+
+Before the choice of the area coordinate, a generator with parameter $v$ carries the area density $\mathsf q=\varrho^2$ and the quantity $\mathsf p=(\kappa+\partial_v\varrho^2/2\varrho^2)/8\pi\GN$, where $\kappa$ is the inaffinity. The part of the constraint \src{A.30} that contains them is $-\mathsf p\,\mathsf q'+\mathsf q''/8\pi\GN$. We make two simplifications. We drop the shear sector. We treat the pair as canonical, with $\{\mathsf q(v),\mathsf p(v')\}=\delta(v-v')$ at fixed $y$. We consider
+\begin{equation}
+T_{\mathsf b}=-\mathsf p\,\mathsf q'+\frac{\mathsf q''}{8\pi\GN}+\mathsf b\,\mathsf p',\qquad H_{\mathsf b}[f]=\int_\epsilon^1f\,T_{\mathsf b}\,\dd v+\frac{f'(1)\,\mathsf q(1)}{8\pi\GN},
+\label{eq:ftTb}
+\end{equation}
+with a constant $\mathsf b$ and smooth vector fields that vanish at the corner $v=1$. The last term makes the generator differentiable. It is the boost charge $f'(1)\mathscr K(y)$ of the corner \cite{HopfmuellerFreidel2018}.
+
+\begin{proposition}[Smooth reparametrizations of the spin-0 pair]
+\label{prop:reparam}
+The flow of $\int g\,T_{\mathsf b}\,\dd v$ changes $T_{\mathsf b}$ by $-(g\,T_{\mathsf b}'+2g'\,T_{\mathsf b})-(\mathsf b/4\pi\GN)\,g'''$. For smooth $f$ and $g$ that vanish at the corner and to third order at the cap,
+\begin{equation}
+\{H_{\mathsf b}[f],H_{\mathsf b}[g]\}=-H_{\mathsf b}\big[fg'-gf'\big]+\frac{\mathsf b}{8\pi\GN}\int_\epsilon^1\big(g\,f'''-f\,g'''\big)\dd v .
+\label{eq:ftclosure}
+\end{equation}
+For $\mathsf b=0$ these generators close without a central term, with the corner charge included. For $\mathsf b\ne0$ the central charge is $|c|=6|\mathsf b|/\GN\hbar$ for each unit of $\bm\epsilon_0$-measure.
+\end{proposition}
+
+\begin{proof}
+The flow is $\delta_g\mathsf q=-(g\mathsf q'+\mathsf bg')$ and $\delta_g\mathsf p=-((g\mathsf p)'+g''/8\pi\GN)$. The first statement is then a polynomial identity in the derivatives of the fields (\lean{QG2.twisted_transformation_jet}, \lean{QG2.untwisted_no_central_term}). With the corner term the functional derivatives of $H_{\mathsf b}[f]$ have no boundary contribution, and integration by parts gives Eq.~\eqref{eq:ftclosure}. The corner charge of $fg'-gf'$ contains $(fg''-gf'')(1)$, which vanishes for smooth fields that vanish at the corner (\lean{QG2.corner_commutator_vanishes}). A generator whose flow changes it by $g\,T'+2g'\,T-(c\hbar/24\pi)g'''$ has the central charge $c$. We verified Eq.~\eqref{eq:ftclosure} in exact rational arithmetic for six sets of polynomial data.
+\end{proof}
+
+The case $\mathsf b=0$ agrees with Ref.~\cite{CFL2023}, which shows that the full constraint algebra closes without a central term. The term $\mathsf b\,\mathsf p'$ is an improvement term of the standard kind. Solodukhin obtained a classical central charge proportional to the horizon area from a term of this kind in a reduction to two dimensions, with an arbitrary coefficient \cite{Solodukhin1999}. A central charge proportional to the area needs $\mathsf b$ proportional to the area. The phase space of the source provides no fixed scale of this kind. A twist proportional to the dynamical corner area would need boundary conditions that we have not examined.
+
+The proposition is restricted to smooth vector fields. The constructions of Carlip use eigenmodes of the boost, which are not smooth at the corner. For $f=(1-v)^{1+i\alpha}$ and $g=(1-v)^{1-i\alpha}$ one has $fg'-gf'=2i\alpha\,(1-v)$. The commutator is $2i\alpha$ times the boost field $1-v$, whose generator carries the corner charge $\mathscr K(y)$. The area thus enters as the value of the zero mode, and no central term arises. The generators of these modes are formal, since $f'(1)$ has no limit. In Ref.~\cite{Carlip1999} boundary conditions give $c=(3\cA/2\pi\GN)(\beta/T)$ and a zero mode $(\cA/16\pi\GN)(T/\beta)$, where $\beta$ is the inverse temperature and $T$ is an arbitrary period. In Ref.~\cite{Carlip2018} the central charge $1/4\GN$ is independent of the area, and the area enters through a zero mode. The Cardy formula in the first case, and a formula of Cardy type for the algebra $\mathrm{BMS}_3$ in the second, give $2\pi$ times the boost charge $\cA/8\pi\GN$.
+
+Within the stated restrictions, the reparametrization symmetry does not fix the coefficient through a classical central charge. We have not examined boundary conditions of the kind used by Carlip in the phase space of the source.
+
+\subsection{Solvable cases, and what turns a trace into a count}
+
+\paragraph{Three dimensions.} There is no shear in three dimensions, so $u_*=(1-\epsilon)\rhoS$. The dichotomy of Theorem~\ref{thm:dichotomy} then holds with no hypothesis on a radiative sector. The Cardy formula with $c=3\ell_{\rm AdS}/2\GN$ gives $2\pi r_+/4\GN$ for the black hole \cite{Strominger1998} (\lean{QG2.cardy_btz}). In the sum over geometries and in the Virasoro formulation the spectrum above the black hole threshold is continuous, with a universal density whose logarithm is the Cardy exponent \cite{MaloneyWitten2010,CollierEberhardtZhang2023}. A compact unitary conformal field theory with the same asymptotic density has a discrete spectrum. The universal density plays the role of a trace, and a count needs further input.
+
+\paragraph{Two dimensions: the trace.} Two-sided Jackiw-Teitelboim gravity has the Hilbert space $L^2(\mathbb R,\dd L)$ and the Hamiltonian $H=\frac12P^2+2e^{-L}$ in the normalization of Ref.~\cite{HarlowJafferis2018}. In this subsection $L$ denotes this length, and no longer a number of sites. The length plays the role of the clock. This is an analogy: the clock of the two dimensional example of the source belongs to one diamond with the dilaton fixed at both corners. Every projection $\one[H\le E]$ has infinite rank, in agreement with Section~2 of the source. We write $E=k^2/2$. The generalized eigenfunctions obey the Kontorovich-Lebedev relation with the measure $\rho(k)\dd k=\frac4{\pi^2}k\sinh(2\pi k)\dd k$. This is the density of the Euclidean disk \cite{StanfordWitten2017}. With matter the algebra of one boundary is of type $\mathrm{II}_\infty$, with a trace that reproduces this density up to a constant \cite{PeningtonWitten2023,Kolchmeyer2023}. The sector $k\le k_*$ has the finite size $\int_0^{k_*}\rho$, whose logarithm is $2\pi k_*$ plus a logarithm. On boxes of length $47$ to $647$ the number of states with $k\le1.5$ grows from $18$ to $305$. The spectral weight at a fixed point agrees with the formula within $1.6$ percent on the largest box.
+
+\paragraph{Two dimensions: the count.} In this theory a step from the trace to a count is known. A double-scaled matrix integral provides a completion of the theory, which is not unique \cite{SSS2019}. The spectrum of a member of the ensemble is discrete, with the mean level density $D(k)=e^{S_0}\rho(k)$. Here $S_0$ is the extremal entropy, up to the normalization of $\rho$, and $S$ denotes the entropy of an energy window. In a related model with branes, states that are orthogonal in the perturbative theory have overlaps of order $e^{-S/2}$, and the number of independent states among $m$ of them is $\min(m,e^{S})$ \cite{PSSY2019}. Reference~\cite{IliesiuEtAl2024} constructs the inner product of the states $|L\rangle$ of definite length for a discrete spectrum. In our normalization it reads $\langle L'|L\rangle=\sum_i\phi_{k_i}(L)\phi_{k_i}(L')/D(k_i)$, where the $\phi_k$ are the generalized eigenfunctions with the normalization $\delta(k-k')$. The reference shows that these states are overcomplete and that the rank equals the number of levels below an energy cutoff. We use the same inner product and examine the dependence on a bound on the clock. We computed the number of independent states with $k\le k_*=1$ and clock $L\le L_b$. The operator $\mathsf T=\int_{L\le L_b}|L\rangle\langle L|\,\dd L$, restricted to $k\le k_*$, has a closed kernel from the Wronskian of the eigenfunctions. The count is the number of its eigenvalues above $\frac12$.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.6\textwidth]{figures/fig8_jt_count.pdf}
+\caption{Number of independent states with $k\le1$ and clock $L\le L_b$ in Jackiw-Teitelboim gravity. The solid line is the perturbative theory, where the count is $L_bk_*/\pi$. The filled markers are the theory with a discrete spectrum of $20$, $40$ and $80$ equally spaced levels in the window. The open circles are $80$ levels with random matrix statistics. The thin curves are $\int_0^{k_*}\min(D(k),L_b/\pi)\,\dd k$.}
+\label{fig:jtcount}
+\end{figure}
+
+The result is in Figure~\ref{fig:jtcount}. In the perturbative theory the count equals $L_bk_*/\pi$ within $1.1$ states for $L_b$ from $12$ to $2880$. It is the phase space volume, and it grows without bound, as in Section~\ref{sec:joint}. With a discrete spectrum the count is
+\begin{equation}
+\int_0^{k_*}\min\big(D(k),\,L_b/\pi\big)\,\dd k ,
+\label{eq:ftjt}
+\end{equation}
+within one state for equally spaced levels and within $15$ percent for levels with random matrix statistics. For equally spaced levels it saturates at the number of levels $e^{S_0}\int_0^{k_*}\rho$ once $L_b$ exceeds $\pi D(k_*)$. The smallest eigenvalue of $\mathsf T$ is then about one, and it grows in proportion to $L_b$. It is $1.97$ at twice that bound and $2.97$ at three times that bound. The clock states are then overcomplete. For levels with random matrix statistics the saturation is slower, since two close levels are resolved only at a larger bound. At $L_b=\pi D(k_*)$ between $93$ and $97$ percent of the levels are resolved in nine samples, and all are resolved at three times that bound. The naive sum over clock states, $\Tr\mathsf T$, keeps growing: for $40$ levels it is $408$ at $L_b=1920$ and $612$ at $L_b=2880$.
+
+The saturation of the rank is the result of Ref.~\cite{IliesiuEtAl2024}, and the number of levels is an input of our computation. Equation~\eqref{eq:ftjt} adds the dependence on the bound $L_b$. Two conclusions follow for this model. First, the count is $e^{S_0}$ times the trace. The level density, including its normalization, is an input that the trace does not supply. Second, the count is finite because the spectrum of the charge conjugate to the clock is discrete, with a spacing of order $e^{-S}$. Equivalently, the clock has a finite range of independent values, of order $e^{S}$. A canonical analysis near the corner sees neither.
+
+We add an analogy with the argument of the source. In the completed theory the integral of $|L\rangle\langle L|$ over $L\le L_b$ is not the identity on the window, and its trace grows linearly in $L_b$. A sum over a perturbatively orthonormal family of clock states therefore exceeds the trace over the Hilbert space. The source requires that partial sums over states on a cut reproduce the amplitude of the uncut geometry \src{5.38}, and Section~\ref{sec:trace} found this premise equivalent to its conclusion. In the two dimensional model the corresponding statement fails for the uncorrected sum. We have not computed a corrected sum.
+
+The test puts the discrete spectrum in by hand, with the level density of Ref.~\cite{SSS2019}. It shows consequences of the completion and derives nothing about it. In two dimensions the completion changes the representation: the length has no canonical conjugate on the completed space. In the framework of the source this corresponds to leaving Hypothesis~\ref{hyp:schrodinger}, which is the second option of requirement R2. By Theorem~\ref{thm:dichotomy}, a state that gives the Schr\"odinger representation of the corner pair cannot produce a finite count. We know no four dimensional analogue of the matrix integral.
+
+\paragraph{A condition on a count.} Suppose that a refinement with finitely many states exists, in which the free area of a cell is a multiple of a quantum $\Delta$ and the number of states grows as $e^{\nu N}$ in the total number $N$ of quanta. Agreement with the exponent $s_*$ requires $\Delta=4\nu\,\GN\hbar$. The degeneracy $2^{N-1}$ of Ref.~\cite{BekensteinMukhanov1995} gives $4\ln2\,\GN\hbar=2.77\,\GN\hbar$. The integer model of Proposition~\ref{prop:integer} has a rate between $\ln2$ and $0.8165$, which gives a quantum between $2.77$ and $3.27\,\GN\hbar$. The two dimensional case realizes a different pattern: levels without degeneracy and with a spacing of order $e^{-S}$. We do not derive a refinement, and we do not present these values as predictions.
+
+\subsection{Outcome of this Section}
+
+\begin{enumerate}
+\item The clock of the source measures a free area. The free area exceeds the corner area by an energy flux through an exact identity (Proposition~\ref{prop:firstlaw}).
+\item A cell model with the radiative field in the representation of the free-fall vacuum has, by construction, an algebra of type $\mathrm{II}_\infty$, as in Ref.~\cite{Subregion260107915}. A sector of bounded free area has infinite rank and a finite trace (Theorem~\ref{thm:finitetrace}).
+\item Under the identification (A2), the exponent of the trace is $\cA_\ell/4\GN\hbar$ at fixed $n$ in the limit of large $s_*$, with no free width. The identification holds at first order near the corner. The dependence on $n$ is strong for the simplex and weak for the box. A free constant multiplies the number of cells (Proposition~\ref{prop:coefficient}).
+\item For smooth reparametrizations of the spin-0 pair there is no classical central charge, and the corner charge adds none (Proposition~\ref{prop:reparam}).
+\item In two dimensions a count follows once the level density, including its normalization, is given. The clock states are then overcomplete (Eq.~\eqref{eq:ftjt}). The completion changes the representation of the clock.
+\item The assumptions (A1) to (A5) are not derived from the source. Assumption (A1) is a theorem on a null plane. We know no state on the nonlinear phase space of the source that satisfies it. Beyond first order the flow of the free area differs from the modular flow. Already at first order the difference of the clock energy and the boost energy has unbounded fluctuations away from the corner. The crossed products agree when the two flows differ by a cocycle \cite{Connes1973}, which is open. Reference~\cite{CiambelliKlinger2026} lists, among the obstructions to a determination of the type, that states of Unruh type are not preserved by superrotations. Assumption (A3) leaves these out.
+\end{enumerate}
+
+A trace is a weaker object than a count of states. The model has infinitely many states in the sector of bounded size, and its entropy is defined up to an additive constant. The step from a trace to a count is the problem that the source set out to solve. It remains open in four dimensions.
